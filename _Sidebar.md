@@ -19,8 +19,8 @@
 * [[Favorites guide]]
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
-  <details>
-   <summary>A further collapse menu</summary>
+ <details>
+ <summary>A further collapse menu</summary>
 
 * [[What's new?]]
 * [[Route planning guide]]
