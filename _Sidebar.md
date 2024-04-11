@@ -1,6 +1,6 @@
 Guides
-* [[How to ...|]]
-* [[How to ...|]]
+* [[Cruiser setup|]]
+* [[How to navigate|]]
 
 Menu
 * [[Profile|]]
