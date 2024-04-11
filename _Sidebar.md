@@ -10,7 +10,7 @@
 * [[Cruiser App history]]
 <details>
 
-<summary>style="color: #cf34eb"General information</style> as collapse menu</summary>
+<summary><font color= "#cf34eb">General information</font> as collapse menu</summary>
 
 * [[What's new?]]
 * [[Route planning guide]]
