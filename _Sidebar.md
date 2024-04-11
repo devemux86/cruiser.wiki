@@ -10,9 +10,13 @@
 * [[Cruiser App history]]
 <details>
 <summary>General information as collapse menu</summary>
+
 ### General information as collapse menu
+
 [[What's new?]]
+
 [[Getting started]]
+
 > * [[Route planning guide]]
 > * [[Navigation guide]]
 > * [[Offline maps guide]]
