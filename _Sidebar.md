@@ -21,7 +21,18 @@
 * [[Cruiser App history]]
 <details>
 <summary>A further collapse menu</summary>
-</details></details>
+
+* [[What's new?]]
+* [[Route planning guide]]
+* [[Navigation guide]]
+* [[Offline maps guide]]
+* [[GPS recording guide]]
+* [[Favorites guide]]
+* [[Frequently Asked Questions (FAQ)]]
+* [[Cruiser App history]]
+
+</details>
+</details>
 
 **App main menu**
 
