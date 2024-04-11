@@ -9,16 +9,16 @@
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
 <details>
-<summary>General information as collapse menu</summary>
-  - [[What's new?]]
-  - [[Getting started]]
-  - [[Route planning guide]]
-* [[Navigation guide]]
-* [[Offline maps guide]]
-* [[GPS recording guide]]
-* [[Favorites guide]]
-* [[Frequently Asked Questions (FAQ)]]
-* [[Cruiser App history]]
+<summary>**General information as collapse menu**</summary>
+> * [[What's new?]]
+> * [[Getting started]]
+> * [[Route planning guide]]
+> * [[Navigation guide]]
+> * [[Offline maps guide]]
+> * [[GPS recording guide]]
+> * [[Favorites guide]]
+> * [[Frequently Asked Questions (FAQ)]]
+> * [[Cruiser App history]]
 </details>
 
 **App main menu**
