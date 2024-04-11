@@ -14,12 +14,12 @@
   * [[What's new?]]
   * [[Getting started]]
   * [[Route planning guide]]
-> * [[Navigation guide]]
-> * [[Offline maps guide]]
-> * [[GPS recording guide]]
-> * [[Favorites guide]]
-> * [[Frequently Asked Questions (FAQ)]]
-> * [[Cruiser App history]]
+  * [[Navigation guide]]
+* [[Offline maps guide]]
+* [[GPS recording guide]]
+* [[Favorites guide]]
+* [[Frequently Asked Questions (FAQ)]]
+* [[Cruiser App history]]
 </details>
 
 **App main menu**
