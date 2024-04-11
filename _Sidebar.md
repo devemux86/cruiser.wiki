@@ -9,7 +9,7 @@
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
 
-**Main menu**
+**App main menu**
 * [[Profile menu]]
 * [[Map menu]]
 * [[Routing menu]]
