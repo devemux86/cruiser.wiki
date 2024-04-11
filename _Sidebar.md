@@ -15,8 +15,8 @@
   * [[What's even newer?]]
   * [[How about the latest news?]]
   <details><summary>Further collapse menu</summary>
-    * [[What's even newer?]]
-    * [[How about the latest news?]]
+      * [[What's even newer?]]
+      * [[How about the latest news?]]
   </details>
 * [[Route planning guide]]
 * [[Navigation guide]]
