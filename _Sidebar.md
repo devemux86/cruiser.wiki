@@ -13,7 +13,8 @@
 
 * [[What's new?]]
   * [[What's even newer?]]
-  * [[How about the latest news?]]</details>
+  * [[How about the latest news?]]
+</details>
 
 * [[Route planning guide]]
 * [[Navigation guide]]
@@ -25,7 +26,6 @@
 </details>
 
 **App main menu**
-
 * [[Profile menu]]
 * [[Map menu]]
 * [[Routing menu]]
