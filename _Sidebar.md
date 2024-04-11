@@ -22,8 +22,8 @@
  <details>
   <summary>A further collapse menu</summary>
 
-  * [[What's new?]]
-  * [[Route planning guide]]
+  ** [[What's new?]]
+  ** [[Route planning guide]]
   * [[Navigation guide]]
   * [[Offline maps guide]]
   * [[GPS recording guide]]
