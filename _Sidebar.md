@@ -21,9 +21,7 @@
   </details>
   <summary>And this?</summary>
   </details>
-  <details>
-  <summary>And that?</summary>
-  </details>
+
 * [[Route planning guide]]
 * [[Navigation guide]]
 * [[Offline maps guide]]
