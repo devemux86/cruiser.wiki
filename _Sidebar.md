@@ -1,4 +1,4 @@
-Guides
+**General information**
 * [[Getting started|]]
 * [[Route planning guide|]]
 * [[Navigation guide|]]
@@ -7,14 +7,14 @@ Guides
 * [[Favorites guide|]]
 * [[Frequently Asked Questions (FAQ)]]
 
-Menu
+**Main menu**
 * [[Profile menu|]]
 * [[Map menu|]]
 * [[Routing menu|]]
 * [[My collection menu|]]
 * [[GPS recording menu|]]
 
-Settings
+**App settings**
 * [[Routing settings|]]
 * [[Navigation settings|]]
 * [[Voice guidance settings|]]
