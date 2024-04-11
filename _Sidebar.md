@@ -14,8 +14,6 @@
 * [[What's new?]]
   * [[What's even newer?]]
   * [[How about the latest news?]]
-</details>
-
 * [[Route planning guide]]
 * [[Navigation guide]]
 * [[Offline maps guide]]
