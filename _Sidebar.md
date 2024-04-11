@@ -2,6 +2,7 @@
 * [[What's new?]]
 * [[Getting started]]
 * [[Route planning guide]]
+  * [[[How to?]]]
 * [[Navigation guide]]
 * [[Offline maps guide]]
 * [[GPS recording guide]]
