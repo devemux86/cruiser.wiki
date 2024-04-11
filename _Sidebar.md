@@ -1,4 +1,5 @@
 **General information**
+* [[What's new?]]
 * [[Getting started]]
 * [[Route planning guide]]
 * [[Navigation guide]]
