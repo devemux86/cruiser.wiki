@@ -8,8 +8,12 @@
 * [[Favorites guide]]
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
+<details>
+<summary>Some collapse menus</summary>
+</details>
 
 **App main menu**
+
 * [[Profile menu]]
 * [[Map menu]]
 * [[Routing menu]]
