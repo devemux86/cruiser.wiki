@@ -19,7 +19,7 @@
 * [[Favorites guide]]
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
-<details>
+  <details>
    <summary>A further collapse menu</summary>
 
 * [[What's new?]]
