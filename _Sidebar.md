@@ -14,6 +14,10 @@
 * [[What's new?]]
   * [[What's even newer?]]
   * [[How about the latest news?]]
+  <details>
+  <summary>Does this work as well?</summary>
+    * [[Check it out]]
+  </details>
 * [[Route planning guide]]
 * [[Navigation guide]]
 * [[Offline maps guide]]
