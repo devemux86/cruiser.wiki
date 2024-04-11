@@ -7,6 +7,7 @@
 * [[GPS recording guide]]
 * [[Favorites guide]]
 * [[Frequently Asked Questions (FAQ)]]
+* [[Cruiser App history]]
 
 **Main menu**
 * [[Profile menu]]
