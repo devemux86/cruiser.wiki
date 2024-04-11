@@ -11,7 +11,7 @@
 <details>
 
 <summary>General information as collapse menu</summary>
-<br>
+
 * [[What's new?]]
 * [[Route planning guide]]
 * [[Navigation guide]]
