@@ -2,5 +2,9 @@
 
 Does this mean we would have to name all pages with a numbering to have any reasonable structure (hierarchy)?
 
+Edit: https://stackoverflow.com/questions/39396362/github-wiki-pages-sort-order
+
+Seems we would need to add a hierarchy in the sidebar ^^
+
 In general I suggest to start with a "General" section as no. 1 explaining Cruiser's UI and its areas/buttons and main displayable items etc. and only proceed then with the (main) menu entries, i.e. "Profile" would be no. 2 etc.
 
