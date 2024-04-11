@@ -10,7 +10,7 @@
 * [[Cruiser App history]]
 <details>
 
-<summary><font color= "red">General information</font> as collapse menu</summary>
+<summary>General information as collapse menu</summary>
 
 * [[What's new?]]
 * [[Route planning guide]]
@@ -20,6 +20,7 @@
 * [[Favorites guide]]
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
+<font color= "red">blubb</font> 
 </details>
 
 **App main menu**
