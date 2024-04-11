@@ -18,7 +18,7 @@
   <summary>Does this work as well?</summary>
       * [[Check it out]]
       * [[Wonderful]]
-  <details>
+  </details>
   <summary>And this?</summary>
   </details>
   <details>
