@@ -16,8 +16,8 @@
   * [[How about the latest news?]]
   <details>
   <summary>Does this work as well?</summary>
-      * [[Check it out]]
-      * [[Wonderful]]
+        * [[Check it out]]
+        * [[Wonderful]]
   </details>
   <summary>And this?</summary>
   </details>
