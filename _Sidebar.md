@@ -10,12 +10,10 @@
 * [[Cruiser App history]]
 <details>
 <summary>General information as collapse menu</summary>
-
 * [[What's new?]]
   * [[What's even newer?]]
   * [[How about the latest news?]]
   <details>
-
   <summary>Further collapse menu</summary>
     * [[What's even newer?]]
     * [[How about the latest news?]]
