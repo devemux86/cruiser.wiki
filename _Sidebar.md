@@ -9,7 +9,6 @@
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
 <details>
-
 <summary>General information as collapse menu</summary>
 
 * [[What's new?]]
@@ -20,7 +19,6 @@
 * [[Favorites guide]]
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
-<font color= "red">blubb</font> 
 </details>
 
 **App main menu**
