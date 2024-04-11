@@ -9,9 +9,9 @@
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
 <details>
-<summary>**General information as collapse menu**</summary>
-> * [[What's new?]]
-> * [[Getting started]]
+<summary>General information as collapse menu</summary>
+[[What's new?]]
+[[Getting started]]
 > * [[Route planning guide]]
 > * [[Navigation guide]]
 > * [[Offline maps guide]]
