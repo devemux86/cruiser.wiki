@@ -11,10 +11,10 @@
 <details>
 <summary>General information as collapse menu</summary>
 
-    * [[What's new?]]
-    * [[Getting started]]
-    * [[Route planning guide]]
-  * [[Navigation guide]]
+
+* [[What's new?]]
+* [[Route planning guide]]
+* [[Navigation guide]]
 * [[Offline maps guide]]
 * [[GPS recording guide]]
 * [[Favorites guide]]
