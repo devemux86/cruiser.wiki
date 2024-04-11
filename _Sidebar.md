@@ -12,6 +12,7 @@
 <summary>General information as collapse menu</summary>
 
 * [[What's new?]]
+ * [[What's even new?]]
 * [[Route planning guide]]
 * [[Navigation guide]]
 * [[Offline maps guide]]
