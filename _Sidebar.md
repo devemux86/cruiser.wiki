@@ -1,8 +1,8 @@
 Guides
 * [[Getting started|]]
-* [[Offline maps guide|]]
 * [[Route planning guide|]]
 * [[Navigation guide|]]
+* [[Offline maps guide|]]
 * [[GPS recording guide|]]
 * [[Favorites guide|]]
 * [[Frequently Asked Questions (FAQ)]]
