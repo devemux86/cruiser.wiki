@@ -20,7 +20,7 @@
 * [[Frequently Asked Questions (FAQ)]]
 * [[Cruiser App history]]
 <details>
-<summary>A further collapse menu</summary>
+   <summary>A further collapse menu</summary>
 
 * [[What's new?]]
 * [[Route planning guide]]
