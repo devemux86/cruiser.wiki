@@ -1,6 +1,6 @@
 Welcome to the Cruiser Wiki!
 
-Over time, this Wiki is intended to become a documentation of all the app's functions, accessible to all Cruiser users.
+Over time, this Wiki is intended to become a documentation of the app's functions, accessible to all Cruiser users.
 
 Please consider this Wiki as a permanent “work in progress”!
 
