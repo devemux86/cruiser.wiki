@@ -6,7 +6,7 @@
 * [[Offline maps guide]]
 * [[GPS recording guide]]
 * [[Favorites guide]]
-* [[Frequently Asked Questions (FAQ)]]
+* [[Frequently asked questions (FAQ)]]
 * [[Cruiser App history]]
 <details>
 <summary>General information as collapse menu</summary>
