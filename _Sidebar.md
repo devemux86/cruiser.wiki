@@ -19,8 +19,8 @@
 * [[Offline maps guide]]
 * [[GPS recording guide]]
 * [[Favorites guide]]
-* [[Frequently Asked Questions (FAQ)]]
-* [[Cruiser App history]]
+* [[Frequently asked questions (FAQ)]]
+* [[Cruiser app history]]
 </details>
 
 **App main menu**
