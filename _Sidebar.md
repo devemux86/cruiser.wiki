@@ -30,7 +30,7 @@
 * [[My collection menu]]
 * [[GPS recording menu]]
 
-**App settings**
+**Settings**
 * [[Routing settings]]
 * [[Navigation settings]]
 * [[Voice guidance settings]]
