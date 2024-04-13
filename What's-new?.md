@@ -1,6 +1,6 @@
 <hr>
 
-# 2024-04
+## 2024-04
 
 We start a Wiki (manual) for Cruiser. Everyone can participate - have fun!
 
