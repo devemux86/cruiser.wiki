@@ -12,6 +12,8 @@ We start a Wiki (manual) for Cruiser. Everyone can participate - have fun!
 
 <img align="left" src="https://github.com/devemux86/cruiser/assets/145460147/3abd7e71-57b7-4bab-9b8b-4535218d67f3" width="300px">
 
-Cruiser 3.0.42 is [released](https://github.com/devemux86/cruiser/discussions/470).
+Cruiser 3.0.42 is **released**!
+
+The new features, screenshots and comments are available in the [Discussions release thread](https://github.com/devemux86/cruiser/discussions/470).
 
 <sub><sup>Image created by Copilot AI</sup></sub>
