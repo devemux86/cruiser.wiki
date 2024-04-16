@@ -1,6 +1,5 @@
-[[Home]]
-
-[[What's new?]]
+* [[Home]]
+* [[What's new?]]
 
 **General information**
 * [[Getting started]]
