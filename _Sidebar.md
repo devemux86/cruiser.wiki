@@ -9,11 +9,10 @@
 * [[GPS recording guide]]
 * [[Favorites guide]]
 * [[Frequently asked questions (FAQ)]]
-<!--* [[Cruiser app history]]
 
+<!--
 <details>
 <summary>General information as collapse menu</summary>
-
 * [[What's new?]]
   * [[What's even newer?]]
   * [[How about the latest news?]]
@@ -23,7 +22,6 @@
 * [[GPS recording guide]]
 * [[Favorites guide]]
 * [[Frequently asked questions (FAQ)]]
-* [[Cruiser app history]]
 </details>
 -->
 
