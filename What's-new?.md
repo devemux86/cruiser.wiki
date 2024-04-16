@@ -3,3 +3,13 @@
 <img align="left" src="https://github.com/devemux86/cruiser/assets/57968526/225bb173-6d79-46e2-90d5-ee624100dada" width="300px">
 
 We start a Wiki (manual) for Cruiser. Everyone can participate - have fun!
+
+<br clear="left" />
+
+***
+
+## 2024-03-18 - Cruiser 3.0.42
+
+<img align="left" src="https://github.com/devemux86/cruiser/assets/145460147/3abd7e71-57b7-4bab-9b8b-4535218d67f3" width="300px">
+
+Cruiser 3.0.42 is [released](https://github.com/devemux86/cruiser/discussions/470).
