@@ -1,1 +1,1 @@
-Cruiser App history
+Cruiser v3.0.42 (March 18, 2024) - [Release article](https://github.com/devemux86/cruiser/discussions/470)
