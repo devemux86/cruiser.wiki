@@ -11,6 +11,8 @@
 * [[Favorites guide]]
 * [[Frequently asked questions (FAQ)]]
 * [[Cruiser app history]]
+
+<!--
 <details>
 <summary>General information as collapse menu</summary>
 
@@ -25,6 +27,7 @@
 * [[Frequently asked questions (FAQ)]]
 * [[Cruiser app history]]
 </details>
+-->
 
 **App main menu**
 * [[Profile menu]]
