@@ -10,3 +10,5 @@ As we maintain this Wiki in our spare time and on a voluntary basis there is no 
 If you miss the documentation for a certain function, you can take action yourself and write an article about it, which you then can post in [Cruiser Discussions](https://github.com/devemux86/cruiser/discussions).
 
 We will do our best to add contributions to the Wiki as soon as possible.
+
+<sub><sup>Image created by AI</sup></sub>
