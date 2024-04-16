@@ -1,6 +1,6 @@
 ## Welcome to the Cruiser Wiki!
 
-<img src="https://github.com/devemux86/cruiser/assets/57968526/e33bedb2-7c43-47ce-9920-bfb8267f6553" width="300px"></img>
+<img align="left" src="https://github.com/devemux86/cruiser/assets/57968526/e33bedb2-7c43-47ce-9920-bfb8267f6553" width="300px">
 
 Over time, this Wiki is intended to become a documentation of the app's functions - created by and accessible to Cruiser users.
 
