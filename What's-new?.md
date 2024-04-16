@@ -4,6 +4,8 @@
 
 We start a Wiki (manual) for Cruiser. Everyone can (and should!) participate - have fun!
 
+<sub><sup>Image created by AI</sup></sub>
+
 <br clear="left" />
 
 ***
