@@ -41,5 +41,3 @@
 * [[Map settings]]
 * [[Search settings]]
 * [[Application settings]]
-
-<br />
