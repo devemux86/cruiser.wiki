@@ -10,3 +10,5 @@ _Press OK without moving the map._
 - How to save a planned route in My Collection Routes ?
 
 _Long press on the route and select "Save route"._
+
+- [How to use BRouter profiles ?](https://github.com/devemux86/cruiser/discussions/272#discussion-5475149)
