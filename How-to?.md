@@ -22,3 +22,7 @@ _To delete a route, tap the Hamburger menu button| Routing | **Clear**" or long-
 _A. Hamburger menu | Routing | Import | Set GPX (GPZ) & Overlay+Routing & **Automatic** & Max waypoints (any) | Push check mark | Select file._
 
 _B. Direct in the Android file browser select file | Open with Cruiser._
+
+- How to reverse a route ?
+
+_To reverse a route, long press on the route line | In the menu select | **Reverse route** |. A reversed route is calculated with the selected routing service, such as BRouter (offline)._
