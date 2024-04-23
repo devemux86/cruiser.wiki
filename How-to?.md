@@ -15,7 +15,7 @@ _Long press on the route and select "Save route"._
  
 - How to delete a route ?
 
-_To delete a route, tap the Hamburger menu button| Routing | **Clear**" or long-press on the route and select | **Clear**._
+_To delete a route, tap the Hamburger menu button | Routing | **Clear**" or long-press on the route and select | **Clear**._
 
 - How to import a gpx (gpz) navigation track ?
 
