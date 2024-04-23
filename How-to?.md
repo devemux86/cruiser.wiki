@@ -25,4 +25,4 @@ _B. Direct in the Android file browser select file | Open with Cruiser._
 
 - How to reverse a route ?
 
-_To reverse a route, long press on the route | In the menu select | **Reverse route** | A reversed route is calculated with the selected routing service, such as BRouter (offline)._
+_To reverse a route, long press on the route | In menu select | **Reverse route** | A reversed route is calculated with the selected routing service, such as BRouter (offline)._
