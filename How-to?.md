@@ -16,3 +16,9 @@ _Long press on the route and select "Save route"._
 - How to delete a route ?
 
 _To delete a route, tap the Hamburger menu button| Routing | **Clear**" or long-press on the route line and select | **Clear**._
+
+- How to import a gpx (gpz) navigation track ?
+
+A. Tap the hamburger menu | Routing | Import | - Set GPX | - Overlay+Routing | - Automatic | Max waypoints (any) | Push check mark | Select your file.
+
+B. In the android browser select and tap the file | Open with Cruiser.
