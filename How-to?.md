@@ -12,3 +12,9 @@ _Press OK without moving the map._
 _Long press on the route and select "Save route"._
 
 - [How to use BRouter profiles ?](https://github.com/devemux86/cruiser/discussions/272#discussion-5475149)
+ 
+- How to delete a route ?
+
+_To delete the route, use the Hamburger menu | Routing | **Clear**"._
+
+_Or use long-press on the route line and select| **Clear**._
