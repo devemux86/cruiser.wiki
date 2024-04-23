@@ -6,3 +6,7 @@ _Long press on the map and find the undo redo at the bottom of the menu dialog._
 
 _Long press route and set point (shaping or via)._
 _Press OK without moving the map._
+
+- How to save a planned route in My Collection Routes ?
+
+_Long press on the route and select "Save route"._
