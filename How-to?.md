@@ -19,6 +19,6 @@ _To delete a route, tap the Hamburger menu button| Routing | **Clear**" or long-
 
 - How to import a gpx (gpz) navigation track ?
 
-A. Tap the hamburger menu | Routing | Import | - Set GPX | - Overlay+Routing | - Automatic | Max waypoints (any) | Push check mark | Select your file.
+_A. Tap hamburger menu | Routing | Import | Set GPX (GPZ) & Overlay+Routing & **Automatic** & Max waypoints (any) | Push check mark | Select file._
 
-B. In the android browser select and tap the file | Open with Cruiser.
+_B. Direct in the Android file browser select the file | Open with Cruiser._
