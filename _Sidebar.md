@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[What's new?]]
+* [[How to?]]
 
 **General information**
 * [[Getting started]]
