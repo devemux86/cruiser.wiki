@@ -26,3 +26,7 @@ _B. Direct in the Android file browser select file | Open with Cruiser._
 - How to reverse a route ?
 
 _To reverse a route, long press on the route | In menu select | **Reverse route** | A reversed route is calculated with the selected routing service, such as BRouter (offline)._
+
+- How to fill a route with shaping points with adjustable distance?
+
+_Long-press on a loaded route > 2nd menu screen ("More ...") > "Fill with shaping points"_
