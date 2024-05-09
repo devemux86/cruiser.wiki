@@ -33,4 +33,4 @@ _Long-press on a loaded route > 2nd menu screen ("More ...") > "Fill with shapin
 
 - How to import custom POI gpx (gpz) waypoints inside Cruiser Favorites ?
 
-_| My collection | Favorites | Folder Favorites | 3 dots | More | Import | Select file| New group or update group | Tap disk icon |_
+_| My collection | Favorites | Folder Favorites | 3 dots | More | Import | Select file | New group or update group | Tap disk icon |_
