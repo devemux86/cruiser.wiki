@@ -31,6 +31,6 @@ _To reverse a route, long press on the route | In menu select | **Reverse route*
 
 _Long-press on a loaded route > 2nd menu screen ("More ...") > "Fill with shaping points"_
 
-- How to import POI gpx (gpz) waypoints inside Cruiser Favorites ?
+- How to import custom POI gpx (gpz) waypoints inside Cruiser Favorites ?
 
 _Go to | My collection | Favorites | Folder Favorites | 3 dots | More | Import | Select file to import | New group or update group ?| Tap the disk icon._
