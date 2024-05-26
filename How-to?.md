@@ -1,7 +1,3 @@
-- How to get back the undo redo buttons after closing them by tapping the "X"?
-
-_Long press on the map and find the undo redo at the bottom of the menu dialog._
-
 - How to add a shaping point not causing a recalculation ?
 
 _Long press route and set point (shaping or via)._
