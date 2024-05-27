@@ -34,6 +34,7 @@
 * [[Routing menu]]
 * [[My collection menu]]
 * [[GPS recording menu]]
+* and Settings (see below)
 
 **Settings**
 * [[Routing settings]]
