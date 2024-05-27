@@ -30,3 +30,17 @@ _Long-press on a loaded route > 2nd menu screen ("More ...") > "Fill with shapin
 - How to import custom POI gpx (gpz) waypoints inside Cruiser Favorites ?
 
 _| My collection | Favorites | Folder Favorites | 3 dots | More | Import | Select file | New group or update group | Tap disk icon |_
+
+- How to hide or display the via & shaping & turnpoint icons.
+
+_Menu > Settings > Routing > Appearance > Waypoints._
+
+_The respective icons are displayed if the zoom is > than set._
+
+_Example:_
+
+_- Set Via points (zoom) 13_
+
+_- Set Shaping points (zoom) 14_
+
+_- Set Turn instructions (zoom) 15_
