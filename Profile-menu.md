@@ -1,6 +1,6 @@
 In Cruiser, a "Profile" consists of a routing profile, the application settings and appearance. The "My Collection" (internally-stored routes, tracks and favorites) is not affected.
 
-You can use the default "Car" profile for normal fast-routing A-to-B, and the "Motorcycle" profile tailored to avoid motorways, cities etc. You can also change the "Routing" preference within a profile, so you could use the "Motorcycle" profile all the time, and just change the "Routing" preset from "Fast" to "Curvy" depending on your riding preference that day.  See the [Routing menu](https://github.com/devemux86/cruiser/wiki/Routing-menu) for details.
+You can use the default "Car" profile for normal fast-routing A-to-B, and the "Motorcycle" profile tailored to avoid motorways, cities etc. You can also change the "Routing" preference within a profile, so you could use the "Motorcycle" profile all the time, and just change the "Routing" preset from "Fast" to "Curvy" depending on your riding preference that day.  See the [Routing settings](https://github.com/devemux86/cruiser/wiki/Routing-settings) for details.
 
 ### Managing Profiles
 Tapping the 3 dots on the right-hand side of the Profile menu opens a list of options. From here you can create a new profile (using the existing one as a "base" template), import/export a Profile (for use with another device or safe backup), share the profile to a contact via an application like e-mail or Dropbox, and reset the Profile back to its default configuration.
