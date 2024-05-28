@@ -2,7 +2,7 @@ Whether you're going from A to B or riding a multi-stop tour, it's important to 
 
 Your route may just consist of Start+End points, or include a number of _Shaping Points_ and _Via Points_.
 
-**Routing Settings**: On the [Routing settings](https://github.com/devemux86/cruiser/wiki/Routing-settings) page, you can set a number of "avoidances" and other preferences for your route.
+On the [Routing settings](https://github.com/devemux86/cruiser/wiki/Routing-settings) page, you can set a number of "avoidances" and other preferences for your route.
 
 ### Waypoint types
 
@@ -38,4 +38,4 @@ Both Shaping+Via Points, when imported from an external GPX file, retain the nam
 
 ![cruiser-waypoint-list](https://github.com/devemux86/cruiser/assets/125696109/1b61f6bd-c9d2-472b-9a86-e7729f6b4a05)
 
-From this list, we have a few Via Points with a name/title that makes sense, plus we can see that our 1st fuel-stop is approx 50mi 1hr26 into the journey.
+From this list, we have a few Via Points with a name/title that make sense, plus we can see that our 1st fuel-stop is approx 50mi 1hr26 into the journey.
