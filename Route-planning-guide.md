@@ -4,7 +4,7 @@ Your route may just consist of Start+End points, or include a number of _Shaping
 
 **Routing Settings**: On the [Routing settings](https://github.com/devemux86/cruiser/wiki/Routing-settings) page, you can set a number of "avoidances" and other preferences for your route.
 
-### Waypoints types
+### Waypoint types
 
 * A _**Shaping Point**_ is a route-shaping marker to tell Cruiser (and the routing engine) to take us through this point. An example use would be a long journey that starts with some motorway miles but you wish to ride the last part on some specific roads: by placing a number of Shaping Points you can override the default routing profile.
 * A _**Shaping Point**_ does not necessarily have to be passed. If you have not passed a Shaping Point (e.g. because of a detour) and continue to follow the route, Cruiser will route you to the next Shaping Point (or Via Point) ahead.
