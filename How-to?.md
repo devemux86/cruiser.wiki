@@ -44,3 +44,7 @@ _- Set Via points (zoom) 13_
 _- Set Shaping points (zoom) 14_
 
 _- Set Turn instructions (zoom) 15_
+
+- How to reorder the list items ?
+
+_Reorder by touch and drag the item icons at the left._
