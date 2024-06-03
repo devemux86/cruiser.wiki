@@ -48,3 +48,10 @@ _- Set Turn instructions (zoom) 15_
 - How to reorder the list items ?
 
 _Reorder by touch and drag the item icons at the left._
+
+- How to use the multifunctional buttons in Cruiser.
+
+_A short tap is generally reserved for immediate actions while a long press eventually offers an extra menu._ 
+
+
+
