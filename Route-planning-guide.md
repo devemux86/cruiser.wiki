@@ -6,15 +6,20 @@ On the [Routing settings](https://github.com/devemux86/cruiser/wiki/Routing-sett
 
 ### Waypoint types
 
-* A _**Shaping Point**_ is a route-shaping marker to tell Cruiser (and the routing engine) to take us through this point. An example use would be a long journey that starts with some motorway miles but you wish to ride the last part on some specific roads: by placing a number of Shaping Points you can override the default routing profile.
-* A _**Shaping Point**_ does not necessarily have to be passed. If you have not passed a Shaping Point (e.g. because of a detour) and continue to follow the route, Cruiser will route you to the next Shaping Point (or Via Point) ahead.
+- A **Shaping Point** is a route-shaping marker to tell Cruiser (and the routing engine) to take us through this point. A Shaping Point is not announced at navigation. 
 
-_Top tip:_ Placing a Shaping Point just after each junction/turn is the best practice to follow an alternative route that is near a faster road.
+_Top tip_: An example use would be a long journey that starts with some motorway miles but you wish to ride the last part on some specific roads: by placing a number of Shaping Points you can override the default routing profile.
 
-* A _**Via Point**_ performs the same function as a Shaping Point in the first place but includes the ability for Cruiser to calculate and show distance+time to this point as it's treated like a "stop", eg: fuel, photo, rest.
-* A _**Via Point**_ has to be passed in any case. If you have not passed a Via Point (e.g. because of a detour), Cruiser will try to navigate you back to that Via Point as long as you don't skip it. Only after skipping Cruiser will route you to the next Shaping Point (or Via Point) ahead.
+- A **Via Point** performs the same function as a Shaping Point in the first place. A Via Point is announced at navigation. Cruiser calculates and shows the distance+time to a Via Point as it's treated like a "stop", eg: fuel, photo, rest.
 
-_Top tip:_ A Via Point makes a good marker on a long journey that signals the exit of the motorway, eg: a useful countdown until you get on a more fun road. You can give it a custom name (details further down this page).
+_Top tip_: A Via Point makes a good marker on a long journey that signals the exit of the motorway, eg: a useful countdown until you get on a more fun road. You can give it a custom name (details further down this page).
+
+- Shaping and Via Points do not necessarily have to be passed at navigation. Set the Strict route following rules in Setting/Navigation.
+
+
+- If you have not passed a non strict point (e.g. because of a detour) and continue to follow the route, Cruiser will route you to the next Shaping or Via Point ahead.
+
+- If you have not passed a strict point (e.g. because of a detour), Cruiser will try to navigate you back to that Shaping or Via Point as long as you don't skip it. Only after skipping Cruiser will route you to the next Shaping or Via Point ahead.
 
 ### Waypoints list
 
