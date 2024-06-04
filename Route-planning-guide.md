@@ -14,7 +14,7 @@ _Top tip_: An example use would be a long journey that starts with some motorway
 
 _Top tip_: A Via Point makes a good marker on a long journey that signals the exit of the motorway, eg: a useful countdown until you get on a more fun road. You can give it a custom name (details further down this page).
 
-- Shaping and Via Points do not necessarily have to be passed at navigation. Set the Strict route following rules in Settings / Navigation.
+- Shaping and Via Points do not necessarily have to be passed at navigation. Set the Strict route following rules in Settings/Navigation.
 
 ![image](https://github.com/devemux86/cruiser/assets/54167201/9bc35e5c-2dd8-4f27-9e78-71252d93a3be)
 
