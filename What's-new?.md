@@ -6,9 +6,9 @@ Cruiser 4.0.x is **released**!
 
 The new features of this release, some screenshots and comments to the new version are available in the [release thread](https://github.com/devemux86/cruiser/discussions/522) in Cruiser Discussions.
 
-2024-05-01 - Cruiser 4.0.0 is released<br />
+2024-05-23 - Cruiser 4.0.2 is released<br />
 2024-05-19 - Cruiser 4.0.1 is released<br />
-2024-05-23 - Cruiser 4.0.2 is released
+2024-05-01 - Cruiser 4.0.0 is released
 
 <sub><sup>Image created by Copilot AI</sup></sub>
 
