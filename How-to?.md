@@ -57,6 +57,10 @@ _A short tap is generally reserved for immediate actions while a long press even
 
 _You can set to keep the screen on in "Settings | Application |Screen | Keep screen on"._
 
+- How do you reset the trip odometer to zero again?
+
+_Tap the panel._
+
 
 
 
