@@ -1,33 +1,33 @@
-- How to add a shaping point not causing a recalculation ?
+- How to add a shaping point not causing a recalculation.
 
 _Long press route and set point (shaping or via)._
 _Press OK without moving the map._
 
-- How to save a planned route in My Collection Routes ?
+- How to save a planned route in My Collection Routes.
 
 _Long press on the route and select "Save route"._
 
 - [How to use BRouter profiles ?](https://github.com/devemux86/cruiser/discussions/272#discussion-5475149)
  
-- How to delete a route ?
+- How to delete a route.
 
 _To delete a route, tap the Hamburger menu button | Routing | **Clear**" or long-press on the route and select | **Clear**._
 
-- How to import a gpx (gpz) navigation track ?
+- How to import a gpx (gpz) navigation track.
 
 _A. Hamburger menu | Routing | Import | Set GPX (GPZ) & Overlay+Routing & **Automatic** & Max waypoints (any) | Push the check mark | Select file._
 
 _B. Direct in the Android file browser select file | Open with Cruiser._
 
-- How to reverse a route ?
+- How to reverse a route.
 
 _To reverse a route, long press on the route | In menu select | **Reverse route** | A reversed route is calculated with the selected routing service, such as BRouter (offline)._
 
-- How to fill a route with shaping points with adjustable distance?
+- How to fill a route with shaping points with adjustable distance.
 
 _Long-press on a loaded route > 2nd menu screen ("More ...") > "Fill with shaping points"_
 
-- How to import custom POI gpx (gpz) waypoints inside Cruiser Favorites ?
+- How to import custom POI gpx (gpz) waypoints inside Cruiser Favorites.
 
 _| My collection | Favorites | Folder Favorites | 3 dots | More | Import | Select file | New group or update group | Tap disk icon |_
 
@@ -53,19 +53,19 @@ _Reorder by touch and drag the item icons at the left._
 
 _A short tap is generally reserved for immediate actions while a long press eventually offers an extra menu._ 
 
-- How to keep your screen continuously on during the Navigation ?
+- How to keep your screen continuously on during the Navigation.
 
 _You can set to keep the screen on in "Settings | Application |Screen | Keep screen on"._
 
-- How do you reset the trip odometer to zero again?
+- How do you reset the trip odometer to zero again.
 
 _Tap the panel._
 
-- How to set Strict Route Following ? 
+- How to set Strict Route Following. 
 
 _Cruiser | Hamburger menu | Settings | Navigation | Strict Route following | Tap to set._
 
-- How to display usefull Cruiser app settings hints ?
+- How to display usefull Cruiser app settings hints.
 
 _Cruiser | Hamburger menu (bottom_left) | Settings Icon | Tap the search icon in the top panel | Start to type a key wordt in the Search top panel |_
 
