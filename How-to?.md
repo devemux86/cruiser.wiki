@@ -53,5 +53,10 @@ _Reorder by touch and drag the item icons at the left._
 
 _A short tap is generally reserved for immediate actions while a long press eventually offers an extra menu._ 
 
+- How to keep your screen continuously on during the Navigation?
+
+_You can set to keep the screen on in "Settings | Application |Screen | Keep screen on"._
+
+
 
 
