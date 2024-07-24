@@ -61,9 +61,15 @@ _You can set to keep the screen on in "Settings | Application |Screen | Keep scr
 
 _Tap the panel._
 
-- How to quickly display some usefull Cruiser app service hints ?
+- How to set Strict Route Following ? 
 
-_Open Cruiser > Tap the hamburger menu (bottom_left) > Settings Icon > In the top panel Settings tap the search Icon > IN the Search top panel start to type a key word. Example type scre.... tap the shown result you are interested in._
+_Cruiser | Hamburger menu | Settings | Navigation | Strict Route following | Tap to set._
+
+- How to display usefull Cruiser app settings hints ?
+
+_Cruiser | Hamburger menu (bottom_left) | Settings Icon | Tap the search icon in the top panel | Start to type a key wordt in the Search top panel |_
+
+_Example: type **scre....**  > than tap the shown result item you are interested in._
 
 
 
