@@ -61,6 +61,11 @@ _You can set to keep the screen on in "Settings | Application |Screen | Keep scr
 
 _Tap the panel._
 
+- How to quickly display some usefull Cruiser app service hints ?
+
+_Open Cruiser > Tap the hamburger menu (bottom_left) > Settings Icon > In the top panel Settings tap the search Icon > IN the Search top panel start to type a key word. Example type scre.... tap the shown result you are interested in._
+
+
 
 
 
