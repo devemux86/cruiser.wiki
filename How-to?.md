@@ -71,6 +71,10 @@ _Cruiser | Hamburger menu (bottom_left) | Settings Icon | Tap the search icon in
 
 _Example: type **scre....**  > than tap the shown result item you are interested in._
 
+- How to deactivate the speaking of "calculate new route"?
+
+_Settings | Voice guidance | Advanced | Off route warning._
+
 
 
 
