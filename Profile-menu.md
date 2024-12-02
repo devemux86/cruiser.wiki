@@ -19,7 +19,7 @@ _(the asterisk tells us that it's a custom-made profile)_
 
 We can then change the appearance of Cruiser using the "Application" menu, adjusting the colors and use the "Map" menu to change the theme. Here's an example of the 2 Motorider themes, standard and dark - with a different color-scheme for the panels/text:
 
-![cruiser-day-night](https://github.com/devemux86/cruiser/assets/125696109/ed1aa607-0f82-4a15-8d58-24114283cfca)
+![cruiser-navigation-day-and-night-s](https://github.com/user-attachments/assets/b3db895c-0f30-416a-9442-ff6ee4782a51)
 
 ### Profiles as a "Sandbox"
 
