@@ -67,7 +67,7 @@ _Cruiser | Hamburger menu | Settings | Navigation | Strict Route following | Tap
 
 - How to display usefull Cruiser app settings hints.
 
-_Cruiser | Hamburger menu (bottom_left) | Settings Icon | Tap the search icon in the top panel | Start to type a key wordt in the Search top panel |_
+_Cruiser | Hamburger menu (bottom_left) | Settings Icon | Tap the search icon in the top panel | Start to type a key word in the Search top panel |_
 
 _Example: type **scre....**  > than tap the shown result item you are interested in._
 
