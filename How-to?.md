@@ -79,5 +79,9 @@ _Settings | Voice guidance | Advanced | Off route warning._
 
 _Menu routing | Push a shaping(via)point | Move (do not move) | confirm save._
 
+- How to add a Beeline sections in the Cruiser desktop version ?
+
+_The beeline feature in the desktop version is only offered by ORS (Open route service) online.__By ORS online only, right click a shaping or via point will offer the section profile menu._
+
 
 
