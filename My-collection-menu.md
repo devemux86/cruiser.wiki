@@ -1,5 +1,3 @@
->> work_in_progress 2025-03-15; please do not edit! <<
-
 Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the [ Main > “My collection” ] menu.
 
 The “My collection” menu contains four tiles, the first of which allows you to directly add a new favorite (POI). The remaining three tiles take you to the three main sections:
@@ -9,7 +7,7 @@ The “My collection” menu contains four tiles, the first of which allows you 
 
 ## Add favorite
 
-When clicking on the [ “Add favorite” ] tile [1], a crosshair is displayed - centered on the currently visible map section - which allows you to select the exact location of the new favorite to be added.
+When clicking on the **[ “Add favorite” ]** tile [1], a crosshair is displayed - centered on the currently visible map section - which allows you to select the exact location of the new favorite to be added.
 
 <img src="https://github.com/user-attachments/assets/60a1fa5c-8b2b-4bbe-836c-2f4d74feff3b" width="24%">
 <img src="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c" width="24%">
@@ -24,7 +22,7 @@ After the favorite is stored, it can be shown on the map [6] with its name and d
 
 ## Favorites
 
-Clicking on the [ “Favorites” ] tile [7] opens your collection of favorites (POI).
+Clicking on the **[ “Favorites” ]** tile [7] opens your collection of favorites (POI).
 
 Favorites can be organised in any number of groups, whereby only one “Default” group is available after a new installation of Cruiser.
 
@@ -35,7 +33,7 @@ Favorites can be organised in any number of groups, whereby only one “Default�
 
 ### Favorite groups
 
-By clicking the “three dots menu” next to a group [8] you are offered a context menu with options to manage your favorites collection [9], most of which are self-explanatory:
+By clicking the “**three dots menu**” next to a group [8] you are offered a context menu with options to manage your favorites collection [9], most of which are self-explanatory:
 * New group
 * Edit
 * Icon - _allows you to define an icon, which later is shown on the map for all favorites of that group_
@@ -48,7 +46,7 @@ By clicking the “three dots menu” next to a group [8] you are offered a cont
 
 ### Favorite lists
 
-The same “three dots menu” is available next to each single favorite item within a group, which allows you to manage the selected favorite [10]:
+The same “**three dots menu**” is available next to each single favorite item within a group, which allows you to manage the selected favorite [10]:
 * Edit
 * Center on map - _moves the map and places the favorite in the center of the screen of your device_
 * Select on map - _selects the favorite on the map and allows to involve it in certain navigation steps (e.g. set as destination, define as shaping point, extend existing route to it etc.)_
@@ -60,7 +58,7 @@ The same “three dots menu” is available next to each single favorite item wi
 
 ## Routes
 
-The [ “Routes” ] tile [11] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
+The **[ “Routes” ]** tile [11] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
 <img src="https://github.com/user-attachments/assets/9fe11401-a0a7-4db4-8b02-9824e6b9fcce" width="24%">
 <img src="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e" width="24%">
@@ -69,7 +67,7 @@ The [ “Routes” ] tile [11] brings you to all routes stored in your collectio
 
 ### Route groups
 
-By clicking the “three dots menu” next to a group [12] you are offered a context menu with options to manage your routes collection [13], most of which are self-explanatory:
+By clicking the “**three dots menu**” next to a group [12] you are offered a context menu with options to manage your routes collection [13], most of which are self-explanatory:
 * New group
 * Edit
 * Color - _allows you to define a color for all routes in that group_
@@ -81,7 +79,7 @@ By clicking the “three dots menu” next to a group [12] you are offered a con
 
 ### Route lists
 
-The same “three dots menu” is available next to each single route item within a group, which allows you to manage the selected route [14]:
+The same “**three dots menu**” is available next to each single route item within a group, which allows you to manage the selected route [14]:
 * Edit
 * Color - _allows you to define a specific color for each route; by default, the color defined for the parent group is used_
 * Route diagram - _opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route_
@@ -96,7 +94,7 @@ The same “three dots menu” is available next to each single route item withi
 
 ## Tracks
 
-The [ “Tracks” ] tile [15] brings you to all tracks of your collection. Which also, you name it, can be organised in groups.
+The **[ “Tracks” ]** tile [15] brings you to all tracks of your collection. Which also, you name it, can be organised in groups.
 
 <img src="https://github.com/user-attachments/assets/f86654a6-7083-4c5a-92f0-1ca3e1a9d578" width="24%">
 <img src="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663" width="24%">
@@ -105,7 +103,7 @@ The [ “Tracks” ] tile [15] brings you to all tracks of your collection. Whic
 
 ### Track groups
 
-By clicking the “three dots menu” next to a group [16] you are offered a context menu with options to manage your tracks collection [17], most of which are self-explanatory:
+By clicking the “**three dots menu**” next to a group [16] you are offered a context menu with options to manage your tracks collection [17], most of which are self-explanatory:
 * New group
 * Edit
 * Color - _allows you to define a color for all tracks in that group_
@@ -116,7 +114,7 @@ By clicking the “three dots menu” next to a group [16] you are offered a con
 
 ### Track lists
 
-The same “three dots menu” is available next to each single track item within a group, which allows you to manage the selected track [18]:
+The same “**three dots menu**” is available next to each single track item within a group, which allows you to manage the selected track [18]:
 * Edit
 * Color - _allows you to define a specific color for each track; by default, the color defined for the parent group is used_
 * Track diagram - _opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track_
@@ -139,5 +137,3 @@ Cruiser provides the following functions for all items in “My collection”:
 * Swipe a single track entry to the right: allows to import it, depending on its format; the number of waypoints to be added can be defined
 * Tap the name of any item in “My collection”: mark the item; allows for multi-item-actions
 * Tap & drag the icon of any item in “My collection”: manually (re)order the list
-
->> work_in_progress 2025-03-15; please do not edit! <<
