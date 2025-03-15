@@ -1,7 +1,5 @@
 >> work_in_progress 2025-03-15; please do not edit! <<
 
-
-
 Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the [ Main > “My collection” ] menu.
 
 The “My collection” menu contains four tiles, the first of which allows you to directly add a new favorite (POI). The remaining three tiles take you to the three main sections:
@@ -131,8 +129,15 @@ The same “three dots menu” is available next to each single track item withi
 * Select all
 * Export / Share - _allows you to export the selected track to your phone storage or share it by e.g. mail_
 
+## Swiping / selecting / sorting of items in "My collection"
 
-
-
+Cruiser provides the following functions for all items in “My collection”:
+* Swipe any item to the left: allows to delete the item (needs confirmation)
+* Swipe any group to the right: opens the group and shows all items in it
+* Swipe a single favorite entry to the right: selects and shows the favorite on the map and allows to set it as start point, destination, calculate a rount trip from/to the favorite's location or edit/move/delete or share it
+* Swipe a single route entry to the right: allows to load the route and/or just show it on the map
+* Swipe a single track entry to the right: allows to import it, depending on its format; the number of waypoints to be added can be defined
+* Tap the name of any item in “My collection”: mark the item; allows for multi-item-actions
+* Tap & drag the icon of any item in “My collection”: manually (re)order the list
 
 >> work_in_progress 2025-03-15; please do not edit! <<
