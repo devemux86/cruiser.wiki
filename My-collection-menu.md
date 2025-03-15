@@ -1,5 +1,7 @@
 >> work_in_progress 2025-03-15; please do not edit! <<
 
+
+
 Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the [ Main > “My collection” ] menu.
 
 The “My collection” menu contains four tiles, the first of which allows you to directly add a new favorite (POI). The remaining three tiles take you to the three main sections:
@@ -57,6 +59,44 @@ The same “three dots menu” is available next to each single favorite item wi
 * Sort
 * Select all
 * Export / Share - _allows you to export the selected favorite to your phone storage or share it by e.g. mail_
+
+## Routes
+
+The [ “Routes” ] tile [11] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
+
+<img src="https://github.com/user-attachments/assets/9fe11401-a0a7-4db4-8b02-9824e6b9fcce" width="24%">
+<img src="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e" width="24%">
+<img src="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c" width="24%">
+<img src="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188" width="24%">
+
+### Route groups
+
+By clicking the “three dots menu” next to a group [12] you are offered a context menu with options to manage your routes collection [13], most of which are self-explanatory:
+* New group
+* Edit
+* Color - _allows you to define a color for all routes in that group_
+* Show on map - _when active, all routes of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set_
+* Save planned route - _when a route is currently planned and loaded/shown on the screen, selecting this menu item saves this planned route to the selected group_
+* Delete
+* Import - _starts the import process to add new routes to “My collection” (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)_
+* Export / Share - _allows you to export your routes to your phone storage or share them by e.g. mail_
+
+### Route lists
+
+The same “three dots menu” is available next to each single route item within a group, which allows you to manage the selected route [14]:
+* Edit
+* Color - _allows you to define a specific color for each route; by default, the color defined for the parent group is used_
+* Route diagram - _opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route_
+* Show on map - _when active, the selected route is shown on the map; the zoom level, from which it should be displayed, needs to be set_
+* Load route - _loads the route and allows to edit it or start navigating right away_
+* Overwrite with planned route - _when a route is currently planned and loaded/shown on the screen, selecting this menu item overwrites the selected route with the currently planned one_
+* Change group
+* Delete
+* Sort
+* Select all
+* Export / Share - _allows you to export the selected route to your phone storage or share it by e.g. mail_
+
+
 
 
 >> work_in_progress 2025-03-15; please do not edit! <<
