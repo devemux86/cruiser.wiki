@@ -1,3 +1,17 @@
+## 2025-03-13 - Cruiser 5.3.0 (Beta)
+
+<img align="left" src="https://github.com/user-attachments/assets/f98897f2-07ee-4f98-a856-b347db05612f" width="300px">
+
+There is a new **beta-phase** - Cruiser 5.3.0 (Beta)
+
+New features, suggestions and comments to the new version are available in the [beta thread](https://github.com/devemux86/cruiser/discussions/734) in Cruiser Discussions.
+
+<sub><sup>Image created by Copilot AI</sup></sub>
+
+<br clear="left" />
+
+***
+
 ## 2024-05-01 - Cruiser 4.0.x
 
 <img align="left" src="https://github.com/devemux86/cruiser/assets/145460147/3abd7e71-57b7-4bab-9b8b-4535218d67f3" width="300px">
