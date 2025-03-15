@@ -26,10 +26,10 @@ Clicking on the **[ “Favorites” ]** tile [7] opens your collection of favori
 
 Favorites can be organised in any number of groups, whereby only one “Default” group is available after a new installation of Cruiser.
 
-<img src="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22" width="24%">
-<img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="24%">
-<img src="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767" width="24%">
-<img src="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6" width="24%">
+<a href="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22"><img src="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c"><img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767"><img src="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6"><img src="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6" width="24%"></a>
 
 ### Favorite groups
 
@@ -60,10 +60,10 @@ The same “**three dots menu**” is available next to each single favorite ite
 
 The **[ “Routes” ]** tile [11] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
-<img src="https://github.com/user-attachments/assets/9fe11401-a0a7-4db4-8b02-9824e6b9fcce" width="24%">
-<img src="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e" width="24%">
-<img src="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c" width="24%">
-<img src="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188" width="24%">
+<a href="https://github.com/user-attachments/assets/9fe11401-a0a7-4db4-8b02-9824e6b9fcce"><img src="https://github.com/user-attachments/assets/9fe11401-a0a7-4db4-8b02-9824e6b9fcce" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e"><img src="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c"><img src="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188"><img src="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188" width="24%"></a>
 
 ### Route groups
 
