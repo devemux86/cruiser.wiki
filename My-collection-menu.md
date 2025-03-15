@@ -130,7 +130,7 @@ The same “**three dots menu**” is available next to each single track item w
 ## Swiping / selecting / sorting of items in "My collection"
 
 Cruiser provides the following functions for all items in “My collection”:
-* Swipe any item to the left: allows to delete the item (needs confirmation)
+* Swipe any group or item to the left: allows to delete the item (needs confirmation)
 * Swipe any group to the right: opens the group and shows all items in it
 * Swipe a single favorite entry to the right: selects and shows the favorite on the map and allows to set it as start point, destination, calculate a rount trip from/to the favorite's location or edit/move/delete or share it
 * Swipe a single route entry to the right: allows to load the route and/or just show it on the map
