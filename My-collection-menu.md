@@ -14,7 +14,7 @@ When clicking on the **[ “Add favorite” ]** tile [1], a crosshair is display
 <img src="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b" width="24%">
 <img src="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536" width="24%">
 
-Move the map until the crosshair is at the desired location. Once selected, the location is added as a new favorite by clicking the “checkmark” button [2] on the screen.
+Move the map until the crosshair is at the desired location. When done, the location is added as a new favorite by clicking the “checkmark” button [2] on the screen.
 
 After that, a name [3], an (optional) description [4] and the desired favorite group [5] can be defined. _By default, the location's coordinates are used as the favorite's name and the first of the available favorite groups is selected._
 
