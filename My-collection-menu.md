@@ -94,7 +94,7 @@ The same “**three dots menu**” is available next to each single route item w
 
 ## Tracks
 
-The **[ “Tracks” ]** tile [15] brings you to all tracks of your collection. Which also, you name it, can be organised in groups.
+The **[ “Tracks” ]** tile [15] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
 <img src="https://github.com/user-attachments/assets/f86654a6-7083-4c5a-92f0-1ca3e1a9d578" width="24%">
 <img src="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663" width="24%">
