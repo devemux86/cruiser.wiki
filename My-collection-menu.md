@@ -1,4 +1,4 @@
-Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the [ Main > “My collection” ] menu.
+Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main > “My collection” ]** menu.
 
 The “My collection” menu contains four tiles, the first of which allows you to directly add a new favorite (POI). The remaining three tiles take you to the three main sections:
 * Favorites
