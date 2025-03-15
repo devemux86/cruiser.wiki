@@ -96,6 +96,42 @@ The same “three dots menu” is available next to each single route item withi
 * Select all
 * Export / Share - _allows you to export the selected route to your phone storage or share it by e.g. mail_
 
+## Tracks
+
+The [ “Tracks” ] tile [15] brings you to all tracks of your collection. Which also, you name it, can be organised in groups.
+
+<img src="https://github.com/user-attachments/assets/f86654a6-7083-4c5a-92f0-1ca3e1a9d578" width="24%">
+<img src="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663" width="24%">
+<img src="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c" width="24%">
+<img src="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476" width="24%">
+
+### Track groups
+
+By clicking the “three dots menu” next to a group [16] you are offered a context menu with options to manage your tracks collection [17], most of which are self-explanatory:
+* New group
+* Edit
+* Color - _allows you to define a color for all tracks in that group_
+* Show on map - _when active, all tracks of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set_
+* Delete
+* Import - _starts the import process to add new routes to “My collection” (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)_
+* Export / Share - _allows you to export your tracks to your phone storage or share them by e.g. mail_
+
+### Track lists
+
+The same “three dots menu” is available next to each single track item within a group, which allows you to manage the selected track [18]:
+* Edit
+* Color - _allows you to define a specific color for each track; by default, the color defined for the parent group is used_
+* Track diagram - _opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track_
+* Show on map - _when active, the selected track is shown on the map; the zoom level, from which it should be displayed, needs to be set_
+* Center on map - _moves the map and places the track in the center of the screen of your device_
+* Calculate route - _calculates a route from the given track and allows for directly navigating it_
+* Change group
+* Delete
+* Sort
+* Select all
+* Export / Share - _allows you to export the selected track to your phone storage or share it by e.g. mail_
+
+
 
 
 
