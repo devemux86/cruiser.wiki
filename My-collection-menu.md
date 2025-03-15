@@ -127,7 +127,7 @@ The same “**three dots menu**” is available next to each single track item w
 * Select all
 * Export / Share - _allows you to export the selected track to your phone storage or share it by e.g. mail_
 
-## Swiping / selecting / sorting of items in "My collection"
+## Swiping / selecting / sorting of items
 
 Cruiser provides the following functions for all items in “My collection”:
 * Swipe any group or item to the left: allows to delete the group/item (needs confirmation)
