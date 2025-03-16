@@ -4,7 +4,7 @@
 
 There is a new **beta-phase** - Cruiser 5.3.0 (Beta)
 
-New features, suggestions and comments to the new version are available in the [beta thread](https://github.com/devemux86/cruiser/discussions/734) in Cruiser Discussions.
+New features, suggestions and comments on the new version are discussed in the [beta thread](https://github.com/devemux86/cruiser/discussions/734) in Cruiser Discussions.
 
 <sub><sup>Image created by Copilot AI</sup></sub>
 
