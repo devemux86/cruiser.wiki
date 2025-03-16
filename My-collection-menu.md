@@ -24,7 +24,9 @@ After the favorite is stored, it can be shown on the map [6] with its name and d
 
 You can also easily add your current location during navigation or in follow mode as a favorite to "My collection": simply tap the compass needle and click the [ "Add favorite" ] tile!
 
-By doing this, your current location is directly saved  with date & time as its name to the very first of your favorite groups. The favorite added this way can then be edited (rename, sort in a more suitable group, etc.) when your ride is finished.
+<a href="https://github.com/user-attachments/assets/af99b65b-8b4f-4560-9715-e252577650af"><img src="https://github.com/user-attachments/assets/af99b65b-8b4f-4560-9715-e252577650af" width="24%"></a>
+
+By doing this, your current location is directly saved  with date & time as its name to the very first of your favorite groups. The favorite can then be edited (renamed, sorted in a more suitable group, etc.) when your ride is finished.
 
 ## Favorites
 
