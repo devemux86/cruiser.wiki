@@ -7,7 +7,7 @@ Tapping the 3 dots on the right-hand side of the Profile menu opens a list of op
 
 The Profiles can be removed by swiping them to the left. You must then confirm the deletion.
 
-Reorder of the Profiles items is done by dragging the icon at the left.
+Reorder of the profile items is done by dragging the icon at the left.
 
 ### Day/Night Profile
 
