@@ -2,7 +2,7 @@ When Cruiser starts up for the first time, an online map will attempt to load. Y
 
 The app's **main UI** in general looks as follows:
 
-<a href="https://github.com/user-attachments/assets/626d9c08-2274-4a68-9e08-0b8b154434fd"><img align="left" style="margin-right: 30px;" src="https://github.com/user-attachments/assets/626d9c08-2274-4a68-9e08-0b8b154434fd" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/626d9c08-2274-4a68-9e08-0b8b154434fd"><img align="left" style="margin: 0 25px 0 0" src="https://github.com/user-attachments/assets/626d9c08-2274-4a68-9e08-0b8b154434fd" width="24%"></a>
 
 1. Indicator of your current location
 1. Compass rose
