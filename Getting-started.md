@@ -14,6 +14,8 @@ The app's **main UI** in general looks as follows:
 1. GPS/location button (also used to start follow mode)
 1. Current map zoom
 
+<br clear="left" />
+
 From here, you have a variety of options:
 
 * Explore the various menus, options and settings to learn the power of Cruiser
