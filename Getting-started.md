@@ -1,15 +1,29 @@
-When you run Cruiser for the first time, an online map will attempt to load. If you press the "target" GPS/Location button, you'll be asked if you wish to allow Cruiser to access your location (select _"Yes"_) and the map will zoom into your current location, identified with a small colored circle.
+When Cruiser starts up for the first time, an online map will attempt to load. You'll be asked if you wish to allow Cruiser to access your current location (select _"Yes"_) and the map will zoom into your current location, identified with a small colored circle.
+
+The app's **main UI** in general looks as follows:
+
+<a href="https://github.com/user-attachments/assets/626d9c08-2274-4a68-9e08-0b8b154434fd"><img src="https://github.com/user-attachments/assets/626d9c08-2274-4a68-9e08-0b8b154434fd" width="24%"></a>
+
+[1] Indicator of your current location
+[2] Compass rose
+[3] Search button (for the integrated offline search)
+[4] Navigation button (to start navigation or simulation of a route)
+[5] Main menu button
+[6] Zoom-in button
+[7] Zoom-out button
+[8] GPS/location button (also used to start follow mode)
+[9] Current map zoom
 
 From here, you have a variety of options:
 
+* Explore the various menus, options and settings to learn the power of Cruiser
 * Download an [offline map](https://github.com/devemux86/cruiser/wiki/Offline-maps-guide), plus routing and POI data
-* Import a list of Favorites/Waypoints (eg: GPX file), aka: [My Collection](https://github.com/devemux86/cruiser/wiki/My-collection-menu)
+* Import a list of favorites/waypoints (eg: GPX file), aka: [My collection](https://github.com/devemux86/cruiser/wiki/My-collection-menu)
 * Customize the look of Cruiser
-* Explore the various menus to learn the power of Cruiser
-* Go for a ride, [recording](https://github.com/devemux86/cruiser/wiki/GPS-recording-guide) the GPX "Track" for later analysis
+* Go for a ride, and [record](https://github.com/devemux86/cruiser/wiki/GPS-recording-guide) it as a GPX "track" for later analysis
 
-Most of the way Cruiser looks can be tailored exactly as you wish: If you prefer large "glove-friendly" buttons, that's possible. The information panels can be enabled+positioned as required - their color also. The map themes (several are included) offer several colored road styles including a "dark" theme for night-time riding.
+Most of the way Cruiser looks can be tailored exactly as you wish. If you prefer large "glove-friendly" buttons, that's possible. The information panels can be enabled and positioned as required, incl. their color. The map themes (several are included) offer differently colored road styles, including an option for a "dark" UI/theme for night-time riding.
 
-Starting a route is as simple as moving the map to where you wish to go, a long-press and set the "End" point. A cross-hair target icon allows you to position the point accurately - however this is _not_ critical for road routes as BRouter will route you via the nearest road.
+Starting a route is as simple as moving the map to where you wish to go, long-press the desired destination on the map (a crosshair target icon allows you to position the point accurately) and set the "End" point. However the exact position is _not_ critical for road routes as the "BRouter" routing engine (if used) will route you via the nearest road.
 
-GPX is a common format for route planning+sharing - these can be loaded as an "Overlay" (ie: follow the line) or as a navigating route. Route enhancements such as Shaping Points and Via Points are also natively handled - more on these over on the [Route Planning Guide](https://github.com/devemux86/cruiser/wiki/Route-planning-guide).
+GPX is a common format for route planning and sharing - these can be loaded as an "overlay" (i.e. "follow the line") or as a navigation route. Route enhancements such as shaping points (SPs) and via points (VPs) are also natively handled - more on these over on the [Route planning guide](https://github.com/devemux86/cruiser/wiki/Route-planning-guide).
