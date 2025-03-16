@@ -2,14 +2,14 @@ In Cruiser, a "Profile" consists of a routing profile, the application settings 
 
 You can use the default "Car" profile for normal fast-routing A-to-B, and the "Motorcycle" profile tailored to avoid motorways, cities etc. You can also change the "Routing" preference within a profile, so you could use the "Motorcycle" profile all the time, and just change the "Routing" preset from "Fast" to "Curvy" depending on your riding preference that day.  See the [Routing settings](https://github.com/devemux86/cruiser/wiki/Routing-settings) for details.
 
-### Managing Profiles
+### Managing profiles
 
 Tapping the “**three dots menu**” next to a profile (or long-pressing a profile's name) opens a list of options. From here you can activate, create a new profile (using the existing one as a "base" template), edit the profile, change its type, reset it to its default configuration, import/export it (e.g. for use with another device or to store as a backup) or share the profile to a contact via an application like e-mail or Dropbox.
 
-A profile can be removed by swiping it to the left (needs confirmation).
+A profile can be removed by swiping it to the left (needs confirmation).  
 The profile list can be reordered by tapping & dragging the profile icons on the left.
 
-### Day/Night Profile
+### Day/night profile
 
 Another way of using a Profile is to customize Cruiser for both day and night operation - for night-time use you will probably want a dark-themed map with the information panels having a subtle background color.
 
