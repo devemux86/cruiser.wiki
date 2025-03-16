@@ -11,7 +11,7 @@ The profile list can be reordered by tapping & dragging the profile icons on the
 
 ### Day/night profile
 
-Another way of using a Profile is to customize Cruiser for both day and night operation - for night-time use you will probably want a dark-themed map with the information panels having a subtle background color.
+Another way of using a profile is to customize Cruiser for both day and night operation - for night-time use you will probably want a dark-themed map with the information panels having a subtle background color.
 
 In our Profile menu, we have created a duplicate of our normal "Motorcycle" profile and named it "Night Mode":
 
@@ -25,4 +25,4 @@ We can then change the appearance of Cruiser using the "Application" menu, adjus
 
 ### Profiles as a "Sandbox"
 
-If you wish to experiment with a range of settings and routing configurations, a 2nd Profile makes an ideal test environment. This will allow you to instantly switch back to your standard layout/settings if needed.
+If you wish to experiment with a range of settings and routing configurations, a 2nd profile makes an ideal test environment. This will allow you to instantly switch back to your standard layout/settings if needed.
