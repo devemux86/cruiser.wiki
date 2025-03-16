@@ -1,4 +1,4 @@
-When Cruiser starts up for the first time, an online map will attempt to load. You'll be asked if you wish to allow Cruiser to access your current location (select _"Yes"_) and the map will zoom into your current location, identified with a small colored circle.
+When Cruiser starts up for the first time, an online map will attempt to load. You'll be asked if you wish to allow Cruiser to access your current location (select _"Yes"_) and the map will zoom into that place, identified with a small colored circle.
 
 The app's **main UI** in general looks as follows:
 
