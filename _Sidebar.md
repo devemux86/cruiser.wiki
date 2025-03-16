@@ -11,7 +11,6 @@
 * [[Offline maps guide]]
 * [[GPS recording guide]]
 * [[Favorites guide]]
-* [[Frequently asked questions (FAQ)]]
 
 <!--
 <details>
