@@ -44,5 +44,6 @@
 * [[Map settings]]
 * [[Search settings]]
 * [[Application settings]]
+* [[Subscriptions]]
 
 <br />
