@@ -4,15 +4,15 @@ The app's **main UI** in general looks as follows:
 
 <a href="https://github.com/user-attachments/assets/626d9c08-2274-4a68-9e08-0b8b154434fd"><img src="https://github.com/user-attachments/assets/626d9c08-2274-4a68-9e08-0b8b154434fd" width="24%"></a>
 
-[1] Indicator of your current location
-[2] Compass rose
-[3] Search button (for the integrated offline search)
-[4] Navigation button (to start navigation or simulation of a route)
-[5] Main menu button
-[6] Zoom-in button
-[7] Zoom-out button
-[8] GPS/location button (also used to start follow mode)
-[9] Current map zoom
+* [1] Indicator of your current location
+* [2] Compass rose
+* [3] Search button (for the integrated offline search)
+* [4] Navigation button (to start navigation or simulation of a route)
+* [5] Main menu button
+* [6] Zoom-in button
+* [7] Zoom-out button
+* [8] GPS/location button (also used to start follow mode)
+* [9] Current map zoom
 
 From here, you have a variety of options:
 
