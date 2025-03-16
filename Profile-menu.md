@@ -7,6 +7,8 @@ Tapping the 3 dots on the right-hand side of the Profile menu opens a list of op
 
 The Profiles can be removed by swiping them to the left. You must then confirm the deletion.
 
+Reorder of the Profiles items is done by dragging the icon at the left.
+
 ### Day/Night Profile
 
 Another way of using a Profile is to customize Cruiser for both day and night operation - for night-time use you will probably want a dark-themed map with the information panels having a subtle background color.
