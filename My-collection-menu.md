@@ -18,7 +18,13 @@ Move the map until the crosshair is at the desired location. When done, the loca
 
 After that, a name [3], an (optional) description [4] and the desired favorite group [5] can be defined. _By default, the location's coordinates are used as the favorite's name and the first of the available favorite groups is selected._
 
-After the favorite is stored, it can be shown on the map [6] with its name and description, as well as the defined icon and color of the selected group. 
+After the favorite is stored, it can be shown on the map [6] with its name and description, as well as the defined icon and color of the selected group.
+
+### Pro-tip
+
+You can also easily add your current location during navigation or in follow mode as a favorite to "My collection": simply tap the compass needle and click the [ "Add favorite" ] tile!
+
+By doing this, your current location is directly saved  with date & time as its name to the very first of your favorite groups. The favorite added this way can then be edited (rename, sort in a more suitable group, etc.) when your ride is finished.
 
 ## Favorites
 
