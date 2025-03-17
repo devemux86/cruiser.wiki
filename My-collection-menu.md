@@ -53,7 +53,7 @@ By clicking the “**three dots menu**” next to a group [8] you are offered a 
 * Import - _starts the import process to add new favorites to “My collection” (*.gpx, *.gpz, *.geojson and *.zip are supported formats)_
 * Export / Share - _allows you to export your favorites to your phone storage or share them by e.g. mail_
 
-By just tapping the name of a group (or swiping it to the right), it is opened and shows all contained items.
+By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
 
 ### Favorite lists
 
@@ -88,7 +88,7 @@ By clicking the “**three dots menu**” next to a group [12] you are offered a
 * Import - _starts the import process to add new routes to “My collection” (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)_
 * Export / Share - _allows you to export your routes to your phone storage or share them by e.g. mail_
 
-By just tapping the name of a group (or swiping it to the right), it is opened and shows all contained items.
+By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
 
 ### Route lists
 
@@ -125,7 +125,7 @@ By clicking the “**three dots menu**” next to a group [16] you are offered a
 * Import - _starts the import process to add new routes to “My collection” (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)_
 * Export / Share - _allows you to export your tracks to your phone storage or share them by e.g. mail_
 
-By just tapping the name of a group (or swiping it to the right), it is opened and shows all contained items.
+By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
 
 ### Track lists
 
