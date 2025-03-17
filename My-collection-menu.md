@@ -33,7 +33,7 @@ By doing this, your current location is directly saved - with date & time as its
 
 Clicking on the **[ “Favorites” ]** tile [7] opens your collection of favorites (POI).
 
-Favorites can be organised in any number of groups, whereby only one “Default” group is available after a new installation of Cruiser.
+Favorites can be organised in any number of groups, whereby only the “Default” group as well as the group for "No-go areas" is available after a new installation of Cruiser.
 
 <a href="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22"><img src="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c"><img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="24%"></a>
@@ -49,7 +49,7 @@ By clicking the “**three dots menu**” next to a group [8] (or by **long-pres
 * Color - _allows you to define a color for that ^^ icon_
 * Show on map - _when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set_
 * Use in navigation - _when active, the favorites of that group can be used during navigation and announced as “nearby favorites”_
-* Delete
+* Delete - _note: the very first group shown in your list as well as the "No-go areas" group can't be deleted!_
 * Import - _starts the import process to add new favorites to “My collection” (*.gpx, *.gpz, *.geojson and *.zip are supported formats)_
 * Export / Share - _allows you to export your favorites to your phone storage or share them by e.g. mail_
 
