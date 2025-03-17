@@ -1,4 +1,4 @@
-Cruiser is available as a free app as well as "Cruiser Pro", which offers the following benefits in addition:
+Cruiser is available as a free app as well as a "Pro" version, which offers the following benefits in addition:
 * Voice navigation
 * Different route profiles for sections
 * No-go areas
