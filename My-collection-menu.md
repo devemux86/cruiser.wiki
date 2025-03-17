@@ -144,5 +144,5 @@ Cruiser provides the following functions for all items in “My collection”:
 * Swipe a single favorite entry to the right: selects and shows the favorite on the map and allows to set it as start point, destination, calculate a rount trip from/to the favorite's location or edit/move/delete or share it
 * Swipe a single route entry to the right: allows to load the route and/or just show it on the map
 * Swipe a single track entry to the right: allows to import it, depending on its format; the number of waypoints to be added can be defined
-* Tap the name of any ~~group or~~ item in “My collection”: mark the ~~group or~~item; allows for multi-item-actions
+* Tap the name of any ~~group or~~ item in “My collection”: mark the ~~group or~~ item; allows for multi-item-actions
 * Tap & drag the icon of any group or item in “My collection”: manually (re)order the list
