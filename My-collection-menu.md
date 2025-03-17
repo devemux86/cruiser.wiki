@@ -65,7 +65,7 @@ The same “**three dots menu**” is available next to each single favorite ite
 * Delete
 * Sort
 * Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
-* Export / Share - _allows you to export the selected favorite to your phone storage or share it by e.g. mail_
+* Export / Share - _allows you to export the selected favorite(s) to your phone storage or share it by e.g. mail_
 
 ## Routes
 
@@ -103,7 +103,7 @@ The same “**three dots menu**” is available next to each single route item w
 * Delete
 * Sort
 * Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
-* Export / Share - _allows you to export the selected route to your phone storage or share it by e.g. mail_
+* Export / Share - _allows you to export the selected route(s) to your phone storage or share it by e.g. mail_
 
 ## Tracks
 
@@ -140,7 +140,7 @@ The same “**three dots menu**” is available next to each single track item w
 * Delete
 * Sort
 * Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
-* Export / Share - _allows you to export the selected track to your phone storage or share it by e.g. mail_
+* Export / Share - _allows you to export the selected track(s) to your phone storage or share it by e.g. mail_
 
 ## Swiping / selecting / sorting of items
 
