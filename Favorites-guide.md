@@ -1,1 +1,3 @@
-Favorites guide
+The base functionality of handling all types of favorites in Cruiser is explained on the [[My collection menu]] page.
+
+Nevertheless a more in-depth guide regarding favorites should be added here asap...
