@@ -13,4 +13,4 @@ If you decide to switch to Cruiser Pro you can choose between two subscription t
 * € 1,49 per month
 * € 9,99 for a yearly subscription
 
-_(Subscription prices as current as of March 16, 2025 - prices may change in the future)_
+_(Subscription prices as current as of March 2025 - prices may change in the future)_
