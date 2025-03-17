@@ -27,7 +27,7 @@ You can also easily add your current location during navigation or in follow mod
 <a href="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce"><img src="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/af99b65b-8b4f-4560-9715-e252577650af"><img src="https://github.com/user-attachments/assets/af99b65b-8b4f-4560-9715-e252577650af" width="24%"></a>
 
-By doing this, your current location is directly saved - with date & time as its - name to the very first of your favorite groups. The favorite can then be edited (renamed, sorted in a more suitable group, etc.) when your ride is finished.
+By doing this, your current location is directly saved - with date & time as its name - to the very first of your favorite groups. The favorite can then be edited (renamed, sorted in a more suitable group, etc.) when your ride is finished.
 
 ## Favorites
 
