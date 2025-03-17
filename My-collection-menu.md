@@ -57,7 +57,7 @@ By just **tapping the name** of a group (or swiping it to the right), it is open
 
 ### Favorite lists
 
-The same “**three dots menu**” is available next to each single favorite item within a group. By clicking it (or by **long-pressing the item's name**), the item-specific context menu is opened which allows you to manage the selected favorite [10]:
+The same “**three dots menu**” is available next to each single favorite item within a group. By clicking it (or by **long-pressing the favorite's name**), the item-specific context menu is opened which allows you to manage the selected favorite [10]:
 * Edit
 * Center on map - _moves the map and places the favorite in the center of the screen of your device_
 * Select on map - _selects the favorite on the map and allows to involve it in certain navigation steps (e.g. set as destination, define as shaping point, extend existing route to it etc.)_
@@ -92,7 +92,7 @@ By just **tapping the name** of a group (or swiping it to the right), it is open
 
 ### Route lists
 
-The same “**three dots menu**” is available next to each single route item within a group. By clicking it (or by **long-pressing the item's name**), the item-specific context menu is opened which allows you to manage the selected route [14]:
+The same “**three dots menu**” is available next to each single route item within a group. By clicking it (or by **long-pressing the route's name**), the item-specific context menu is opened which allows you to manage the selected route [14]:
 * Edit
 * Color - _allows you to define a specific color for each route; by default, the color defined for the parent group is used_
 * Route diagram - _opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route_
@@ -129,7 +129,7 @@ By just **tapping the name** of a group (or swiping it to the right), it is open
 
 ### Track lists
 
-The same “**three dots menu**” is available next to each single track item within a group. By clicking it (or by **long-pressing the item's name**), the item-specific context menu is opened which allows you to manage the selected track [18]:
+The same “**three dots menu**” is available next to each single track item within a group. By clicking it (or by **long-pressing the track's name**), the item-specific context menu is opened which allows you to manage the selected track [18]:
 * Edit
 * Color - _allows you to define a specific color for each track; by default, the color defined for the parent group is used_
 * Track diagram - _opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track_
