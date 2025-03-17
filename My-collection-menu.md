@@ -20,7 +20,7 @@ After that, a name [3], an (optional) description [4] and the desired favorite g
 
 After the favorite is stored, it can be shown on the map [6] with its name and description, as well as the defined icon and color of the selected group.
 
-### Pro-tip
+### ProTip!
 
 You can also easily add your current location during navigation or in follow mode as a favorite to "My collection": simply tap the compass needle and click the [ "Add favorite" ] tile!
 
