@@ -6,8 +6,8 @@ When activated, Cruiser tries to animate the map display between 2 GPS signals d
 
 When activated, your current location is set to be at the arrow tip of the location indiator [1] during navigation. This allows to have a bit more visibility in front of the arrow, especially at very high zoom levels. If deactivated, your location is set to be in the center of the location indicator [2] during navigation.
 
-<img src="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a" width="24%">
-<img src="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50" width="24%">
+<a href="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a"><img src="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50"><img src="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50" width="24%"></a>
 
 ## Location service
 
