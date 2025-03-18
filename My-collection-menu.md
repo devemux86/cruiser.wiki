@@ -49,7 +49,7 @@ By clicking the “**three dots menu**” next to a group [8] (or by **long-pres
 * Color - _allows you to define a color for that ^^ icon_
 * Show on map - _when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set_
 * Use in navigation - _when active, the favorites of that group can be used during navigation and announced as “nearby favorites”_
-* Delete - _note: the very first group shown in your list as well as the "No-go areas" group can't be deleted!_
+* Delete - _note: the very first group of your list as well as the "No-go areas" group can't be deleted!_
 * Import - _starts the import process to add new favorites to “My collection” (*.gpx, *.gpz, *.geojson and *.zip are supported formats)_
 * Export / Share - _allows you to export your favorites to your phone storage or share them by e.g. mail_
 
