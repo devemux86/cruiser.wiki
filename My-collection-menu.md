@@ -146,7 +146,7 @@ A similar “**three dots menu**” is available next to each single track item 
 
 Cruiser provides the following functions for all items in “My collection”:
 * Swipe any group or item to the left - _allows to delete the group/item (needs confirmation)_
-* Swipe any group to the right or tap its name - _opens the group and shows all items in it_
+* Swipe any group to the right or just tap its name - _opens the group and shows all items in it_
 * Swipe a single favorite entry to the right - _selects and shows the favorite on the map and allows to set it as start point, destination, calculate a rount trip from/to the favorite's location or edit/move/delete or share it_
 * Swipe a single route entry to the right - _allows to load the route and/or just show it on the map_
 * Swipe a single track entry to the right - _allows to import it, depending on its format; the number of waypoints to be added can be defined_
