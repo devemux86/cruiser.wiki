@@ -19,7 +19,7 @@ You can switch between different location service providers and see which one wo
 
 * Location color - _changes the color of the location circle_
 * Location size - _changes the size of the location circle; possible range from 50% up to 200%_
-* Location circle - _"Default" (fixed circle diameter); "Accuracy" (variable circle diameter); "Off" (no circle)_
+* Location circle - _"Default" (fixed circle diameter); "Accuracy" (variable circle diameter depending on GPS signal); "Off" (no circle)_
 
 ## Advanced
 
