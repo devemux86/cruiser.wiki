@@ -22,7 +22,7 @@ After the favorite is stored, it can be shown on the map [6] with its name and d
 
 ### ProTip!
 
-You can also easily add your current location during navigation or in follow mode as a favorite to "My collection": simply tap the compass needle and click the [ "Add favorite" ] tile!
+You can also easily add your current location as a favorite to "My collection" during navigation or in follow mode: simply **tap the compass needle** and click the **[ "Add favorite" ]** tile!
 
 <a href="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce"><img src="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623"><img src="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623" width="24%"></a>
@@ -33,7 +33,7 @@ By doing this, your current location is directly saved - with date & time as its
 
 Clicking on the **[ “Favorites” ]** tile [7] opens your collection of favorites (POI).
 
-Favorites can be organised in any number of groups, whereby only the “Default” group as well as the group for "No-go areas" is available after a new installation of Cruiser.
+Favorites can be organised in any number of groups, whereby the “Default” group as well as the group for "No-go areas" are already available after a new installation of Cruiser.
 
 <a href="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22"><img src="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c"><img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="24%"></a>
