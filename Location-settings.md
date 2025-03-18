@@ -13,7 +13,7 @@ When activated, your current location is set to be at the arrow tip of the locat
 
 You can switch between different location service providers and see which one works better on your device.
 * Google Play Service
-* Andriod API
+* Android API
 
 ## Appearance
 
