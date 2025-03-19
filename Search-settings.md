@@ -1,4 +1,4 @@
-Cruiser offers an integrated (offline) search which helps you finding locations, routes, POIs etc.
+Cruiser offers an integrated (offline) search which helps you finding locations, routes, POI etc.
 
 ### Search
 
