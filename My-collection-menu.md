@@ -22,7 +22,7 @@ After the favorite is stored, it can be shown on the map [6] with its name and d
 
 ### ProTip!
 
-You can also easily add your current location as a favorite to "My collection" during navigation or in follow mode: simply **tap the compass needle** and click the **[ "Add favorite" ]** tile!
+You can easily add your current location as a favorite to "My collection" also during navigation or in follow mode: simply **tap the compass needle** and click the **[ "Add favorite" ]** tile!
 
 <a href="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce"><img src="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623"><img src="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623" width="24%"></a>
