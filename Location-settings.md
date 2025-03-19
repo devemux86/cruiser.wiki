@@ -1,3 +1,11 @@
+The Location settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Location” ]**.
+
+<a href="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0"><img src="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/fcc8e1e6-6b51-493e-a419-977ff8f3aa2e"><img src="https://github.com/user-attachments/assets/fcc8e1e6-6b51-493e-a419-977ff8f3aa2e" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/c2b37c9f-1217-4f51-97fd-3965d42d2f86"><img src="https://github.com/user-attachments/assets/c2b37c9f-1217-4f51-97fd-3965d42d2f86" width="24%"></a>
+
+The following settings can be applied (current as of Cruiser 5.3.0-b7):
+
 ## Animated location 
 
 When activated, Cruiser tries to animate the map display between 2 GPS signals during navigation. Background: The GPS signal is updated only once a second. The result is, that the map display looks smoother, while driving.
@@ -18,10 +26,10 @@ You can switch between different location service providers and see which one wo
 ## Appearance
 
 * **Location color** - _changes the color of the location circle_
-* **Location size** - _changes the size of the location circle; possible range from 50% up to 200%_
+* **Location size** - _changes the size of the location circle; possible range 50-200%_
 * **Location circle** - _"Default" (fixed circle diameter); "Accuracy" (variable circle diameter depending on GPS signal accuracy); "Off" (no circle)_
 
 ## Advanced
 
-* **Auto center map view** - _defines after how many seconds the map is again centered at the current location after it has been moved manually_
-* **Orientation threshold** - _defines at what speed the map is again centered in the direction in which you are moving_
+* **Auto center map view** - _defines after how many seconds the map is again centered at the current location after it has been moved manually; possible range 5-90 s_
+* **Orientation threshold** - _defines at what speed the map is again centered in the direction in which you are moving; possible range 0-30 km/h_
