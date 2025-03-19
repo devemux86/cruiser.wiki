@@ -16,5 +16,5 @@ You can choose the color in which POIs are displayed on the map. In addition to 
 ### Advanced
 
 * **Service** - _choose between "GraphHopper" and "OpenRouteService"_
-* **What's here?** - _when long-pressing any point on the map, you can select the [ "More ..." ] > [ "What's here?" ] tile which then displays all POIs at the selected location within the radius defined here; possible range from 10 m up to 1 km_
+* **What's here?** - _when long-pressing any point on the map, you can select the **[ "More ..." ]** > **[ "What's here?" ]** tile which then displays all POIs at the selected location within the radius defined here; possible range from 10 m up to 1 km_
 * **Offline search (zoom)** - _tbd._
