@@ -4,7 +4,7 @@ The Location settings of Cruiser can be accessed via **[ Main ] > [ â€œSettingsâ
 <a href="https://github.com/user-attachments/assets/fcc8e1e6-6b51-493e-a419-977ff8f3aa2e"><img src="https://github.com/user-attachments/assets/fcc8e1e6-6b51-493e-a419-977ff8f3aa2e" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/c2b37c9f-1217-4f51-97fd-3965d42d2f86"><img src="https://github.com/user-attachments/assets/c2b37c9f-1217-4f51-97fd-3965d42d2f86" width="24%"></a>
 
-The following settings can be applied (current as of Cruiser 5.3.0-b7):
+The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
 
 ## Animated location 
 
