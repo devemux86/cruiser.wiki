@@ -32,4 +32,4 @@ You can switch between different location service providers and see which one wo
 ## Advanced
 
 * **Auto center map view** - _defines after how many seconds the map is again centered at the current location after it has been moved manually; possible range 5-90 s_
-* **Orientation threshold** - _defines at what speed the map is again centered in the direction in which you are moving; possible range 0-30 km/h_
+* **Orientation threshold** - _defines at what speed the map is again centered when moving; possible range 0-30 km/h_
