@@ -5,7 +5,7 @@ The “My collection” menu contains four tiles, the first of which allows you 
 * Routes
 * Tracks
 
-### Add favorite
+## Add favorite
 
 When clicking on the **[ “Add favorite” ]** tile [1], a crosshair is displayed - centered on the currently visible map section - which allows you to select the exact location of the new favorite to be added.
 
@@ -20,7 +20,7 @@ After that, a name [3], a description [4] and the desired favorite group [5] can
 
 After the favorite is stored, it can be shown on the map [6] with its name and description, as well as the defined icon and color of the selected group.
 
-#### ProTip!
+### ProTip!
 
 You can easily add your current location as a favorite to "My collection" also during navigation or in follow mode: simply **tap the compass needle** and click the **[ "Add favorite" ]** tile!
 
@@ -29,7 +29,7 @@ You can easily add your current location as a favorite to "My collection" also d
 
 By doing this, your current location is directly saved - with date & time as its name - to the very first of your favorite groups. The favorite can then be edited (renamed, sorted in a more suitable group, etc.) when your ride is finished.
 
-### Favorites
+## Favorites
 
 Clicking on the **[ “Favorites” ]** tile [7] opens your collection of favorites (POI).
 
@@ -40,7 +40,7 @@ Favorites can be organised in any number of groups, whereby the “Default” gr
 <a href="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767"><img src="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6"><img src="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6" width="24%"></a>
 
-#### Favorite groups
+### Favorite groups
 
 By clicking the “**three dots menu**” next to a group [8] (or by **long-pressing its name**) you are offered a context menu with options to manage your favorites collection [9], most of which are self-explanatory:
 * New group
@@ -55,7 +55,7 @@ By clicking the “**three dots menu**” next to a group [8] (or by **long-pres
 
 By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
 
-#### Favorite lists
+### Favorite lists
 
 A similar “**three dots menu**” is available next to each single favorite item within a group. By clicking it (or by **long-pressing the favorite's name**), the item-specific context menu is opened which allows you to manage the selected favorite [10]:
 * Edit
@@ -67,7 +67,7 @@ A similar “**three dots menu**” is available next to each single favorite it
 * Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
 * Export / Share - _allows you to export the selected favorite(s) to your phone storage or share it by e.g. mail_
 
-### Routes
+## Routes
 
 The **[ “Routes” ]** tile [11] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
@@ -76,7 +76,7 @@ The **[ “Routes” ]** tile [11] brings you to all routes stored in your colle
 <a href="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c"><img src="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188"><img src="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188" width="24%"></a>
 
-#### Route groups
+### Route groups
 
 By clicking the “**three dots menu**” next to a group [12] (or by **long-pressing its name**) you are offered a context menu with options to manage your routes collection [13], most of which are self-explanatory:
 * New group
@@ -90,7 +90,7 @@ By clicking the “**three dots menu**” next to a group [12] (or by **long-pre
 
 By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
 
-#### Route lists
+### Route lists
 
 A similar “**three dots menu**” is available next to each single route item within a group. By clicking it (or by **long-pressing the route's name**), the item-specific context menu is opened which allows you to manage the selected route [14]:
 * Edit
@@ -105,7 +105,7 @@ A similar “**three dots menu**” is available next to each single route item 
 * Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
 * Export / Share - _allows you to export the selected route(s) to your phone storage or share it by e.g. mail_
 
-### Tracks
+## Tracks
 
 The **[ “Tracks” ]** tile [15] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
@@ -114,7 +114,7 @@ The **[ “Tracks” ]** tile [15] brings you to all tracks of your collection. 
 <a href="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c"><img src="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476"><img src="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476" width="24%"></a>
 
-#### Track groups
+### Track groups
 
 By clicking the “**three dots menu**” next to a group [16] (or by **long-pressing its name**) you are offered a context menu with options to manage your tracks collection [17], most of which are self-explanatory:
 * New group
@@ -127,7 +127,7 @@ By clicking the “**three dots menu**” next to a group [16] (or by **long-pre
 
 By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
 
-#### Track lists
+### Track lists
 
 A similar “**three dots menu**” is available next to each single track item within a group. By clicking it (or by **long-pressing the track's name**), the item-specific context menu is opened which allows you to manage the selected track [18]:
 * Edit
@@ -142,7 +142,7 @@ A similar “**three dots menu**” is available next to each single track item 
 * Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
 * Export / Share - _allows you to export the selected track(s) to your phone storage or share it by e.g. mail_
 
-### Swiping / selecting / sorting of items
+## Swiping / selecting / sorting of items
 
 Cruiser provides the following functions for all items in “My collection”:
 * Swipe any group or item to the left - _allows to delete the group/item (needs confirmation)_
