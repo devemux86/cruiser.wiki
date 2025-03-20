@@ -10,8 +10,8 @@ The following settings can be applied (current as of Cruiser 5.3.0-b7):
 
 When activated, the direction your device is currently pointed to is shown below the compass [1] on the screen. If deactivated, the compass just shows the magnetic needle [2].
 
-<a href=""><img src="" width="24%"></a>
-<a href=""><img src="" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/8ae0a69f-c468-4331-98d0-80aea7e87b7f"><img src="https://github.com/user-attachments/assets/8ae0a69f-c468-4331-98d0-80aea7e87b7f" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/b675a305-6be3-4e83-bed4-2c01e3cf1f22"><img src="https://github.com/user-attachments/assets/b675a305-6be3-4e83-bed4-2c01e3cf1f22" width="24%"></a>
 
 ## Zoom with volume keys
 
