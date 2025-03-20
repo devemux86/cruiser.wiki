@@ -43,7 +43,7 @@ When activated, the map zoom in Cruiser can be additionally increased/decreased 
   * "Line width" - _width of lines on the map; possible range 50-300%_
 * **Markers**
   * "Icon size" - _display size of the icons on markers; possible range 50-200%_
-  * "Font size" - _font size of map descriptions/names; possible range 50-200%_
+  * "Font size" - _font size of marker descriptions/names; possible range 50-200%_
 * **High contrast** - _when activated, the map is displayed with increased contrast colors_
 * **Group icons on the map** - _when activated, POI which are close together are displayed in groups to not clutter the map view_
 
