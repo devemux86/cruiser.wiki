@@ -19,8 +19,8 @@ When activated, the map zoom in Cruiser can be additionally increased/decreased 
 
 ## Layers
 
-<a href=""><img src="" width="24%"></a>
-<a href=""><img src="" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/1c2a79de-0d01-468b-8bc8-97dc400537a8"><img src="https://github.com/user-attachments/assets/1c2a79de-0d01-468b-8bc8-97dc400537a8" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/b1b13ba2-09a5-4fd8-9dce-94df199bb9e9"><img src="https://github.com/user-attachments/assets/b1b13ba2-09a5-4fd8-9dce-94df199bb9e9" width="24%"></a>
 
 * **Hillshading** - _defines if and where hillshading data should be displayed_
   * “Navigation” - _when navigation is active_
