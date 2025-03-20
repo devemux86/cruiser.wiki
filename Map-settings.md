@@ -1,1 +1,61 @@
-Map settings
+The map settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Map” ]**.
+
+<a href="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0"><img src="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/c2960770-a0b8-473e-9a82-31eb61d15658"><img src="https://github.com/user-attachments/assets/c2960770-a0b8-473e-9a82-31eb61d15658" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/c781865a-a8f2-4d1b-87b3-8c0aa678d4cd"><img src="https://github.com/user-attachments/assets/c781865a-a8f2-4d1b-87b3-8c0aa678d4cd" width="24%"></a>
+
+The following settings can be applied (current as of Cruiser 5.3.0-b7):
+
+## Show direction in compass
+
+When activated, the direction your device is currently pointed to is shown below the compass [1] on the screen. If deactivated, the compass just shows the magnetic needle [2].
+
+<a href=""><img src="" width="24%"></a>
+<a href=""><img src="" width="24%"></a>
+
+## Zoom with volume keys
+
+When activated, the map zoom in Cruiser can be additionally increased/decreased with the physical volume keys/buttons of your device. The zoom buttons in the main UI of course work also with this setting activated.
+
+## Layers
+
+<a href=""><img src="" width="24%"></a>
+<a href=""><img src="" width="24%"></a>
+
+* **Hillshading** - _defines if and where hillshading data should be displayed_
+  * “Navigation” - _when navigation is active_
+  * “Follow location” - _in follow mode, when no navigation is active but your path is recorded_
+  * “Browse map” - _when planning or just when browsing the map_
+* **Hillshading magnitude** - _defines the intensity of the hillshading; possible range 0-128_
+* **3D buildings** - _defines if and how 3D buildings should be displayed_
+  * “Normal”
+  * “Advanced” - _incl. additional colors_
+  * “Off”
+
+## Appearance
+
+<a href=""><img src="" width="24%"></a>
+<a href=""><img src="" width="24%"></a>
+
+* **Map**
+  * "Icon size" - _display size of the icons on the map; possible range 50-300%_
+  * "Font size" - _font size of map descriptions/names; possible range 50-300%_
+  * "Line width" - _width of lines on the map; possible range 50-300%_
+* **Markers**
+  * "Icon size" - _display size of the icons on markers; possible range 50-200%_
+  * "Font size" - _font size of map descriptions/names; possible range 50-200%_
+* **High contrast** - _when activated, the map is displayed with increased contrast colors_
+* **Group icons on the map** - _when activated, POI which are close together are displayed in groups to not clutter the map view_
+
+## Advanced
+
+<a href=""><img src="" width="24%"></a>
+<a href=""><img src="" width="24%"></a>
+
+* **Map rendering** - _defines the priority of the map rendering_
+  * “Performance” - _lower quality, but smoother displaying/scrolling_
+  * “Quality” - _higher quality, potentially weaker performance_
+* **Map rendering engine** - _defines the used rendering engine_
+  * “Mapsforge” - _2D view only, compatible with OpenAndroMaps and Freizeitkarte_
+  * “VTM (OpenGL)” - _3D view, stepless zoom levels_
+
