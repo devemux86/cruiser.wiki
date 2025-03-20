@@ -8,7 +8,7 @@ The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
 
 ## Animated location 
 
-When activated, Cruiser tries to animate the map display between 2 GPS signals during navigation. Background: The GPS signal is updated only once a second. The result is, that the map display looks smoother, while driving.
+When activated, Cruiser tries to animate the map display between 2 GPS signals during navigation. Background: The GPS signal is updated only once a second. The result is that the map display looks smoother while driving.
 
 ## Location at arrow tip 
 
