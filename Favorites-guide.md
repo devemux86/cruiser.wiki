@@ -46,14 +46,14 @@ It has survived not only five centuries, but also the leap into electronic types
 
 It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
 
-## Check the surroundings of a favorite on Google Maps
+## Show your tracks on the screen as a heat map
 
 Contrary to popular belief, Lorem Ipsum is not simply random text.
 
-## Use/share a favorite's coordinates
+## Check the surroundings of a favorite on Google Maps
 
 It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.
 
-## Show your tracks on the screen as a heat map
+## Use/share a favorite's coordinates
 
 Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.
