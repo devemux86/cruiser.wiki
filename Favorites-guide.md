@@ -14,7 +14,7 @@ You have now a few different ways to do so…
 <a href="https://github.com/user-attachments/assets/04ade421-6dde-4774-82e4-2290aae36f8a"><img src="https://github.com/user-attachments/assets/04ade421-6dde-4774-82e4-2290aae36f8a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/f34ab780-7358-4ff3-8e47-dd4ec99043da"><img src="https://github.com/user-attachments/assets/f34ab780-7358-4ff3-8e47-dd4ec99043da" width="24%"></a>
 
-1. Click on the **search button** on Cruiser's main screen [1] to open the offline search function.
+1. Click on the **search button** on Cruiser's main screen [1] to open the (offline) search function.
 1. Start typing “Oilers” in the **search field** [2]; Cruiser starts searching and displays the search results.
 1. **Tap the entry** of the found favorite [3] (or click on the “**three dots menu**” next to it); Cruiser selects the favorite and opens a menu.
 1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
