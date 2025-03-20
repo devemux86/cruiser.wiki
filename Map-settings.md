@@ -34,8 +34,8 @@ When activated, the map zoom in Cruiser can be additionally increased/decreased 
 
 ## Appearance
 
-<a href=""><img src="" width="24%"></a>
-<a href=""><img src="" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/410a5314-101a-44e6-a64b-dfab73fde7da"><img src="https://github.com/user-attachments/assets/410a5314-101a-44e6-a64b-dfab73fde7da" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/545be6b0-5d02-4e58-964f-938c1e95b220"><img src="https://github.com/user-attachments/assets/545be6b0-5d02-4e58-964f-938c1e95b220" width="24%"></a>
 
 * **Map**
   * "Icon size" - _display size of the icons on the map; possible range 50-300%_
@@ -49,8 +49,8 @@ When activated, the map zoom in Cruiser can be additionally increased/decreased 
 
 ## Advanced
 
-<a href=""><img src="" width="24%"></a>
-<a href=""><img src="" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/1112e76f-19be-4579-b19a-da9a14ec36d1"><img src="https://github.com/user-attachments/assets/1112e76f-19be-4579-b19a-da9a14ec36d1" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/e07cdc4f-c681-4620-83f8-68cb90332d7d"><img src="https://github.com/user-attachments/assets/e07cdc4f-c681-4620-83f8-68cb90332d7d" width="24%"></a>
 
 * **Map rendering** - _defines the priority of the map rendering_
   * “Performance” - _lower quality, but smoother displaying/scrolling_
