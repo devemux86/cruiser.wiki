@@ -34,5 +34,8 @@ You can switch between different location service providers and see which one wo
 
 ## Advanced
 
+<a href="https://github.com/user-attachments/assets/d3f14c9c-dc5c-4f15-8e8b-acdd4db7e2e9"><img src="https://github.com/user-attachments/assets/d3f14c9c-dc5c-4f15-8e8b-acdd4db7e2e9" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/1d8a9d77-0eee-48f5-939c-33582849ff0a"><img src="https://github.com/user-attachments/assets/1d8a9d77-0eee-48f5-939c-33582849ff0a" width="24%"></a>
+
 * **Auto center map view** - _defines after how many seconds the map is again centered at the current location after it has been moved manually; possible range 5-90 s_
 * **Orientation threshold** - _defines at what speed the map is again centered when moving; possible range 0-30 km/h_
