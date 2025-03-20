@@ -25,8 +25,8 @@ You can switch between different location service providers and see which one wo
 
 ## Appearance
 
-<a href="https://github.com/user-attachments/assets/b7c210bf-0537-4fed-98b4-da9b56245ed7"><img src="https://github.com/user-attachments/assets/b7c210bf-0537-4fed-98b4-da9b56245ed7" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/0df5f66d-e220-4b93-a7aa-c8e935a80ed1"><img src="https://github.com/user-attachments/assets/0df5f66d-e220-4b93-a7aa-c8e935a80ed1" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/1851556d-4e99-474d-9081-a5605bb2e427"><img src="https://github.com/user-attachments/assets/1851556d-4e99-474d-9081-a5605bb2e427" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/2b097692-eecb-4f23-ba02-7e769562e039"><img src="https://github.com/user-attachments/assets/2b097692-eecb-4f23-ba02-7e769562e039" width="24%"></a>
 
 * **Location color** - _changes the color of the location circle; in addition to predefined colors from a dropdown, you can also define your own custom color in RGB style_
 * **Location size** - _changes the size of the location circle; possible range 50-200%_
@@ -34,8 +34,8 @@ You can switch between different location service providers and see which one wo
 
 ## Advanced
 
-<a href="https://github.com/user-attachments/assets/d3f14c9c-dc5c-4f15-8e8b-acdd4db7e2e9"><img src="https://github.com/user-attachments/assets/d3f14c9c-dc5c-4f15-8e8b-acdd4db7e2e9" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/1d8a9d77-0eee-48f5-939c-33582849ff0a"><img src="https://github.com/user-attachments/assets/1d8a9d77-0eee-48f5-939c-33582849ff0a" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/f0b69cee-fc8e-4e99-b457-3f107aa2656d"><img src="https://github.com/user-attachments/assets/f0b69cee-fc8e-4e99-b457-3f107aa2656d" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/ad9147c5-2f24-47f2-a938-7f6221d02cf3"><img src="https://github.com/user-attachments/assets/ad9147c5-2f24-47f2-a938-7f6221d02cf3" width="24%"></a>
 
 * **Auto center map view** - _defines after how many seconds the map is again centered at the current location after it has been moved manually; possible range 5-90 s_
 * **Orientation threshold** - _defines at what speed the map is again centered when moving; possible range 0-30 km/h_
