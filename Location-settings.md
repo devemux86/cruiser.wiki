@@ -25,6 +25,9 @@ You can switch between different location service providers and see which one wo
 
 ## Appearance
 
+<a href="https://github.com/user-attachments/assets/b7c210bf-0537-4fed-98b4-da9b56245ed7"><img src="https://github.com/user-attachments/assets/b7c210bf-0537-4fed-98b4-da9b56245ed7" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/0df5f66d-e220-4b93-a7aa-c8e935a80ed1"><img src="https://github.com/user-attachments/assets/0df5f66d-e220-4b93-a7aa-c8e935a80ed1" width="24%"></a>
+
 * **Location color** - _changes the color of the location circle; in addition to predefined colors from a dropdown, you can also define your own custom color in RGB style_
 * **Location size** - _changes the size of the location circle; possible range 50-200%_
 * **Location circle** - _"Default" (fixed circle diameter); "Accuracy" (variable circle diameter depending on GPS signal accuracy); "Off" (no circle)_
