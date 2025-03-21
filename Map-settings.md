@@ -4,7 +4,7 @@ The map settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] 
 <a href="https://github.com/user-attachments/assets/c2960770-a0b8-473e-9a82-31eb61d15658"><img src="https://github.com/user-attachments/assets/c2960770-a0b8-473e-9a82-31eb61d15658" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/c781865a-a8f2-4d1b-87b3-8c0aa678d4cd"><img src="https://github.com/user-attachments/assets/c781865a-a8f2-4d1b-87b3-8c0aa678d4cd" width="24%"></a>
 
-The following settings can be applied (current as of Cruiser 5.3.0-b7):
+The following settings can be applied (_current as of Cruiser 5.3.0-b7_):
 
 ## Show direction in compass
 
