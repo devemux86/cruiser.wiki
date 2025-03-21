@@ -1,4 +1,4 @@
-Cruiser is available as a free app as well as a "Pro" version, which offers the following benefits in addition:
+Cruiser is available as a free app and in a "Pro" version, which offers the following benefits in addition:
 * Voice navigation
 * Different route profiles for sections
 * No-go areas
@@ -13,4 +13,4 @@ If you decide to switch to Cruiser Pro you can choose between two subscription t
 * € 1,49 per month
 * € 9,99 for a yearly subscription
 
-_(Subscription prices as current as of March 2025 - prices may change in the future)_
+_**Note:** the shown subscription prices are as current as of March 2025 and may change in the future!_
