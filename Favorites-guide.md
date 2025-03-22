@@ -4,7 +4,7 @@ As there are quite some interesting things you can do after favorites [[are adde
 
 ## Navigate to an existing favorite
 
-Let's say you have a favorite group which contains nice restaurants, diners or bars. You now want to go for a trip to one of the diners - e.g. to the (unfortunately now closed) “Oilers 69” in Tyrol, Austria.
+Let's say you have a favorite group which contains nice restaurants, diners or bars. You now want to go for a trip to one of the diners - e.g. to the (unfortunately now closed) “Oilers 69” in Haiming (Tyrol), Austria.
 
 You have now a few different ways to do so…
 
@@ -31,7 +31,7 @@ Section in progress.
 
 ## Use/share a favorite's coordinates
 
-Scenario: You want to meet a friend for dinner at a steakhouse in Velden, Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
+Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carinthia), Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
 
 <a href="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b"><img src="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/88f49021-9c99-4b73-9236-efe884035dbd"><img src="https://github.com/user-attachments/assets/88f49021-9c99-4b73-9236-efe884035dbd" width="24%"></a>
