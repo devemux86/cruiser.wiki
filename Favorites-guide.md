@@ -62,6 +62,12 @@ You can now send the coordinates of the restaurant to the person in any way you 
 ***
 
 
+Work in progress...
+
+
+***
+
+
 ## Save a "WOW-spot" favorite
 
 Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC.
