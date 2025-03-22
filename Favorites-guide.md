@@ -21,6 +21,14 @@ You have now a few different ways to do so…
 1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to simulate the route first).
 
+### Select the favorite from the "My collection" menu
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+
+### Select the favorite directly from the map
+
+Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
 ## Use/share a favorite's coordinates
 
 Scenario: You want to meet a friend for dinner at a steakhouse in Velden, Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
@@ -46,14 +54,6 @@ work-in-progress...
 
 ***
 
-
-### Select the favorite from the "My collection" menu
-
-Lorem Ipsum is simply dummy text of the printing and typesetting industry.
-
-### Select the favorite directly from the map
-
-Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
 
 ## Save a "WOW-spot" favorite
 
