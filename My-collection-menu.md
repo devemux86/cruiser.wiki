@@ -35,7 +35,7 @@ Clicking on the **[ “Favorites” ]** tile [7] opens your collection of favori
 
 Favorites can be organised in any number of groups, whereby the “Default” group as well as the group for "No-go areas" are already available after a new installation of Cruiser.
 
-<a href="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22"><img src="https://github.com/user-attachments/assets/dbc8887c-a94c-4f5f-b1bb-ac0820c84c22" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/ea58e4c5-f1ae-4720-9f42-9fb8550727b2"><img src="https://github.com/user-attachments/assets/ea58e4c5-f1ae-4720-9f42-9fb8550727b2" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c"><img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767"><img src="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6"><img src="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6" width="24%"></a>
@@ -71,7 +71,7 @@ A similar “**three dots menu**” is available next to each single favorite it
 
 The **[ “Routes” ]** tile [11] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
-<a href="https://github.com/user-attachments/assets/9fe11401-a0a7-4db4-8b02-9824e6b9fcce"><img src="https://github.com/user-attachments/assets/9fe11401-a0a7-4db4-8b02-9824e6b9fcce" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/d9e7e13c-6e52-4b76-a09e-a208baf3ab4b"><img src="https://github.com/user-attachments/assets/d9e7e13c-6e52-4b76-a09e-a208baf3ab4b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e"><img src="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c"><img src="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188"><img src="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188" width="24%"></a>
@@ -109,7 +109,7 @@ A similar “**three dots menu**” is available next to each single route item 
 
 The **[ “Tracks” ]** tile [15] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
-<a href="https://github.com/user-attachments/assets/f86654a6-7083-4c5a-92f0-1ca3e1a9d578"><img src="https://github.com/user-attachments/assets/f86654a6-7083-4c5a-92f0-1ca3e1a9d578" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51"><img src="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663"><img src="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c"><img src="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476"><img src="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476" width="24%"></a>
