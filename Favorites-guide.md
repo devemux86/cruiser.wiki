@@ -72,7 +72,7 @@ The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line
 
 ## Show your ridden tracks on the screen as a heat map
 
-The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested.
+There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
 
 ## Check the surroundings of a favorite on Google Maps
 
