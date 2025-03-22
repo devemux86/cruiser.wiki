@@ -57,16 +57,16 @@ work-in-progress...
 
 ## Save a "WOW-spot" favorite
 
-It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC.
 
 ## Start a round trip calculation from/to a favorite
 
-It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
 
 ## Show your ridden tracks on the screen as a heat map
 
-Contrary to popular belief, Lorem Ipsum is not simply random text.
+The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested.
 
 ## Check the surroundings of a favorite on Google Maps
 
-It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.
+The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.
