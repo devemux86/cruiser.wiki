@@ -12,7 +12,7 @@ You have now a few different ways to do so…
 
 <a href="https://github.com/user-attachments/assets/2d2d4b80-d5d0-409c-bae3-b7530bc6e4e6"><img src="https://github.com/user-attachments/assets/2d2d4b80-d5d0-409c-bae3-b7530bc6e4e6" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/7b81cc26-535e-4d73-871d-2fb7e67079d6"><img src="https://github.com/user-attachments/assets/7b81cc26-535e-4d73-871d-2fb7e67079d6" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/04ade421-6dde-4774-82e4-2290aae36f8a"><img src="https://github.com/user-attachments/assets/04ade421-6dde-4774-82e4-2290aae36f8a" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36"><img src="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/f34ab780-7358-4ff3-8e47-dd4ec99043da"><img src="https://github.com/user-attachments/assets/f34ab780-7358-4ff3-8e47-dd4ec99043da" width="24%"></a>
 
 1. Click on the **search button** on Cruiser's main screen [1] to open the (offline) search function.
