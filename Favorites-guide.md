@@ -47,8 +47,8 @@ Of course it is also possible to simply
 Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carinthia), Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
 
 <a href="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b"><img src="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/88f49021-9c99-4b73-9236-efe884035dbd"><img src="https://github.com/user-attachments/assets/88f49021-9c99-4b73-9236-efe884035dbd" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/acca3633-6c05-4d4c-8bb5-f3bdf21d82bd"><img src="https://github.com/user-attachments/assets/acca3633-6c05-4d4c-8bb5-f3bdf21d82bd" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/7312e4ff-658d-4054-a091-3aef21446953"><img src="https://github.com/user-attachments/assets/7312e4ff-658d-4054-a091-3aef21446953" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/9f1afd77-5958-45b3-b6b2-3db9df207f97"><img src="https://github.com/user-attachments/assets/9f1afd77-5958-45b3-b6b2-3db9df207f97" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0"><img src="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0" width="24%"></a>
 
 1. **Long-press** on a favorite shown on the map [1] to open its context menu.
