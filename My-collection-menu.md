@@ -9,7 +9,7 @@ The “My collection” menu contains four tiles, the first of which allows you 
 
 When clicking on the **[ “Add favorite” ]** tile [1], a crosshair is displayed - centered on the currently visible map section - which allows you to select the exact location of the new favorite to be added.
 
-<a href="https://github.com/user-attachments/assets/60a1fa5c-8b2b-4bbe-836c-2f4d74feff3b"><img src="https://github.com/user-attachments/assets/60a1fa5c-8b2b-4bbe-836c-2f4d74feff3b" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/33db039f-5c0e-418f-bdf4-7b10584b6bc3"><img src="https://github.com/user-attachments/assets/33db039f-5c0e-418f-bdf4-7b10584b6bc3" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c"><img src="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b"><img src="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536"><img src="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536" width="24%"></a>
