@@ -23,11 +23,11 @@ You have now a few different ways to do so…
 
 ### Select the favorite from the "My collection" menu
 
-work-in-progress...
+Section in progress.
 
 ### Select the favorite directly from the map
 
-work-in-progress...
+Section in progress.
 
 ## Use/share a favorite's coordinates
 
@@ -44,12 +44,6 @@ Scenario: You want to meet a friend for dinner at a steakhouse in Velden, Austri
 1. A toast message informs about the copied information [5].
 
 You can now send the coordinates of the restaurant to the person in any way you like (e-mail, messenger service, …) and later enjoy dinner together. 
-
-
-***
-
-
-work-in-progress...
 
 
 ***
