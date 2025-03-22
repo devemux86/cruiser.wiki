@@ -9,6 +9,7 @@ Let's say you have a favorite group which contains nice restaurants, diners or b
 You have now a few different ways to do so…
 
 ### Select the favorite using the search function
+
 <a href="https://github.com/user-attachments/assets/2d2d4b80-d5d0-409c-bae3-b7530bc6e4e6"><img src="https://github.com/user-attachments/assets/2d2d4b80-d5d0-409c-bae3-b7530bc6e4e6" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/7b81cc26-535e-4d73-871d-2fb7e67079d6"><img src="https://github.com/user-attachments/assets/7b81cc26-535e-4d73-871d-2fb7e67079d6" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/04ade421-6dde-4774-82e4-2290aae36f8a"><img src="https://github.com/user-attachments/assets/04ade421-6dde-4774-82e4-2290aae36f8a" width="24%"></a>
@@ -19,6 +20,22 @@ You have now a few different ways to do so…
 1. **Tap the entry** of the found favorite [3] (or click on the “**three dots menu**” next to it); Cruiser selects the favorite and opens a menu.
 1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to simulate the route first).
+
+## Use/share a favorite's coordinates
+
+Scenario: You want to meet a friend for dinner at a steakhouse in Velden, Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
+
+<a href="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b"><img src="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/88f49021-9c99-4b73-9236-efe884035dbd"><img src="https://github.com/user-attachments/assets/88f49021-9c99-4b73-9236-efe884035dbd" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/acca3633-6c05-4d4c-8bb5-f3bdf21d82bd"><img src="https://github.com/user-attachments/assets/acca3633-6c05-4d4c-8bb5-f3bdf21d82bd" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0"><img src="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0" width="24%"></a>
+
+1. **Long-press** on a favorite shown on the map [1] to open its context menu.
+1. Click on the **[ “More …” ]** tile twice [2] > [3] until the share menu with its different options is opened.
+1. Click on the **[ “Coordinates” ]** tile [4] to copy the favorite's coordinates to the clipboard.
+1. A toast message informs about the copied information [5].
+
+You can now send the coordinates of the restaurant to the person in any way you like (e-mail, messenger service, …) and later enjoy dinner together. 
 
 
 ***
@@ -53,7 +70,3 @@ Contrary to popular belief, Lorem Ipsum is not simply random text.
 ## Check the surroundings of a favorite on Google Maps
 
 It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.
-
-## Use/share a favorite's coordinates
-
-Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.
