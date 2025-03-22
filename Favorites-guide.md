@@ -19,15 +19,28 @@ You have now a few different ways to do so…
 1. Start typing “Oilers” in the **search field** [2]; Cruiser starts searching and displays the search results.
 1. **Tap the entry** of the found favorite [3] (or click on the “**three dots menu**” next to it); Cruiser selects the favorite and opens a menu.
 1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
-1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to simulate the route first).
+1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
 
 ### Select the favorite from the "My collection" menu
 
-Section in progress.
+<a href="https://github.com/user-attachments/assets/409a5395-2ffa-4d60-a729-7b6668a6002b"><img src="https://github.com/user-attachments/assets/409a5395-2ffa-4d60-a729-7b6668a6002b" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/9f4268dc-c828-4c3e-b899-207aaee5fd65"><img src="https://github.com/user-attachments/assets/9f4268dc-c828-4c3e-b899-207aaee5fd65" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/13562c67-b2ac-4160-9d4e-0c61df2d22db"><img src="https://github.com/user-attachments/assets/13562c67-b2ac-4160-9d4e-0c61df2d22db" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36"><img src="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36" width="24%"></a>
+
+1. Click on the **[ Main > “My collection” ]** tile [1].
+1. Select the **[ “Favorites” ]** tile [2] and open the favorites list which contains the wanted favorite.
+1. Simply **swipe-right** [3] on the wanted favorite's name (or **long-press** its name and **tap “Select on map”**); Cruiser selects the favorite and opens a menu.
+1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
+1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
 
 ### Select the favorite directly from the map
 
-Section in progress.
+Of course it is also possible to simply
+
+1. **Long-press** any favorite icon directly from the map.
+1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
+1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
 
 ## Use/share a favorite's coordinates
 
