@@ -56,7 +56,7 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
 1. Adjust the desired **settings** for the round trip generation, which are:
    * Approximate **distance** of the created round trip [3]; possible range 5-300 km
    * The number of **points** which should be taken into account for generating the round trip [4]; possible range 5-10
-   * Approximate **compass direction** from the favorite, in which you want to go [5] (optional); if unchecked, BRouter uses a totally random direction for each round trip calculation
+   * Approximate **compass direction** in which you want to go [5] (optional); if unchecked, BRouter uses a totally random direction for each round trip calculation
 1. When done, **tap the checkmark** icon to make Cruiser start calculating the round trip.
 1. After the calculation is finished, Cruiser shows the generated round trip on the screen. If you want a new round trip to be genrated with the same settings, **tap the recalculation button** [6] and wait for a new round trip to be generated.
 1. If you are satisfied with the generated round trip you can either
