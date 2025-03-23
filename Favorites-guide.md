@@ -57,7 +57,7 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
    * Approximate **distance** of the created round trip [3]
    * The number of **points** which should be taken into account for generating the round trip [4]
    * Approximate **compass direction** from the favorite, in which you want to go [5]
-1. When done, **tap the checkmark** icon to make Cruiser start calculating the round trip
+1. When done, **tap the checkmark** icon to make Cruiser start calculating the round trip.
 1. After the calculation is finished, Cruiser shows the generated round trip on the screen. If you want a new round trip to be genrated with the same settings, **tap the recalculation button** [6] and wait for a new round trip to be generated.
 1. If you are satisfied with the generated round trip you can either
    * **Tap the navigation button** to immediately start the navigation (or **long-press** it to have the possibility to **simulate** the route first)
