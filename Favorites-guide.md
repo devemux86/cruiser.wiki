@@ -44,7 +44,7 @@ Of course it is also possible to simply
 
 ## Start a round trip calculation from/to a favorite
 
-Cruiser offers an option to generate a roundtrip from/to a favorite using the built-in BRouter (offline) engine.
+Starting from version 5.3.0, Cruiser offers an option to generate a roundtrip from/to a favorite using the built-in BRouter (offline) engine.
 
 <a href="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed"><img src="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668"><img src="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668" width="24%"></a>
