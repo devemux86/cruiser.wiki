@@ -42,6 +42,28 @@ Of course it is also possible to simply
 1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
 
+## Start a round trip calculation from/to a favorite
+
+Cruiser offers an option to generate a roundtrip from/to a favorite using the built-in BRouter (offline) engine.
+
+<a href="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed"><img src="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668"><img src="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/591f526c-25fa-4a40-8268-f7d375182c8c"><img src="https://github.com/user-attachments/assets/591f526c-25fa-4a40-8268-f7d375182c8c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca"><img src="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca" width="24%"></a>
+
+1. **Long-press** on a favorite shown on the map [1] to open its context menu.
+1. Click on the <color #ED6B00/#FFDED4>[ “Roundtrip” ]</color> tile [2] to open the roundtrip menu with its different options.
+1. Adjust the desired **settings** for the round trip generation, which are:
+   * Approximate **distance** of the created rountrip [3]
+   * The number of points which should be taken into account for generating the roundtrip [4]
+   * Approximate **compass direction** from the favorite, in which you want to go [5]
+   * When done, **tap the checkmark** icon to make Cruiser start calculating the roundtrip
+1. After the calculation is finished, Cruiser shows the generated roundtrip on the screen. If you want a new roundtrip to be genrated with the same settins, **tap the recalculation button** [6] and wait for a new round trip to be generated.
+1. If you are satisfied with the generated roundtrip you can either
+   * **Tap the navigation button** to immediately start the navigation (or **long-press** it to have the possibility to **simulate** the route first)
+   * **Edit the roundtrip** like a normal route to adapt it to your liking (i.e. change the routing profile, add/remove additional shaping points, reverse the route, etc.)
+   * **Save** it to "[[My collection|My collection menu#add-favorite]]" for later usage
+
 ## Use/share a favorite's coordinates
 
 Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carinthia), Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
@@ -71,10 +93,6 @@ Work in progress...
 ## Save a "WOW-spot" favorite
 
 Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC.
-
-## Start a round trip calculation from/to a favorite
-
-The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
 
 ## Show your ridden tracks on the screen as a heat map
 
