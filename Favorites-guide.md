@@ -44,7 +44,7 @@ Of course it is also possible to simply
 
 ## Start a round trip calculation from/to a favorite
 
-Starting from version 5.3.0, Cruiser offers an option to generate roundtrips using the built-in BRouter (offline) engine. To create such a roundtrip from/to a favorite, follow the next steps.
+Starting from version 5.3.0, Cruiser offers an option to generate round trips using the built-in BRouter (offline) engine. To create such a round trip from/to a favorite, follow the next steps.
 
 <a href="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed"><img src="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668"><img src="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668" width="24%"></a>
@@ -52,16 +52,16 @@ Starting from version 5.3.0, Cruiser offers an option to generate roundtrips usi
 <a href="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca"><img src="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca" width="24%"></a>
 
 1. **Long-press** on a favorite shown on the map [1] to open its context menu.
-1. Click on the **[ “Roundtrip” ]** tile [2] to open the roundtrip menu with its different options.
+1. Click on the **[ “Round trip” ]** tile [2] to open the round trip menu with its different options.
 1. Adjust the desired **settings** for the round trip generation, which are:
-   * Approximate **distance** of the created roundtrip [3]
-   * The number of **points** which should be taken into account for generating the roundtrip [4]
+   * Approximate **distance** of the created round trip [3]
+   * The number of **points** which should be taken into account for generating the round trip [4]
    * Approximate **compass direction** from the favorite, in which you want to go [5]
-1. When done, **tap the checkmark** icon to make Cruiser start calculating the roundtrip
-1. After the calculation is finished, Cruiser shows the generated roundtrip on the screen. If you want a new roundtrip to be genrated with the same settings, **tap the recalculation button** [6] and wait for a new round trip to be generated.
-1. If you are satisfied with the generated roundtrip you can either
+1. When done, **tap the checkmark** icon to make Cruiser start calculating the round trip
+1. After the calculation is finished, Cruiser shows the generated round trip on the screen. If you want a new round trip to be genrated with the same settings, **tap the recalculation button** [6] and wait for a new round trip to be generated.
+1. If you are satisfied with the generated round trip you can either
    * **Tap the navigation button** to immediately start the navigation (or **long-press** it to have the possibility to **simulate** the route first)
-   * **Edit the roundtrip** like a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional shaping points, reverse the route, etc.)
+   * **Edit the round trip** like a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional shaping points, reverse the route, etc.)
    * **Save** it to "[[My collection|My collection menu]]" for later usage
 
 ## Use/share a favorite's coordinates
