@@ -52,7 +52,7 @@ Cruiser offers an option to generate a roundtrip from/to a favorite using the bu
 <a href="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca"><img src="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca" width="24%"></a>
 
 1. **Long-press** on a favorite shown on the map [1] to open its context menu.
-1. Click on the <color #ED6B00/#FFDED4>[ “Roundtrip” ]</color> tile [2] to open the roundtrip menu with its different options.
+1. Click on the **[ “Roundtrip” ]** tile [2] to open the roundtrip menu with its different options.
 1. Adjust the desired **settings** for the round trip generation, which are:
    * Approximate **distance** of the created rountrip [3]
    * The number of points which should be taken into account for generating the roundtrip [4]
