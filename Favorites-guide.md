@@ -62,7 +62,7 @@ Cruiser offers an option to generate a roundtrip from/to a favorite using the bu
 1. If you are satisfied with the generated roundtrip you can either
    * **Tap the navigation button** to immediately start the navigation (or **long-press** it to have the possibility to **simulate** the route first)
    * **Edit the roundtrip** like a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional shaping points, reverse the route, etc.)
-   * **Save** it to "[[My collection|My collection menu#add-favorite]]" for later usage
+   * **Save** it to "[[My collection|My collection menu]]" for later usage
 
 ## Use/share a favorite's coordinates
 
