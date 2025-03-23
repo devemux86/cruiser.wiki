@@ -24,7 +24,7 @@ When activated, the map zoom in Cruiser can be additionally increased/decreased 
 
 * **Hillshading** - _defines if and where hillshading data should be displayed_
   * “Navigation” - _when navigation is active_
-  * “Follow location” - _when no navigation is active but your location is tracked_
+  * “Follow location” - _in follow mode, when no navigation is active but your location is tracked_
   * “Browse map” - _when planning or just when browsing the map_
 * **Hillshading magnitude** - _defines the intensity of the hillshading; possible range 0-255_
 * **3D buildings** - _defines if and how 3D buildings should be displayed_
