@@ -13,7 +13,7 @@ With this setting you can define if and when a GPS track of your journey should 
 * **Navigation** - _when navigation is active_
 * **Follow location** - _in follow mode, when no navigation is active but your location is tracked_
 
-You can set either option, both, or none of them. Of none of the checkboxes is active, no automatic GPS recording will be done.
+You can set either option, both, or none of them. If none of the checkboxes is active, no automatic GPS recording will be done.
 
 ## Show track on map
 
