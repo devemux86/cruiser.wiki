@@ -61,7 +61,7 @@ Cruiser offers an option to generate a roundtrip from/to a favorite using the bu
 1. After the calculation is finished, Cruiser shows the generated roundtrip on the screen. If you want a new roundtrip to be genrated with the same settings, **tap the recalculation button** [6] and wait for a new round trip to be generated.
 1. If you are satisfied with the generated roundtrip you can either
    * **Tap the navigation button** to immediately start the navigation (or **long-press** it to have the possibility to **simulate** the route first)
-   * **Edit the roundtrip** like a normal route to adapt it to your liking (i.e. change the routing profile, add/remove additional shaping points, reverse the route, etc.)
+   * **Edit the roundtrip** like a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional shaping points, reverse the route, etc.)
    * **Save** it to "[[My collection|My collection menu#add-favorite]]" for later usage
 
 ## Use/share a favorite's coordinates
