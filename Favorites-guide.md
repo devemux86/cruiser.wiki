@@ -39,7 +39,7 @@ You have now a few different ways to do so…
 Of course it is also possible to simply
 
 1. **Long-press** on any favorite shown on the map to open its context menu.
-1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
+1. Click on the **[ “Set end” ]** tile to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
 
 ## Start a round trip calculation from/to a favorite
