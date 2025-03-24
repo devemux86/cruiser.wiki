@@ -32,7 +32,7 @@ You have now a few different ways to do so…
 1. Select the **[ “Favorites” ]** tile [2] and open the favorites list which contains the wanted favorite.
 1. Simply **swipe-right** [3] on the wanted favorite's name (or **long-press** its name and **tap “Select on map”**); Cruiser selects the favorite and opens its context menu.
 1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
-1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
+1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
 
 ### Select the favorite directly from the map
 
@@ -40,7 +40,7 @@ Of course it is also possible to simply
 
 1. **Long-press** on any favorite shown on the map to open its context menu.
 1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
-1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
+1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
 
 ## Start a round trip calculation from/to a favorite
 
