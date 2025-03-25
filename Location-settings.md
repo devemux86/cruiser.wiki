@@ -28,7 +28,7 @@ You can switch between different location service providers and see which one wo
 <a href="https://github.com/user-attachments/assets/1851556d-4e99-474d-9081-a5605bb2e427"><img src="https://github.com/user-attachments/assets/1851556d-4e99-474d-9081-a5605bb2e427" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/2b097692-eecb-4f23-ba02-7e769562e039"><img src="https://github.com/user-attachments/assets/2b097692-eecb-4f23-ba02-7e769562e039" width="24%"></a>
 
-* **Location color** - _changes the color of the location indicator; in addition to predefined colors from a dropdown, you can also define your own custom color in RGB style_
+* **Location color** - _changes the color of the location indicator; in addition to predefined colors from a dropdown, you can define your own custom color in RGB style_
 * **Location size** - _changes the size of the location indicator; possible range 50-200%_
 * **Location circle** - _defines the look of the location indicator_
   * "Default" - _fixed circle diameter_
