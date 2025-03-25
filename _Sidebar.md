@@ -36,6 +36,7 @@
 * and Settings (see below)
 
 **Settings**
+* [[Settings info]]
 * [[Routing settings]]
 * [[Navigation settings]]
 * [[Voice guidance settings]]
