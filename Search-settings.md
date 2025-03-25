@@ -17,7 +17,7 @@ This setting allows you to define which types of content should be included when
 
 ## Points of interest color
 
-You can choose the color in which POI are displayed on the map. In addition to predefined colors from a dropdown, you can also define your own custom color in RGB style.
+You can choose the color in which POI are displayed on the map. In addition to predefined colors from a dropdown, you can define your own custom color in RGB style.
 
 ## Advanced
 
