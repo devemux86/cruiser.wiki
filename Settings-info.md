@@ -1,4 +1,4 @@
-Cruiser offers a variety of settings that allow the app to be adapted to almost all user needs. All settings are accessible via **[ Main ] > [ “Settings” ]**.
+Cruiser offers a variety of settings that allow the app to be adapted to almost all user needs. All of these settings are accessible via **[ Main ] > [ “Settings” ]**.
 
 Depending on whether you're using [[Cruiser Pro|Subscriptions]] or the free version, some of the settings discussed here may not be available on your device, or may not be available in the format shown.
 
