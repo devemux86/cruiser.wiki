@@ -1,11 +1,122 @@
-The Routing settings are where all of the "rules" Cruiser uses to plot a route are located. With the internal BRouter routing engine, a powerful set of options are available to tailor your ride.
+The routing settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Routing” ]**.
 
-The default Routing options may work for you - but you can easily change them if you wish to keep clear of motorways, tolls, ferries or even cities. The type of roads on your journey will determine how Cruiser plots the route, so a little experimentation of the values may be required.
+<a href="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0"><img src="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/7b7f6424-720d-41ae-b4f0-e76114dfffdd"><img src="https://github.com/user-attachments/assets/7b7f6424-720d-41ae-b4f0-e76114dfffdd" width="24%"></a>
 
-In order to see all of the routing settings, you will need to enable _"Extended settings"_ in the _"Application"_ menu.
+The routing settings contain all of the "rules" Cruiser uses to calculate a route. To do so, Cruiser in general supports different routing engines:
+* BRouter (offline)
+* CycleStreets
+* GraphHopper
+* OpenRouteService
+* OSRM
+* Valhalla
 
-Here's the "Curvy" route setting which has a strong avoidance of motorways, with other roads having varying degrees of "avoid" level:
+With the BRouter (offline) routing engine, a powerful set of options is available to tailor your ride. For now, only the options for this routing engine are explained here (the others may follow).
 
-![cruiser-routing-options](https://github.com/devemux86/cruiser/assets/125696109/22f4de8f-2d64-4d40-a4e4-89152e0d8d84)
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
 
-The notion of "Curvy" vs "Fast" can be explained by a simple A-to-B route that might be taken on a motorway under normal circumstances but happens to have a selection of Primary/Secondary roads running almost parallel to it. These roads may not be as straight (or "boring") as the motorway and offer a more thrilling ride.
+_**Note:** In order to see all of the routing settings, you will need to enable "Extended settings" in the "Application" menu!_
+
+The following settings can be applied //(current as of Cruiser 5.3.0-b7)//:
+
+## BRouter (offline)
+
+<a href="https://github.com/user-attachments/assets/4381647f-d9d0-488a-866c-7033bd7032a2"><img src="https://github.com/user-attachments/assets/4381647f-d9d0-488a-866c-7033bd7032a2" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f"><img src="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f" width="24%"></a>
+
+BRouter (offline) supports different routing profiles for different riding preferences:
+* Fastest route
+* Fast and curvy route
+* Curvy route
+* Extra curvy route
+
+The notion of "curvy" vs. "fast" can be explained by a simple A-to-B route that might be taken on a motorway under normal circumstances but happens to have a selection of primary/secondary roads running almost parallel to it. These roads may not be as straight (or "boring") as the motorway and offer a more thrilling ride.
+
+The default routing options for each profile may work for you right out of the box - but if not, you can easily change them. For example, if you want to avoid motorways, tolls, ferries or even cities, you can do so. The type of roads allowed (or avoided) will determine how Cruiser calculates your route, so a little experimentation with the values may be required.
+
+The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!
+
+### Profiles - Curvy route
+
+<a href="https://github.com/user-attachments/assets/ee61cd8b-095c-495d-9518-aba966e75d3d"><img src="https://github.com/user-attachments/assets/ee61cd8b-095c-495d-9518-aba966e75d3d" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/0b896753-4dc4-47d2-9a46-29ed83ffe13c"><img src="https://github.com/user-attachments/assets/0b896753-4dc4-47d2-9a46-29ed83ffe13c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/a6fd597f-d64f-467c-9e71-0b18cc8d00c1"><img src="https://github.com/user-attachments/assets/a6fd597f-d64f-467c-9e71-0b18cc8d00c1" width="24%"></a>
+
+Here in this Wiki we're dealing with the "Curvy route" profile as an example, which was - as you can see in the screenshots above - setup with a strong avoidance of motorways and trunk roads, with other roads having varying degrees of "avoid" level.
+
+Depending on the type of avoidance they can
+* either be "Off", or set to a value from 1-5 (with a value of 5 being the strongest avoidance and 1 a weak setting)
+* or just be toggled "On" / "Off" 
+
+Setting a lot of avoidances at the same time means that BRouter is quite restricted when calculating your route. You should therefore set as few avoidances as possible, as otherwise strange routes or long detours may be calculated!
+
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** Of course, no avoidances should be activated at the same time that interfere with each other - e.g. having “Avoid unpaved roads” and “Use gravel roads” activated together might be a bad idea ;-)._
+
+The following settings can be applied for each profile:
+* **Avoid toll roads** - possible range off; 0-5
+* **Avoid ferries** - possible range off; 0-5
+* **Avoid motorways** - possible range off; 0-5
+* **Avoid trunk roads** - possible range off; 0-5
+* **Avoid primary roads** - possible range off; 0-5
+* **Avoid secondary roads** - possible range off; 0-5
+* **Avoid tertiary roads** - possible range off; 0-5
+* **Avoid unclassified roads** - possible range off; 0-5
+* **Avoid residential roads** - possible range off; 0-5
+* **Avoid unpaved roads** - possible range off; on
+* **Use gravel roads** - possible range off; on
+* **Ignore closed roads** - allows to route also via roads which are closed; this can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; possible range off; on
+* **Avoid cities** - possible range off; on
+* **Avoid high speed roads** - possible range 10-250 km/h
+* **Reset** - reset the profile to its defaults
+
+### Advanced
+
+<a href="https://github.com/user-attachments/assets/4926788a-d1df-4e42-9798-35b323a77cbd"><img src="https://github.com/user-attachments/assets/4926788a-d1df-4e42-9798-35b323a77cbd" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/08468db4-46b9-43e2-8fb9-cfc989f60797"><img src="https://github.com/user-attachments/assets/08468db4-46b9-43e2-8fb9-cfc989f60797" width="24%"></a>
+
+**Lorem Ipsum** (work in progress)
+
+## Route diagram
+
+When activated, a diagram of the currently loaded route is displayed on the map [1].
+
+In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
+
+<a href="https://github.com/user-attachments/assets/bb4f07da-0556-4f53-bec7-7edac3eb8981"><img src="https://github.com/user-attachments/assets/bb4f07da-0556-4f53-bec7-7edac3eb8981" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05"><img src="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678"><img src="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678" width="24%"></a>
+
+When you **tap a point** on the route, the very same point is indicated in the route diagram showing its details (distance from start/to end, elevation etc.) - see the vertical line in the diagram in [1].
+
+This also works in the opposite direction - which means if you **tap on any point in the route diagram**, the map is centered on that very point on the route. When you swipe left or right, the map is moved accordingly.
+
+When the route diagram is switched off, the map is shown over the full height of the display [2].
+
+If you want to see the details of a certain point of the route with the route diagram disabled, **long-press the point** on the route. Its details (distance from start/to end, elevation etc.) are then displayed in the on-screen-menu [3].
+
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** This setting here applies only to route planning/browsing the map! If you want to have the diagram also displayed during navigation, this needs to be activated separately in **[ Main ] > [ “Settings” ] > [ “Navigation” ] > [ “Panels” ]**._
+
+## Appearance
+
+<a href="https://github.com/user-attachments/assets/5225fc1f-a85c-4bf7-8d75-f5e6a43d27a4"><img src="https://github.com/user-attachments/assets/5225fc1f-a85c-4bf7-8d75-f5e6a43d27a4" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/aa417b3d-52c2-41d6-b74e-81daa9ec609a"><img src="https://github.com/user-attachments/assets/aa417b3d-52c2-41d6-b74e-81daa9ec609a" width="24%"></a>
+
+**Lorem Ipsum** (work in progress)
+
+### Colors
+
+<a href="https://github.com/user-attachments/assets/f2da5fe8-ed50-473b-8b4c-23158b6cae4e"><img src="https://github.com/user-attachments/assets/f2da5fe8-ed50-473b-8b4c-23158b6cae4e" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/ba43d93b-112e-4550-8266-723c5542e085"><img src="https://github.com/user-attachments/assets/ba43d93b-112e-4550-8266-723c5542e085" width="24%"></a>
+
+**Lorem Ipsum** (work in progress)
+
+## Advanced
+
+<a href="https://github.com/user-attachments/assets/c4ffb7ad-2c3e-4d30-b2d6-fa00381244e2"><img src="https://github.com/user-attachments/assets/c4ffb7ad-2c3e-4d30-b2d6-fa00381244e2" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/37aa957a-ac01-49d4-9a9c-4968d413c406"><img src="https://github.com/user-attachments/assets/37aa957a-ac01-49d4-9a9c-4968d413c406" width="24%"></a>
+
+**Lorem Ipsum** (work in progress)
