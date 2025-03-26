@@ -17,7 +17,7 @@ With the BRouter (offline) routing engine, a powerful set of options is availabl
 
 _**Note:** In order to see all of the routing settings, you will need to enable "Extended settings" in the "Application" menu!_
 
-The following settings can be applied //(current as of Cruiser 5.3.0-b7)//:
+The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
 
 ## BRouter (offline)
 
