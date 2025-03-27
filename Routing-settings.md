@@ -46,7 +46,7 @@ Here in this Wiki we're dealing with the "Curvy route" profile as an example, wh
 
 Depending on the type of avoidance they can
 * either be "**Off**", or set to a value from **1-5** (with a value of 5 being the strongest avoidance and 1 a weak setting)
-* or just be toggled "**On**" / "**Off**" 
+* or just be toggled "**Off**" / "**On**" 
 
 Setting a lot of avoidances at the same time means that BRouter is quite restricted when calculating your route. You should therefore set as few avoidances as possible, as otherwise strange routes or long detours may be calculated!
 
