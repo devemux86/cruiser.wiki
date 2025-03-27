@@ -25,10 +25,10 @@ The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
 <a href="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f"><img src="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f" width="24%"></a>
 
 BRouter (offline) supports different routing profiles for different riding preferences:
-* Fastest route
-* Fast and curvy route
-* Curvy route
-* Extra curvy route
+* **Fastest** route
+* **Fast and curvy** route
+* **Curvy** route
+* **Extra curvy** route
 
 The notion of "curvy" vs. "fast" can be explained by a simple A-to-B route that might be taken on a motorway under normal circumstances but happens to have a selection of primary/secondary roads running almost parallel to it. These roads may not be as straight (or "boring") as the motorway and offer a more thrilling ride.
 
