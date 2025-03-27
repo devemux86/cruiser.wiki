@@ -50,10 +50,6 @@ Depending on the type of avoidance they can
 
 Setting a lot of avoidances at the same time means that BRouter is quite restricted when calculating your route. You should therefore set as few avoidances as possible, as otherwise strange routes or long detours may be calculated!
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Of course, no avoidances should be activated at the same time that interfere with each other - e.g. having “Avoid unpaved roads” and “Use gravel roads” activated together might be a bad idea ;-)._
-
 The following settings can be applied for each profile:
 * **Avoid toll roads** - possible range off; 0-5
 * **Avoid ferries** - possible range off; 0-5
@@ -70,6 +66,10 @@ The following settings can be applied for each profile:
 * **Avoid cities** - possible range off; on
 * **Avoid high speed roads** - possible range 10-250 km/h
 * **Reset** - reset the profile to its defaults
+
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** Of course, no avoidances should be activated at the same time that interfere with each other - e.g. having “Avoid unpaved roads” and “Use gravel roads” activated together might be a bad idea ;-)._
 
 ### Advanced
 
@@ -88,13 +88,13 @@ In addition to the route's elevation chart, the start and end points are display
 <a href="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05"><img src="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678"><img src="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678" width="24%"></a>
 
-When you **tap a point** on the route, the very same point is indicated in the route diagram showing its details (distance from start/to end, elevation etc.) - see the vertical line in the diagram in [1].
+When you **tap a point on the route**, the very same point is indicated in the route diagram showing its details (distance from start/to end, elevation etc.) - see the vertical line in the diagram in [1].
 
-This also works in the opposite direction - which means if you **tap on any point in the route diagram**, the map is centered on that very point on the route. When you swipe left or right, the map is moved accordingly.
+This also works in the opposite direction - which means if you **tap on any point in the route diagram**, the map is centered on that very point on the route. When you swipe left or right in the diagram, the map is moved accordingly.
 
 When the route diagram is switched off, the map is shown over the full height of the display [2].
 
-If you want to see the details of a certain point of the route with the route diagram disabled, **long-press the point** on the route. Its details (distance from start/to end, elevation etc.) are then displayed in the on-screen-menu [3].
+If you want to see the details of a certain point of the route with the route diagram disabled, **long-press the point on the route**. Its details (distance from start/to end, elevation etc.) are then displayed in the on-screen-menu [3].
 
 <img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
 
