@@ -45,21 +45,21 @@ The profile defined in "Route profile" is the default profile which is used by B
 Here in this Wiki we're dealing with the "Curvy route" profile as an example, which was - as you can see in the screenshots above - setup with a strong avoidance of motorways and trunk roads, with other roads having varying degrees of "avoid" level.
 
 Depending on the type of avoidance they can
-* either be "Off", or set to a value from 1-5 (with a value of 5 being the strongest avoidance and 1 a weak setting)
-* or just be toggled "On" / "Off" 
+* either be "**Off**", or set to a value from **1-5** (with a value of 5 being the strongest avoidance and 1 a weak setting)
+* or just be toggled "**On**" / "**Off**" 
 
 Setting a lot of avoidances at the same time means that BRouter is quite restricted when calculating your route. You should therefore set as few avoidances as possible, as otherwise strange routes or long detours may be calculated!
 
 The following settings can be applied for each profile:
-* **Avoid toll roads** - possible range off; 0-5
-* **Avoid ferries** - possible range off; 0-5
-* **Avoid motorways** - possible range off; 0-5
-* **Avoid trunk roads** - possible range off; 0-5
-* **Avoid primary roads** - possible range off; 0-5
-* **Avoid secondary roads** - possible range off; 0-5
-* **Avoid tertiary roads** - possible range off; 0-5
-* **Avoid unclassified roads** - possible range off; 0-5
-* **Avoid residential roads** - possible range off; 0-5
+* **Avoid toll roads** - possible range off/0-5
+* **Avoid ferries** - possible range off/0-5
+* **Avoid motorways** - possible range off/0-5
+* **Avoid trunk roads** - possible range off/0-5
+* **Avoid primary roads** - possible range off/0-5
+* **Avoid secondary roads** - possible range off/0-5
+* **Avoid tertiary roads** - possible range off/0-5
+* **Avoid unclassified roads** - possible range off/0-5
+* **Avoid residential roads** - possible range off/0-5
 * **Avoid unpaved roads** - possible range off; on
 * **Use gravel roads** - possible range off; on
 * **Ignore closed roads** - allows to route also via roads which are closed; this can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; possible range off; on
