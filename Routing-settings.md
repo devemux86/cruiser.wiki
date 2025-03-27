@@ -4,12 +4,12 @@ The routing settings of Cruiser can be accessed via **[ Main ] > [ â€œSettingsâ€
 <a href="https://github.com/user-attachments/assets/7b7f6424-720d-41ae-b4f0-e76114dfffdd"><img src="https://github.com/user-attachments/assets/7b7f6424-720d-41ae-b4f0-e76114dfffdd" width="24%"></a>
 
 The routing settings contain all of the "rules" Cruiser uses to calculate a route. To do so, Cruiser in general supports different routing engines:
-* BRouter (offline)
-* CycleStreets
-* GraphHopper
-* OpenRouteService
-* OSRM
-* Valhalla
+* **BRouter (offline)**
+* **CycleStreets**
+* **GraphHopper**
+* **OpenRouteService**
+* **OSRM**
+* **Valhalla**
 
 With the BRouter (offline) routing engine, a powerful set of options is available to tailor your ride. For now, only the options for this routing engine are explained here (the others may follow).
 
