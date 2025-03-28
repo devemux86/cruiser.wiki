@@ -12,7 +12,7 @@ The new features of this release, some screenshots and comments to the new versi
 
 ***
 
-## 2024-05-01 - Cruiser 4.0.x
+## 2024-05-23 - Cruiser 4.0.x
 
 <img align="left" src="https://github.com/devemux86/cruiser/assets/145460147/3abd7e71-57b7-4bab-9b8b-4535218d67f3" width="300px">
 
