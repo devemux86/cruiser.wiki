@@ -6,6 +6,8 @@ Cruiser 5.3.0 is **released**!
 
 The new features of this release, some screenshots and comments to the new version are available in the [release thread](https://github.com/devemux86/cruiser/discussions/757) in Cruiser Discussions.
 
+2025-03-13 - Cruiser 5.3.0 (Beta) is started
+
 <sub><sup>Image created by Copilot AI</sup></sub>
 
 <br clear="left" />
