@@ -10,6 +10,8 @@ All users are encouraged to test the new features and provide feedback, report p
 
 <br clear="left" />
 
+***
+
 ## 2025-03-27 - Cruiser 5.3.0
 
 <img align="left" src="https://github.com/user-attachments/assets/f98897f2-07ee-4f98-a856-b347db05612f" width="300px">
