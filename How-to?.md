@@ -85,7 +85,10 @@ _Creating beelines is possible by ORS online. Right click a shaping or via point
 
 - How to close action and menu screens quickly?
 
-_All action / menu screens can also be closed with swipe up or down._
+_All action/menu screens can be closed with swipe up or down._
+_Swipe right/left can navigate between the menus that have previous/next screen._
+
+
 
  
 
