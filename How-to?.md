@@ -83,5 +83,9 @@ _Menu routing | Push a shaping(via)point | Move (do not move) | confirm save._
 
 _Creating beelines is possible by ORS online. Right click a shaping or via point will offer the section profile menu._
 
+- How to close action and menu screens quickly?
 
+_All action / menu screens can also be closed with swipe up or down._
+
+ 
 
