@@ -88,6 +88,10 @@ _Creating beelines is possible by ORS online. Right click a shaping or via point
 _All action/menu screens can be closed with swipe up or down._
 _Swipe right/left can navigate between the menus that have previous/next screen._
 
+- How to add a short out and return track within the 100m Misplaced Via points correction range ?
+
+_Create a short out and return track by a shaping point placed onto a sideroad 80m away. The activ Misplaced Via points tool prevents the creation of such a short tracktail. Anyway it can be done by adding a second extra shaping point near to the shaping point position at 80m._
+
 
 
  
