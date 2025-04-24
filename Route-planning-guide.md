@@ -6,15 +6,17 @@ On the [Routing settings](https://github.com/devemux86/cruiser/wiki/Routing-sett
 
 ### Waypoint types
 
-- A **_Shaping Point (SP)_** is a route-shaping marker to tell Cruiser (and the used routing engine) to take us through this point without marking a specific location. During navigation, you will not receive any (visual or voice) announcements for SPs. Furthermore, Cruiser will automatically skip these points when recalculating the route or if you deviate from the planned route.
+- A **_Shaping Point (SP)_** is a route-shaping marker to tell Cruiser (and the used routing engine) to take us through this point without marking a specific location. 
+
+Shaping points help determine the shape of the calculated track. In navigation, they are target points for the auto recalculation. In navigation, shaping points are NOT announced. _Via points are used almost identically with one extra. In navigation, via points **ARE** announced._
 
 _Example_: An example use would be a long journey that starts with some motorway miles but you wish to ride the last part on some specific scenic roads. By placing some SPs on the motorway at the beginning you could override the default routing profile (e.g. "extra curvy"), which then guides you through the fun part of your trip.
 
-- A **_Via Point (VP)_** performs the same function as a SP in the first place, while it additionally marks a location that you definitely want to reach (e.g. a biker meeting point to meet other riders). This means Cruiser treats VPs like a "stop" and calculates and shows the distance and time from your current location to a VP.
+- A **_Via Point (VP)_** performs the same function as a SP in the first place, while it additionally marks a location that you definitely want to reach (e.g. a biker meeting point to meet other riders). This means Cruiser treats VP's like a "stop" and calculates and shows the distance and time from your current location to a VP. In navigation, they are target points for the auto recalculation.
 
 _Example_: A VP makes a good marker on a long journey like in the first example, that signals the exit of the motorway: it is a useful countdown until you get on a more fun road. You can give it also a custom name (details further down this page).
 
-- Whether a VP or SP must be necessarily passed during navigation can be adaped with the "Strict route following" option in Settings > Navigation.
+- Whether a VP or SP must be necessarily passed during navigation can be adapted with the "Strict route following" option in Settings > Navigation.
 
 ![image](https://github.com/devemux86/cruiser/assets/54167201/9bc35e5c-2dd8-4f27-9e78-71252d93a3be)
 
