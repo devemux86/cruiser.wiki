@@ -24,7 +24,7 @@ The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
 <a href="https://github.com/user-attachments/assets/4381647f-d9d0-488a-866c-7033bd7032a2"><img src="https://github.com/user-attachments/assets/4381647f-d9d0-488a-866c-7033bd7032a2" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f"><img src="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f" width="24%"></a>
 
-BRouter (offline) supports different routing profiles for different riding preferences:
+BRouter (offline) offers several default routing profiles for different riding preferences:
 * **Fastest** route
 * **Fast and curvy** route
 * **Curvy** route
@@ -33,6 +33,10 @@ BRouter (offline) supports different routing profiles for different riding prefe
 The notion of "curvy" vs. "fast" can be explained by a simple A-to-B route that might be taken on a motorway under normal circumstances but happens to have a selection of primary/secondary roads running almost parallel to it. These roads may not be as straight (or "boring") as the motorway and offer a more thrilling ride.
 
 The default routing options for each profile may work for you right out of the box - but if not, you can easily change them. For example, if you want to avoid motorways, tolls, ferries or even cities, you can do so. The type of roads allowed (or avoided) will determine how Cruiser calculates your route, so a little experimentation with the values may be required.
+
+These routing profiles can be renamed, so if you wanted to change "Fastest" to "No Motorways/Tolls", you can do that (and set the avoidances accordingly). It is therefore possible to configure each routing profile for a different type of riding, eg: commuting, weekend twisty roads, toll-free touring etc.  Each routing profile may also have its own route colour, eg: blue for "fastest" (motorways), purple for curvy/twisty and perhaps brown (dirt) for a routing profile that favors off-road/tracks.
+
+When navigating, you'll see the same information panels whatever the routing profile, so if you prefer a different layout/scheme for each type of travel, you need to configure an App Profile for each environment.
 
 The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!
 
