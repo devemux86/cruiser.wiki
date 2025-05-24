@@ -36,6 +36,10 @@ The default routing options for each profile may work for you right out of the b
 
 These routing profiles can be renamed, so if you wanted to change "Fastest" to "No Motorways/Tolls", you can do that (and set the avoidances accordingly). It is therefore possible to configure each routing profile for a different type of riding, eg: commuting, weekend twisty roads, toll-free touring etc.  Each routing profile may also have its own route colour, eg: blue for "fastest" (motorways), purple for curvy/twisty and perhaps brown (dirt) for a routing profile that favors off-road/tracks.
 
+Here is an example of 2 routes: The 1st, shown in blue, takes the motorway. The 2nd, shown in purple, has a Motorway+Toll avoidance so routes via the slower roads. As a result, the same distance route takes twice as long to ride.
+
+<img src="https://github.com/user-attachments/assets/c4ef5416-6bdd-426f-9ab9-410664fa1d8c" width="50%">
+
 When navigating, you'll see the same information panels whatever the routing profile, so if you prefer a different layout/scheme for each type of travel, you need to configure an App Profile for each environment.
 
 The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!
