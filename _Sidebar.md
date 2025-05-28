@@ -1,7 +1,6 @@
 <br />
 
 * [[Home]]
-* [[What's new?]]
 * [[How to?]] (FAQ)
 
 **General information**
