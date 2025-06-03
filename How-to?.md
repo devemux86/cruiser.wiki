@@ -132,7 +132,9 @@ _Create a short out and return track by a shaping point placed onto a side road 
 
 ***
 
-- How to display distance & time to a selected **via** point @ navigation.
+- How to display distance & time to a selected **via** point @ navigation ?
+
+Setting > Navigation > Panels > Top panels > Name of next waypoint **SET**.
 
 _Long press the "Name of next waypoint" panel and a menu will open to select the **via** point whose distance & time is displayed. (Default is the next **via** point)_
 
