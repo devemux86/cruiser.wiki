@@ -138,6 +138,8 @@ Setting > Navigation > Panels > Top panels > Name of next waypoint **SET**.
 
 _Long press the "Name of next waypoint" panel and a menu will open to select the **via** point whose distance & time is displayed. (Default is the next **via** point)_
 
+_The waypoint selection is also available when long press the small waypoint distance and time panels._
+
 _Or press the direction icon in the top left and select "Road book" to see the distance & time for all **via** points._
 
 ***
