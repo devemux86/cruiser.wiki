@@ -129,3 +129,13 @@ _Swipe right/left can navigate between the menus that have previous/next screen.
 - How to add a short out and return track within the 100m Misplaced Via points correction range ?
 
 _Create a short out and return track by a shaping point placed onto a side road 80m away. The active misplaced Via points tool prevents the creation of such a short track tail. Anyway it can be done by adding a second extra shaping point near to the shaping point position at 80m._
+
+***
+
+- How to display distance & time to a selected **via** point @ navigation.
+
+_Long press the "Name of next waypoint" panel and a menu will open to select the **via** point whose distance & time is displayed. (Default is the next **via** point)_
+
+_Or press the direction icon in the top left and select "Road book" to see the distance & time for all **via** points._
+
+***
