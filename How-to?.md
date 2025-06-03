@@ -136,9 +136,11 @@ _Create a short out and return track by a shaping point placed onto a side road 
 
 Setting > Navigation > Panels > Top panels > Name of next waypoint **SET**.
 
-_Long press the "Name of next waypoint" panel and a menu will open to select the **via** point whose distance & time is displayed. (Default is the next **via** point)_
+_Than @ the active navigation long press the "Name of next waypoint" top panel._
 
-_The waypoint selection is also available when long press the small waypoint distance and time panels._
+_The via(way)point selection is also available with a long press on the small waypoint distance & time panels._
+
+_A menu will open to select the **via** point whose distance & time is displayed. (Default is the next **via** point)_
 
 _Or press the direction icon in the top left and select "Road book" to see the distance & time for all **via** points._
 
