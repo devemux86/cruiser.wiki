@@ -145,3 +145,10 @@ _A menu will open to select the **via** point whose distance & time is displayed
 _Or press the direction icon in the top left and select "Road book" to see the distance & time for all **via** points._
 
 ***
+
+- How to use gestures on the route diagram ?
+
+_Tap on the left area to zoom out. Tap in the right area to zoom in._
+_Swipe with 2 fingers horizontally or vertically to zoom in/out on both axes._
+
+***
