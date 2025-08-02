@@ -17,4 +17,4 @@ If you decide to switch to Cruiser Pro you can choose between two subscription t
 
 <img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
 
-_**Note:**  the shown subscription prices are as current as of March 2025 and may change in the future!_
+_**Note:**  the shown subscription prices are as current as of August 02, 2025 and may change in the future!_
