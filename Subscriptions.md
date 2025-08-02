@@ -1,4 +1,4 @@
-Cruiser is available as a free app and in a "Pro" version width some additional features:
+Cruiser is available as a free app and in a "Pro" version with additional features:
 * Voice navigation
 * Different route profiles for sections
 * No-go areas
@@ -7,7 +7,7 @@ Cruiser is available as a free app and in a "Pro" version width some additional 
 * Support development
 * No ads
 
-You can try Cruiser Pro for free for seven (7) days, the subscription can be cancelled anytime on Google Play.
+You can try Cruiser Pro for free for seven (7) days; the subscription can be cancelled anytime on Google Play.
 
 If you decide to switch to Cruiser Pro you can choose between two subscription types:
 * € 1,49 per month
