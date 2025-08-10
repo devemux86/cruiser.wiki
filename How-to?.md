@@ -6,8 +6,7 @@ _A short tap is generally reserved for immediate actions while a long press even
 
 - How to add a shaping/via point without causing a recalculation
 
-_Long press on the route and set point (shaping or via)_
-_Tap checkmark button without moving the map_
+_Long press on the route | Set point (shaping or via) | Tap checkmark button without moving the map_
 
 ***
 
