@@ -1,13 +1,19 @@
-- How to add a shaping point not causing a recalculation.
+- General hint: multifunctional buttons in Cruiser
 
-_Long press route and set point (shaping or via)._
-_Press OK without moving the map._
+_A short tap is generally reserved for immediate actions while a long press eventually offers an extra menu_ 
 
 ***
 
-- How to save a planned route in My Collection Routes.
+- How to add a shaping/via point without causing a recalculation
 
-_Long press on the route and select "Save route"._
+_Long press on the route and set point (shaping or via)_
+_Tap checkmark button without moving the map_
+
+***
+
+- How to save a planned route in My Collection
+
+_Long press on the route | Save route_
 
 ***
 
@@ -15,138 +21,136 @@ _Long press on the route and select "Save route"._
 
 ***
  
-- How to delete a route.
+- How to delete a route
 
-_To delete a route, tap the Hamburger menu button | Routing | **Clear**" or long-press on the route and select | **Clear**._
+_Hamburger menu | Routing | Clear or long press on the route | Clear_
 
 ***
 
-- How to import a gpx (gpz) navigation track.
+- How to import a gpx (gpz) navigation track
 
 _A. Hamburger menu | Routing | Import | Set GPX (GPZ) & Overlay + Routing & **Automatic** & Max waypoints (any) | Push the check mark | Select file._
 
-_B. Direct in the Android file browser select file | Open with Cruiser._
+_B. Select the file in the Android file browser | Open with Cruiser._
 
 ***
 
-- How to reverse a route.
+- How to reverse a route
 
-_To reverse a route, long press on the route | In menu select | **Reverse route** | A reversed route is calculated with the selected routing service, such as BRouter (offline)._
+_Long press on the route | Reverse route_
 
-***
-
-- How to fill a route with shaping points with adjustable distance.
-
-_Long-press on a loaded route > 2nd menu screen ("More ...") > "Fill with shaping points"_
+A reversed route is calculated with the selected routing service, such as BRouter (offline).
 
 ***
 
-- How to import custom POI gpx (gpz) waypoints inside Cruiser Favorites.
+- How to fill a route with shaping points with adjustable distance
 
-_| My collection | Favorites | Folder Favorites | 3 dots | More | Import | Select file | New group or update group | Tap disk icon |_
+_Long press on the route | Fill with shaping points_
 
 ***
 
-- How to hide or display the via & shaping & turn point icons.
+- How to import custom POI gpx (gpz) waypoints inside Cruiser Favorites
 
-_Menu > Settings > Routing > Appearance > Waypoints._
+_Hamburger menu | My collection | Favorites | folder's 3 dots | More | Import | Select file | New group or update group | Tap disk icon_
 
-_The respective icons are displayed if the zoom is > than set._
+***
+
+- How to hide or display the via & shaping & turn point icons
+
+_Hamburger menu | Settings | Routing | Appearance | Waypoints_
+
+The respective icons are displayed if the zoom is > than set.
 
 _Example:_
 
 _- Set Via points (zoom) 13_
-
 _- Set Shaping points (zoom) 14_
-
 _- Set Turn instructions (zoom) 15_
 
 ***
 
-- How to reorder the list items ?
+- How to reorder list items
 
-_Reorder by touch and drag the item icons at the left._
-
-***
-
-- How to use the multi functional buttons in Cruiser.
-
-_A short tap is generally reserved for immediate actions while a long press eventually offers an extra menu._ 
+_Reorder by touch and drag the item icons at the left_
 
 ***
 
-- How to keep your screen continuously on during the Navigation.
+- How to keep your screen continuously on during the Navigation
 
-_You can set to keep the screen on in "Settings | Application |Screen | Keep screen on"._
-
-***
-
-- How do you reset the trip odometer to zero again.
-
-_Tap the panel._
+_Hamburger menu | Settings | Application | Screen | Keep screen on_
 
 ***
 
-- How to set Strict Route Following. 
+- How do you reset the trip odometer to zero again
 
-_Cruiser | Hamburger menu | Settings | Navigation | Strict Route following | Tap to set._
+_Tap the panel | Reset_
 
-***
-
-- How to display useful Cruiser app settings hints.
-
-_Cruiser | Hamburger menu (bottom_left) | Settings Icon | Tap the search icon in the top panel | Start to type a key word in the Search top panel |_
-
-_Example: type **scre....**  > than tap the shown result item you are interested in._
+You can also stop the odometer recording or set an arbritrary value inbthe same menu.
 
 ***
 
-- How to deactivate the speaking of "calculate new route"?
+- How to set strict route following
 
-_Settings | Voice guidance | Advanced | Off route warning._
-
-***
-
-- How to get back the undo redo buttons after closing them by tapping the "X"?
-
-_Menu routing | Push a shaping(via)point | Move (do not move) | confirm save._
+_Hamburger menu | Settings | Navigation | Strict route following | Tap to set_
 
 ***
 
-- How to add beeline straight sections in the Cruiser desktop version ?
+- How to quickl search Cruiser settings
+
+_Hamburger menu | Settings | Tap the search icon in the top right | Start to type a key word in the search field_
+
+_Example: type **scre....**  > than tap the shown result item you are interested in_
+
+***
+
+- How to deactivate the "calculate new route" voice message
+
+_Hamburger menu | Settings | Voice guidance | Advanced | Off route warning_
+
+***
+
+- How to get back the undo redo buttons after closing them by tapping the "X"
+
+_Long press on a shaping/via point | Move (but do NOT move the map) | confirm save_
+
+***
+
+- How to add beeline straight sections in the Cruiser desktop version
 
 _Creating beelines is possible by OpenRouteService online. Right click a shaping or via point will offer the section profile menu._
 
 ***
 
-- How to close action and menu screens quickly?
+- How to close action and menu screens quickly
 
 _All action/menu screens can be closed with swipe up or down._
 _Swipe right/left can navigate between the menus that have previous/next screen._
 
+Outdated since Cruisers new non-tile based menus!
+
 ***
 
-- How to add a short out and return track within the 100m Misplaced Via points correction range ?
+- How to add a short out and return track within the 100m Misplaced via points correction range
 
 _Create a short out and return track by a shaping point placed onto a side road 80m away. The active misplaced Via points tool prevents the creation of such a short track tail. Anyway it can be done by adding a second extra shaping point near to the shaping point position at 80m._
 
 ***
 
-- How to display distance & time to a selected **via** point @ navigation ?
+- How to display distance & time to a selected **via** point @ navigation
 
-Setting > Navigation > Panels > Top panels > Name of next waypoint **SET**.
+_Hamburger menu | Settings | Navigation | Panels | Top panels | Name of next waypoint | Set_
 
-_Than @ the active navigation long press the "Name of next waypoint" top panel._
+Then during active navigation long press the "Name of next waypoint" top panel.
 
-_The via(way)point selection is also available with a long press on the small waypoint distance & time panels._
+The via(way)point selection is also available with a long press on the small waypoint distance & time panels.
 
-_A menu will open to select the **via** point whose distance & time is displayed. (Default is the next **via** point)_
+A menu will open to select the **via** point whose distance & time is displayed (default is the next **via** point).
 
-_Or press the direction icon in the top left and select "Road book" to see the distance & time for all **via** points._
+Or press the direction icon in the top left and select "Road book" to see the distance & time for all **via** points.
 
 ***
 
-- How to use gestures on the route diagram ?
+- How to use gestures on the route diagram
 
 _Tap on the left area to zoom out. Tap in the right area to zoom in._
 _Swipe with 2 fingers horizontally or vertically to zoom in/out on both axes._
