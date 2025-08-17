@@ -94,7 +94,7 @@ _Hamburger menu | Settings | Navigation | Strict route following | Tap to set_
 
 ***
 
-- How to quickl search Cruiser settings
+- How to quickly search Cruiser settings
 
 _Hamburger menu | Settings | Tap the search icon in the top right | Start to type a key word in the search field_
 
