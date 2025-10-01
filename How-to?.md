@@ -155,3 +155,9 @@ _Tap on the left area to zoom out. Tap in the right area to zoom in._
 _Swipe with 2 fingers horizontally or vertically to zoom in/out on both axes._
 
 ***
+
+- How to set the 24h format
+
+_Go to | Settings | Navigation | Advanced | Use 24-hour format"_
+
+***
