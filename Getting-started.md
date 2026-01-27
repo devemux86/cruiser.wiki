@@ -18,9 +18,9 @@ From here, you have a variety of options:
 
 * Explore the various menus, options and settings to learn the power of Cruiser
 * Download an [offline map](https://github.com/devemux86/cruiser/wiki/Offline-maps-guide), plus routing and POI data
-* Import a list of favorites/waypoints (eg: GPX file), aka: [My collection](https://github.com/devemux86/cruiser/wiki/My-collection-menu)
+* Import a list of favorites/waypoints (e.g. GPX file), aka [My collection](https://github.com/devemux86/cruiser/wiki/My-collection-menu)
 * Customize the look of Cruiser
-* Go for a ride, and [record](https://github.com/devemux86/cruiser/wiki/GPS-recording-guide) it as a GPX "track" for later analysis
+* And finally go for a ride, and [record](https://github.com/devemux86/cruiser/wiki/GPS-recording-guide) it as a GPX "track" for later analysis
 
 Most of the way Cruiser looks can be tailored exactly as you wish. If you prefer large "glove-friendly" buttons, that's possible. The information panels can be enabled and positioned as required, incl. their color. The map themes (several are included) offer differently colored road styles, including an option for a "dark" UI/theme for night-time riding.
 
