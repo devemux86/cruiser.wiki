@@ -1,10 +1,10 @@
 The GPS recording settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “GPS recording” ]**.
 
-<a href="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0"><img src="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/c9a71f06-5bca-43a8-bbf4-eff7f54a41df"><img src="https://github.com/user-attachments/assets/c9a71f06-5bca-43a8-bbf4-eff7f54a41df" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/0b0de18c-40ea-40cd-b9fb-22bb6c937865"><img src="https://github.com/user-attachments/assets/0b0de18c-40ea-40cd-b9fb-22bb6c937865" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/642589e7-1bcc-45d5-a738-91cc752fd9d5"><img src="https://github.com/user-attachments/assets/642589e7-1bcc-45d5-a738-91cc752fd9d5" width="24%"></a>
 
-The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
+The following settings can be applied _(current as of Cruiser 5.7.4)_:
 
 ## Automatic recording of track
 
