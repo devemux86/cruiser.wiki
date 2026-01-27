@@ -13,7 +13,7 @@ The following settings can be applied _(current as of Cruiser 5.7.4)_:
 
 ## Show track on map
 
-* **Activated** - the recorded track of your journey will be displayed on the map; this allows you to see the route traveled right away during navigation/follow mode, but also after your ride is finished to have a nice overview of where you've been
+* **Activated** - the recorded track of your journey will be displayed on the map; this allows you to see the route traveled right away during navigation/follow mode, but also to have a nice overview of where you've been after your ride is finished
 * **Deactivated** - recorded GPS tracks are not displayed visually
 
 ## Appearance
