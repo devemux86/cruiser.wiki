@@ -11,11 +11,12 @@ The following settings can be applied _(current as of Cruiser 5.7.4)_:
 With this setting you can switch on/off the automatic recording of a GPS track of your journey.
 
 When activated, a GPS track is recorded _during navigation_ as well as _in follow mode_.\
-When deactivated, no automatic GPS recording will be done.
+If deactivated, no automatic GPS recording will be done.
 
 ## Show track on map
 
-When activated, the recorded track of your journey will be displayed on the map. This allows you to see the route traveled immediately. If deactivated, a recorded GPS track is not displayed visually.
+When activated, the recorded track of your journey will be displayed on the map. This allows you to see the route traveled immediately.\
+If deactivated, a recorded GPS track is not displayed visually.
 
 ## Appearance
 
