@@ -19,7 +19,7 @@ _**Note:** In order to see all of the routing settings, you will need to enable 
 
 The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
 
-## BRouter (offline)
+## Routing engine - BRouter (offline)
 
 <a href="https://github.com/user-attachments/assets/4381647f-d9d0-488a-866c-7033bd7032a2"><img src="https://github.com/user-attachments/assets/4381647f-d9d0-488a-866c-7033bd7032a2" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f"><img src="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f" width="24%"></a>
