@@ -1,18 +1,18 @@
 Whether you're going from A to B or riding a multi-stop tour, it's important to know the basics of planning an efficient route.
 
-Your route may just consist of Start+End points, or include a number of _Shaping Points_ and _Via Points_.
+Your route may just consist of Start+End points, or include a number of **_Shaping Points (SP)_** and **_Via Points (VP)_**.
 
 On the [Routing settings](https://github.com/devemux86/cruiser/wiki/Routing-settings) page, you can set a number of "avoidances" and other preferences for your route.
 
 ### Waypoint types
 
-- A **_Shaping Point (SP)_** is a route-shaping marker to tell Cruiser (and the used routing engine) to take us through this point without marking a specific location. 
+- A _Shaping Point_ is a route-shaping marker to tell Cruiser (and the used routing engine) to take us through this point without marking a specific location. 
 
 Shaping points help determine the shape of the calculated track. In navigation, they are target points for the auto recalculation. In navigation, shaping points are NOT announced. _Via points are used almost identically with one extra. In navigation, via points **ARE** announced._
 
 _Example_: An example use would be a long journey that starts with some motorway miles but you wish to ride the last part on some specific scenic roads. By placing some SPs on the motorway at the beginning you could override the default routing profile (e.g. "extra curvy"), which then guides you through the fun part of your trip.
 
-- A **_Via Point (VP)_** performs the same function as a SP in the first place, while it additionally marks a location that you definitely want to reach (e.g. a biker meeting point to meet other riders). This means Cruiser treats VP's like a "stop" and calculates and shows the distance and time from your current location to a VP. In navigation, they are target points for the auto recalculation.
+- A _Via Point_ performs the same function as a SP in the first place, while it additionally marks a location that you definitely want to reach (e.g. a biker meeting point to meet other riders). This means Cruiser treats VP's like a "stop" and calculates and shows the distance and time from your current location to a VP. In navigation, they are target points for the auto recalculation.
 
 _Example_: A VP makes a good marker on a long journey like in the first example, that signals the exit of the motorway: it is a useful countdown until you get on a more fun road. You can give it also a custom name (details further down this page).
 
