@@ -85,7 +85,7 @@ The following settings can be applied for each profile:
 
 <img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
 
-_**Note:** Of course, no avoidances that interfere with each other should be activated at the same time, e.g. having “Avoid unpaved roads” and “Use gravel roads” activated together might be a bad idea ;-)._
+_**Note:** Of course, no avoidances that interfere with each other should be activated at the same time, e.g. having “Avoid unpaved roads” and “Off-road tracks” activated together might be a bad idea ;-)._
 
 ### BRouter - Advanced
 
