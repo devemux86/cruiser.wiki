@@ -35,6 +35,10 @@ The default routing options for each profile may work for you right out of the b
 
 These routing profiles can be renamed, so if you wanted to change "Fastest" to "No Motorways/Tolls", you can do that (and set the avoidances accordingly). It is therefore possible to configure each routing profile for a different type of riding, e.g. commuting, weekend twisty roads, toll-free touring etc. Each routing profile may also have its own route colour, e.g. blue for "fastest" (motorways), purple for curvy/twisty and perhaps brown (dirt) for a routing profile that favors off-road/tracks.
 
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!_
+
 Here are is an example of a route calculated with different profiles. The 1st, shown in green, has a "Motorway/Toll" avoidance and routes via the slower roads. The 2nd, shown in orange, takes motorways into account. As a result, the same route has a different length and requires a different time to ride.
 
 <a href="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0"><img src="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0" width="24%"></a>
@@ -43,10 +47,6 @@ Here are is an example of a route calculated with different profiles. The 1st, s
 <!-- <img src="https://github.com/user-attachments/assets/c4ef5416-6bdd-426f-9ab9-410664fa1d8c" width="50%"> -->
 
 When navigating, you'll see the same information panels whatever the routing profile. So if you prefer a different layout/scheme for each type of travel, you can configure a profile adapted precisely for each environment.
-
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!_
 
 ### BRouter - Curvy route profile
 
