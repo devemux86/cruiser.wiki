@@ -2,7 +2,8 @@ The routing settings of Cruiser can be accessed via **[ Main ] > [ “Settings�
 
 <a href="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0"><img src="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705"><img src="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/84db3072-10ca-4024-8307-f972a5f3a6f4"><img src="https://github.com/user-attachments/assets/84db3072-10ca-4024-8307-f972a5f3a6f4" width="24%"></a>
+<!-- <a href="https://github.com/user-attachments/assets/84db3072-10ca-4024-8307-f972a5f3a6f4"><img src="https://github.com/user-attachments/assets/84db3072-10ca-4024-8307-f972a5f3a6f4" width="24%"></a> -->
+<a href="https://github.com/user-attachments/assets/5a82e283-b2f8-4ba7-9b61-2fc72c0e5715"><img src="https://github.com/user-attachments/assets/5a82e283-b2f8-4ba7-9b61-2fc72c0e5715" width="24%"></a>
 
 The routing settings contain all of the "rules" Cruiser uses to calculate a route. To do so, a bunch of different routing engines are supported:
 * **BRouter (offline)**
@@ -18,7 +19,7 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 _**Note:** In order to see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in the [ Main ] > [ “Settings” ] > [ “Application” ] menu!_
 
-## Routing engine - BRouter (offline)
+## [1] Routing engine - BRouter (offline)
 
 <a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="24%"></a>
@@ -94,7 +95,7 @@ _**Note:** Of course, no avoidances that interfere with each other should be act
 
 **Lorem Ipsum** (work in progress)
 
-## Route diagram
+## [2] Route diagram
 
 When activated, a diagram of the currently loaded route is displayed on the map [1].
 
@@ -116,7 +117,7 @@ If you want to see the details of a certain point of the route with the route di
 
 _**Note:** This setting here applies only to route planning/browsing the map! If you want to have the diagram also displayed during navigation, this needs to be activated separately in **[ Main ] > [ “Settings” ] > [ “Navigation” ] > [ “Panels” ]**._
 
-## Appearance
+## [3] Appearance
 
 <a href="https://github.com/user-attachments/assets/5225fc1f-a85c-4bf7-8d75-f5e6a43d27a4"><img src="https://github.com/user-attachments/assets/5225fc1f-a85c-4bf7-8d75-f5e6a43d27a4" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/aa417b3d-52c2-41d6-b74e-81daa9ec609a"><img src="https://github.com/user-attachments/assets/aa417b3d-52c2-41d6-b74e-81daa9ec609a" width="24%"></a>
@@ -130,7 +131,7 @@ _**Note:** This setting here applies only to route planning/browsing the map! If
 
 **Lorem Ipsum** (work in progress)
 
-## Advanced
+## [4] Advanced
 
 <a href="https://github.com/user-attachments/assets/c4ffb7ad-2c3e-4d30-b2d6-fa00381244e2"><img src="https://github.com/user-attachments/assets/c4ffb7ad-2c3e-4d30-b2d6-fa00381244e2" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/37aa957a-ac01-49d4-9a9c-4968d413c406"><img src="https://github.com/user-attachments/assets/37aa957a-ac01-49d4-9a9c-4968d413c406" width="24%"></a>
