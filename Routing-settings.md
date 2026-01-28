@@ -59,31 +59,33 @@ During navigation, you'll see the information panels depending the routing profi
 Here in this Wiki we're dealing with the "Curvy route" profile as an example, which was - as you can see in the screenshots above - setup with a strong avoidance of motorways and trunk roads, with other roads having varying degrees of "avoid" level.
 
 Depending on the type of avoidance they can
-* either be "**Off**", or set to a value from **1-5** (with a value of 5 being the strongest avoidance and 1 a weak setting)
+* either be "**Off**", or set to a value from **1-100 %** (bigger percentage == stronger avoidance)
 * or just be toggled "**Off**" / "**On**" 
 
 Setting a lot of avoidances at the same time means that BRouter is quite restricted when calculating your route. You should therefore set as few avoidances as possible, as otherwise strange routes or long detours may be calculated!
 
 The following settings can be applied for each profile:
-* **Avoid toll roads** - possible range off/0-5
-* **Avoid ferries** - possible range off/0-5
-* **Avoid motorways** - possible range off/0-5
-* **Avoid trunk roads** - possible range off/0-5
-* **Avoid primary roads** - possible range off/0-5
-* **Avoid secondary roads** - possible range off/0-5
-* **Avoid tertiary roads** - possible range off/0-5
-* **Avoid unclassified roads** - possible range off/0-5
-* **Avoid residential roads** - possible range off/0-5
-* **Avoid unpaved roads** - possible range off; on
-* **Use gravel roads** - possible range off; on
-* **Ignore closed roads** - allows to route also via roads which are closed; this can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; possible range off; on
-* **Avoid cities** - possible range off; on
-* **Avoid high speed roads** - possible range 10-250 km/h
-* **Reset** - reset the profile to its defaults
+* **Avoid toll roads** - _possible range off/1-100 %_
+* **Avoid ferries** - _possible range off/1-100 %_
+* **Avoid motorways** - _possible range off/1-100 %_
+* **Avoid trunk roads** - _possible range off/1-100 %_
+* **Avoid primary roads** - _possible range off/1-100 %_
+* **Avoid secondary roads** - _possible range off/1-100 %_
+* **Avoid tertiary roads** - _possible range off/1-100 %_
+* **Avoid unclassified roads** - _possible range off/1-100 %_
+* **Avoid residential roads** - _possible range off/1-100 %_
+* **Avoid unpaved roads** - _possible range off; on_
+* **Use gravel roads** - _possible range off; on_
+* **Ignore closed roads** - allows to route also via roads which are closed; this can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; _possible range off; on_
+* **Avoid cities** - _possible range off; on_
+* **Prefer forests and green areas** - _possible range off; on_
+* **Avoid high speed roads** - _possible range 10-250 km/h_
+* **Edit** - allows to rename the profile
+* **Reset** - resets the profile to its defaults
 
 <img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
 
-_**Note:** Of course, no avoidances should be activated at the same time that interfere with each other - e.g. having “Avoid unpaved roads” and “Use gravel roads” activated together might be a bad idea ;-)._
+_**Note:** Of course, no avoidances that interfere with each other should be activated at the same time, e.g. having “Avoid unpaved roads” and “Use gravel roads” activated together might be a bad idea ;-)._
 
 ### BRouter - Advanced
 
