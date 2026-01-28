@@ -18,8 +18,6 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 _**Note:** In order to see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in the [ Main ] > [ “Settings” ] > [ “Application” ] menu!_
 
-The following settings can be applied _(current as of Cruiser 5.7.4)_:
-
 ## Routing engine - BRouter (offline)
 
 <a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="24%"></a>
