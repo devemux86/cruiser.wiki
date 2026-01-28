@@ -120,7 +120,8 @@ _**Note:** This setting here applies only to route planning/browsing the map! If
 ## 3. Appearance
 
 <a href="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481"><img src="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/aa417b3d-52c2-41d6-b74e-81daa9ec609a"><img src="https://github.com/user-attachments/assets/aa417b3d-52c2-41d6-b74e-81daa9ec609a" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382"><img src="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d"><img src="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d" width="24%"></a>
 
 **Lorem Ipsum** (work in progress)
 
