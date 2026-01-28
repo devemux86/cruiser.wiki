@@ -2,7 +2,6 @@ The routing settings of Cruiser can be accessed via **[ Main ] > [ â€œSettingsâ€
 
 <a href="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0"><img src="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705"><img src="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705" width="24%"></a>
-<!-- <a href="https://github.com/user-attachments/assets/84db3072-10ca-4024-8307-f972a5f3a6f4"><img src="https://github.com/user-attachments/assets/84db3072-10ca-4024-8307-f972a5f3a6f4" width="24%"></a> -->
 <a href="https://github.com/user-attachments/assets/5a82e283-b2f8-4ba7-9b61-2fc72c0e5715"><img src="https://github.com/user-attachments/assets/5a82e283-b2f8-4ba7-9b61-2fc72c0e5715" width="24%"></a>
 
 The routing settings contain all of the "rules" Cruiser uses to calculate a route. To do so, a bunch of different routing engines are supported:
