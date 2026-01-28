@@ -7,7 +7,7 @@ The app's **main UI** in general looks as follows:
 1. Indicator of your current location
 1. Compass rose
 1. Search button (for the integrated offline search)
-1. Navigation button (to start navigation, simulation of a route or follow mode)
+1. Navigation button (to start _navigation_, _simulation_ of a route or _follow mode_)
 1. Main menu button
 1. Zoom-in button
 1. Zoom-out button
