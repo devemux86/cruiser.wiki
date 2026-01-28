@@ -127,8 +127,8 @@ _**Note:** This setting here applies only to route planning/browsing the map! If
 
 ### Colors
 
-<a href="https://github.com/user-attachments/assets/f2da5fe8-ed50-473b-8b4c-23158b6cae4e"><img src="https://github.com/user-attachments/assets/f2da5fe8-ed50-473b-8b4c-23158b6cae4e" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/ba43d93b-112e-4550-8266-723c5542e085"><img src="https://github.com/user-attachments/assets/ba43d93b-112e-4550-8266-723c5542e085" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="24%"></a>
 
 **Lorem Ipsum** (work in progress)
 
