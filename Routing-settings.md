@@ -18,7 +18,7 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 _**Note:** In order to see all of the routing settings, you will need to enable "Extended settings" in the "Application" menu!_
 
-The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
+The following settings can be applied _(current as of Cruiser 5.7.4)_:
 
 ## Routing engine - BRouter (offline)
 
@@ -47,7 +47,7 @@ When navigating, you'll see the same information panels whatever the routing pro
 
 _**Note:** The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!_
 
-### Profiles - Curvy route
+### BRouter profiles - Curvy route
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="24%"></a>
