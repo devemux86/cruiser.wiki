@@ -125,7 +125,7 @@ _**Note:** This setting here applies only to route planning/browsing the map! If
 
 **Lorem Ipsum** (work in progress)
 
-### Colors
+### Appearance - Colors
 
 <a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="24%"></a>
