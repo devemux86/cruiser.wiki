@@ -4,7 +4,7 @@ The routing settings of Cruiser can be accessed via **[ Main ] > [ â€œSettingsâ€
 <a href="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705"><img src="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/84db3072-10ca-4024-8307-f972a5f3a6f4"><img src="https://github.com/user-attachments/assets/84db3072-10ca-4024-8307-f972a5f3a6f4" width="24%"></a>
 
-The routing settings contain all of the "rules" Cruiser uses to calculate a route. To do so, Cruiser in general supports different routing engines:
+The routing settings contain all of the "rules" Cruiser uses to calculate a route. To do so, a bunch of different routing engines are supported:
 * **BRouter (offline)**
 * **CycleStreets**
 * **GraphHopper**
