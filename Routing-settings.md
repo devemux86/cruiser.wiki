@@ -49,9 +49,9 @@ _**Note:** The profile defined in "Route profile" is the default profile which i
 
 ### Profiles - Curvy route
 
-<a href="https://github.com/user-attachments/assets/ee61cd8b-095c-495d-9518-aba966e75d3d"><img src="https://github.com/user-attachments/assets/ee61cd8b-095c-495d-9518-aba966e75d3d" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/0b896753-4dc4-47d2-9a46-29ed83ffe13c"><img src="https://github.com/user-attachments/assets/0b896753-4dc4-47d2-9a46-29ed83ffe13c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/a6fd597f-d64f-467c-9e71-0b18cc8d00c1"><img src="https://github.com/user-attachments/assets/a6fd597f-d64f-467c-9e71-0b18cc8d00c1" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/2d2ac68b-f8e4-4fa0-a483-ca1e9d0d183e"><img src="https://github.com/user-attachments/assets/2d2ac68b-f8e4-4fa0-a483-ca1e9d0d183e" width="24%"></a>
 
 Here in this Wiki we're dealing with the "Curvy route" profile as an example, which was - as you can see in the screenshots above - setup with a strong avoidance of motorways and trunk roads, with other roads having varying degrees of "avoid" level.
 
