@@ -47,7 +47,7 @@ When navigating, you'll see the same information panels whatever the routing pro
 
 _**Note:** The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!_
 
-### BRouter profiles - Curvy route
+### BRouter - Curvy route profile
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="24%"></a>
@@ -82,10 +82,10 @@ The following settings can be applied for each profile:
 
 _**Note:** Of course, no avoidances should be activated at the same time that interfere with each other - e.g. having “Avoid unpaved roads” and “Use gravel roads” activated together might be a bad idea ;-)._
 
-### Advanced
+### BRouter - Advanced
 
-<a href="https://github.com/user-attachments/assets/4926788a-d1df-4e42-9798-35b323a77cbd"><img src="https://github.com/user-attachments/assets/4926788a-d1df-4e42-9798-35b323a77cbd" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/08468db4-46b9-43e2-8fb9-cfc989f60797"><img src="https://github.com/user-attachments/assets/08468db4-46b9-43e2-8fb9-cfc989f60797" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="24%"></a>
 
 **Lorem Ipsum** (work in progress)
 
