@@ -22,8 +22,8 @@ The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
 
 ## Routing engine - BRouter (offline)
 
-<a href="https://github.com/user-attachments/assets/4381647f-d9d0-488a-866c-7033bd7032a2"><img src="https://github.com/user-attachments/assets/4381647f-d9d0-488a-866c-7033bd7032a2" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f"><img src="https://github.com/user-attachments/assets/807be91b-99e2-4cfa-8f93-c7ce2f69702f" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="24%"></a>
 
 BRouter (offline) offers several default routing profiles for different riding preferences:
 * **Fastest** route
