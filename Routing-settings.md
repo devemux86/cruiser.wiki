@@ -23,7 +23,7 @@ _**Note:** In order to see all of the routing settings explained here, you might
 <a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="24%"></a>
 
-BRouter (offline) offers several default routing profiles for different riding preferences:
+BRouter (offline) offers several routing profiles for different riding preferences:
 * **Fastest** route
 * **Fast and curvy** route
 * **Curvy** route
