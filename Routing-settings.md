@@ -33,7 +33,7 @@ The notion of "curvy" vs. "fast" can be explained by a simple A-to-B route that 
 
 The default routing options for each profile may work for you right out of the box - but if not, you can easily change them. For example, if you want to avoid motorways, tolls, ferries or even cities, you can do so. The type of roads allowed (or avoided) will determine how Cruiser calculates your route, so a little experimentation with the values may be required.
 
-Here are is an example of a route calculated with different profiles. The 1st, shown in green, has a "Motorway/Toll" avoidance and routes via the slower roads. The 2nd, shown in orange, takes motorways into account. As a result, the same route has a different length and requires a different time to ride.
+Here are is an example of a route calculated with different profiles. The 1st, shown in green, has a motorway/toll avoidance and thus routes via the slower roads. The 2nd, shown in orange, takes motorways into account. As a result, the same route has a different length and requires a different time to ride.
 
 <a href="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0"><img src="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/5c798881-70f8-43ed-a11d-68dfc55f97ac"><img src="https://github.com/user-attachments/assets/5c798881-70f8-43ed-a11d-68dfc55f97ac" width="24%"></a>
