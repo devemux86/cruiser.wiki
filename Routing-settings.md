@@ -18,7 +18,7 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 _**Note:** In order to see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in the [ Main ] > [ “Settings” ] > [ “Application” ] menu!_
 
-## 1. Routing engine - BRouter (offline)
+## 1. BRouter (offline) - Routing engine
 
 <a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="24%"></a>
@@ -50,7 +50,7 @@ _**Note:** The profile defined in "Route profile" is the default profile which i
 
 During navigation, you'll see the information panels depending the routing profile. So if you prefer a different layout/scheme for each type of travel, you can configure a profile adapted precisely for each environment.
 
-### BRouter - Curvy route profile
+### BRouter (offline) - Curvy route profile
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="24%"></a>
@@ -87,7 +87,7 @@ The following settings can be applied for each profile:
 
 _**Note:** Of course, no avoidances that interfere with each other should be activated at the same time, e.g. having “Avoid unpaved roads” and “Off-road tracks” activated together might be a bad idea ;-)._
 
-### BRouter - Advanced
+### BRouter (offline) - Advanced
 
 <a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="24%"></a>
