@@ -1,10 +1,8 @@
 The location settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Location” ]**.
 
-<a href="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0"><img src="https://github.com/user-attachments/assets/8b0f4b4a-075b-41e7-890e-8b2b95a254d0" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/fcc8e1e6-6b51-493e-a419-977ff8f3aa2e"><img src="https://github.com/user-attachments/assets/fcc8e1e6-6b51-493e-a419-977ff8f3aa2e" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/ead6ea18-a289-4218-9c32-b05b22705cdc"><img src="https://github.com/user-attachments/assets/ead6ea18-a289-4218-9c32-b05b22705cdc" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861"><img src="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/c2b37c9f-1217-4f51-97fd-3965d42d2f86"><img src="https://github.com/user-attachments/assets/c2b37c9f-1217-4f51-97fd-3965d42d2f86" width="24%"></a>
-
-The following settings can be applied _(current as of Cruiser 5.3.0-b7)_:
 
 ## Animated location 
 
