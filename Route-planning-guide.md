@@ -1,4 +1,4 @@
-Whether you're going from A to B or riding a multi-stop tour, it's important to know the basics of planning an efficient route.
+Whether you're going from A-to-B or riding a multi-stop tour, it's important to know the basics of planning an efficient route.
 
 Your route may just consist of Start+End points, or include a number of **_Shaping Points (SP)_** and **_Via Points (VP)_**.
 
