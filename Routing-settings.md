@@ -92,7 +92,9 @@ _**Note:** Of course, no avoidances that interfere with each other should be act
 <a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="24%"></a>
 
-**Lorem Ipsum** (work in progress)
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** Work in progress..._
 
 ## 2. Route diagram
 
@@ -123,18 +125,24 @@ _**Note:** This setting here applies only to route planning/browsing the map! If
 <a href="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382"><img src="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d"><img src="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d" width="24%"></a>
 
-**Lorem Ipsum** (work in progress)
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** Work in progress..._
 
 ### Appearance - Colors
 
 <a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="24%"></a>
 
-**Lorem Ipsum** (work in progress)
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** Work in progress..._
 
 ## 4. Advanced
 
 <a href="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c"><img src="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c"><img src="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c" width="24%"></a>
 
-**Lorem Ipsum** (work in progress)
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** Work in progress..._
