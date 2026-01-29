@@ -98,7 +98,8 @@ _**Note:** Work in progress..._
 
 ## 2. Route diagram
 
-<a href="https://github.com/user-attachments/assets/c8b0a3cf-0f74-440a-a567-685d596bf4f3"><img src="https://github.com/user-attachments/assets/c8b0a3cf-0f74-440a-a567-685d596bf4f3" width="24%"></a>
+This switch can be used to activate or deactivate the route diagram. 
+
 <a href="https://github.com/user-attachments/assets/bb4f07da-0556-4f53-bec7-7edac3eb8981"><img src="https://github.com/user-attachments/assets/bb4f07da-0556-4f53-bec7-7edac3eb8981" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05"><img src="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678"><img src="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678" width="24%"></a>
