@@ -98,15 +98,13 @@ _**Note:** Work in progress..._
 
 ## 2. Route diagram
 
-This switch can be used to activate or deactivate the route diagram. 
+This switch can be used to activate or deactivate the route diagram. When activated, a diagram of the currently loaded route is displayed on the map [1].
+
+In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
 <a href="https://github.com/user-attachments/assets/bb4f07da-0556-4f53-bec7-7edac3eb8981"><img src="https://github.com/user-attachments/assets/bb4f07da-0556-4f53-bec7-7edac3eb8981" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05"><img src="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678"><img src="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678" width="24%"></a>
-
-When activated, a diagram of the currently loaded route is displayed on the map [1].
-
-In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
 When you **tap a point on the route**, the very same point is indicated in the route diagram showing its details (distance from start/to end, elevation etc.) - see the vertical line in the diagram in [1].
 
