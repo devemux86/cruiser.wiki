@@ -89,7 +89,7 @@ You can now send the coordinates of the restaurant to the person in any way you 
 ***
 
 > [!NOTE]
-> Work in progress!
+> Work in progress!!!
 
 ***
 
