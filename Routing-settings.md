@@ -111,9 +111,9 @@ When you **tap a point on the route**, the very same point is indicated in the r
 
 This also works in the opposite direction - which means if you **tap on any point in the route diagram**, the map is centered on that very point on the route. When you swipe left or right in the diagram, the map is moved accordingly.
 
-When the route diagram is switched off, the map is shown over the full height of the display [2].
+With the route diagram disabled, the map is shown over the full height of the display [2].
 
-If you want to see the details of a certain point of the route with the route diagram disabled, **long-press the point on the route**. Its details (distance from start/to end, elevation etc.) are then displayed in the on-screen-menu [3].
+If you want to see the details of a certain point of the route with the route diagram disabled, **long-press the point on the route**. Its details are then displayed in the on-screen-menu [3].
 
 <img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
 
