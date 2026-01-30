@@ -1,4 +1,8 @@
-- Update. _The large panel buttons on the control panels as shown in the attached images are no longer used in the current version of the Cruiser app._
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** The large panel/tile buttons on the app screens as shown in the attached images are no longer used in the current version of the Cruiser app, while the functions itself are not affected by the new menus._
+
+***
 
 The base functionality of handling all types of favorites in Cruiser is explained on the [[My collection menu]] page.
 
