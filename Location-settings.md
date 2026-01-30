@@ -4,18 +4,18 @@ The location settings of Cruiser can be accessed via **[ Main ] > [ â€œSettingsâ
 <a href="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861"><img src="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/c2b37c9f-1217-4f51-97fd-3965d42d2f86"><img src="https://github.com/user-attachments/assets/c2b37c9f-1217-4f51-97fd-3965d42d2f86" width="24%"></a>
 
-## Animated location 
+### Animated location 
 
 When activated, Cruiser tries to animate the map display between two GPS signals during navigation. Background: The GPS signal is updated only once a second. The result is that the map display looks smoother while driving.
 
-## Location at arrow tip 
+### Location at arrow tip 
 
 When activated, your current location is set to be at the arrow tip in the location indiator [1] during navigation. This allows to have a bit more visibility in front of the arrow, especially at very high zoom levels. If deactivated, your location is set to be in the center of the arrow in the location indicator [2].
 
 <a href="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a"><img src="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50"><img src="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50" width="24%"></a>
 
-## Location service
+### Location service
 
 You can switch between different location service providers and see which one works better on your device.
 * **Google Play Service** - is advertised to combine signals, maximize accuracy and reduce battery usage
