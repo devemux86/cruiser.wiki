@@ -103,9 +103,9 @@ _**Note:** Work in progress..._
 
 In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
-<a href="https://github.com/user-attachments/assets/bb4f07da-0556-4f53-bec7-7edac3eb8981"><img src="https://github.com/user-attachments/assets/bb4f07da-0556-4f53-bec7-7edac3eb8981" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05"><img src="https://github.com/user-attachments/assets/6b1040af-3caa-427a-913a-fe7753f0cb05" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678"><img src="https://github.com/user-attachments/assets/cb465f12-c62d-4891-bb2e-54e3eadcb678" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/0d3d3bb6-82e4-46bc-b0f3-016744c9423f"><img src="https://github.com/user-attachments/assets/0d3d3bb6-82e4-46bc-b0f3-016744c9423f" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/a5e69400-509d-4b19-8f62-a1c338a1565c"><img src="https://github.com/user-attachments/assets/a5e69400-509d-4b19-8f62-a1c338a1565c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/bff9fd9e-eb78-49fd-9d6f-8d0956392b42"><img src="https://github.com/user-attachments/assets/bff9fd9e-eb78-49fd-9d6f-8d0956392b42" width="24%"></a>
 
 When you **tap a point on the route**, the very same point is indicated in the route diagram showing its details (distance from start/to end, elevation etc.) - see the vertical line in the diagram in [1].
 
