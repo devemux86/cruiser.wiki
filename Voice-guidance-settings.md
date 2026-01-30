@@ -30,7 +30,24 @@ Defines the volume at which the instructions are played back.
 
 ### Voice guidance output
 
+Here you can configure the desired audio stream for the voice guidance. Volume, routing, and priority can be adjusted independently.
+
+* **Media/music audio** - default for continuous audio; A2DP profile
+* **Notification audio** - transient audio; interrupts other streams; possibly louder even with low media volume device setting; mostly A2DP profile
+* **Phone call audio** - exclusive audio focus; HFP/HSP profile
+
 ### Prepare audio connection
+
+Here you can set the time period available to the system to establish the audio path before instructions are actually audibly output.
+
+Without such a preparation phase, the following problems can occur:
+* Cut-off first syllables
+* Crackling noises at startup
+* Missing initial notification samples
+* Bluetooth dropouts
+
+* **Off** - no audio connection preparation
+* **500-4000 ms** - specific preparation period; 500 ms increments
 
 ## Announcement
 
