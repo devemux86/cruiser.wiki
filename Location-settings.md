@@ -32,8 +32,8 @@ When activated, your current location is set to be at the arrow tip in the locat
 ### Location service
 
 You can switch between different location service providers and see which one works better on your device.
-* **Google Play Service** - is advertised to combine signals, maximize accuracy and reduce battery usage
-* **Android API** - directly uses the GPS sensor
+* **Android** - directly uses the GPS sensor
+* **Google** - is advertised to combine signals, maximize accuracy and reduce battery usage
 
 ## Appearance
 
