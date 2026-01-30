@@ -24,7 +24,7 @@ Defines the volume at which the instructions are played back.
 
 ### Voice guidance output
 
-Here you can configure the desired audio stream for the voice guidance. Volume, routing, and priority are affected by that setting.
+With this setting you can configure the audio stream used for the voice guidance. Volume, routing, and priority are affected by that setting.
 
 * **Media/music audio** - default for continuous audio; A2DP profile
 * **Notification audio** - transient audio; interrupts other streams; possibly louder even with low media volume device setting; mostly A2DP profile
