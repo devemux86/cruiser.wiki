@@ -1,3 +1,7 @@
+<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
+
+_**Note:** Work in progress!!!_
+
 The voice guidance settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Voice guidance” ]**.
 
 <a href="https://github.com/user-attachments/assets/bd420381-5cef-47d3-b0ff-325a0ed5919a"><img src="https://github.com/user-attachments/assets/bd420381-5cef-47d3-b0ff-325a0ed5919a" width="24%"></a>
@@ -6,33 +10,13 @@ The voice guidance settings of Cruiser can be accessed via **[ Main ] > [ “Set
 
 ## Voice guidance
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
-
 ## Voice language
-
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
 
 ## Voice volume
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
-
 ## Voice guidance output
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
-
 ## Prepare audio connection
-
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
 
 ## Announcement
 
@@ -50,10 +34,6 @@ _**Note:** Work in progress..._
 ### Announcement - Speed limit
 
 ### Announcement - Street names
-
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
 
 ## Distances
 
@@ -76,10 +56,6 @@ _**Note:** Work in progress..._
 
 ### Distances - Favorites
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
-
 ## Advanced
 
 <a href="https://github.com/user-attachments/assets/99207735-eee4-4d37-a434-e4017a0bd63f"><img src="https://github.com/user-attachments/assets/99207735-eee4-4d37-a434-e4017a0bd63f" width="24%"></a>
@@ -96,7 +72,3 @@ _**Note:** Work in progress..._
 ### Advanced - Off route warning
 
 ### Advanced - Advanced voice guidance
-
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
