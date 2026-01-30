@@ -2,7 +2,7 @@ Cruiser offers a variety of settings that allow the app to be adapted to almost 
 
 Depending on whether you're using [[Cruiser Pro|Subscriptions]] or the free version, some of the settings discussed here may not be available on your device, or may not be available in the format shown.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Whether all the options explained in the Wiki are displayed on your device depends on whether the "Extended settings" are enabled in **[ Main ] > [ “Settings” ] > [ “Application” ]**!
 
 Following settings categories are available:
