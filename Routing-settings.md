@@ -14,9 +14,8 @@ The routing settings contain all of the "rules" Cruiser uses to calculate a rout
 
 With the **BRouter (offline)** routing engine, a powerful set of options is available to tailor your routing preferences. For now, only the options for this routing engine are explained here (the others may follow).
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** In order to see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in **[ Main ] > [ “Settings” ] > [ “Application” ]**!_
+> [!NOTE]
+> In order to see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in **[ Main ] > [ “Settings” ] > [ “Application” ]**!
 
 ## BRouter (offline) - Routing engine
 
@@ -36,17 +35,14 @@ Here is an example of a route calculated with different profiles. The 1st, shown
 <a href="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0"><img src="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/5c798881-70f8-43ed-a11d-68dfc55f97ac"><img src="https://github.com/user-attachments/assets/5c798881-70f8-43ed-a11d-68dfc55f97ac" width="24%"></a>
 
-<!-- <img src="https://github.com/user-attachments/assets/c4ef5416-6bdd-426f-9ab9-410664fa1d8c" width="50%"> -->
-
 The default routing options for each profile may work for you right out of the box - but if not, you can easily change them. For example, if you want to avoid motorways, tolls, ferries or even cities, you can do so. The type of roads allowed (or avoided) will determine how Cruiser calculates your route, so a little experimentation with the values may be required.
 
 All routing profiles can be renamed, so if you wanted to change "Fastest" to "No motorways/tolls", you can do so (and set the avoidances accordingly).
 
 It is furthermore possible to configure separate routing profiles for each type of riding, e.g. commuting, weekend twisty roads, toll-free touring etc. Each routing profile may also have its own route colour, e.g. blue for "fastest" (motorways), purple for curvy/twisty and perhaps brown (dirt) for a routing profile that favors off-road/tracks.
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!_
+> [!IMPORTANT]
+> The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!
 
 During navigation, you'll see the information panels depending on the used routing profile. So if you prefer a different layout/scheme for each type of travel, you can configure a profile adapted precisely for each environment.
 
@@ -83,18 +79,16 @@ The following settings can be applied for each profile:
 * **Edit** - allows to rename the profile
 * **Reset** - resets the profile to its defaults
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Of course, no avoidances that interfere with each other should be activated at the same time, e.g. having “Avoid unpaved roads” and “Off-road tracks” activated together might be a bad idea ;-)._
+> [!WARNING]
+> Of course, no avoidances that interfere with each other should be activated at the same time, e.g. having “Avoid unpaved roads” and “Off-road tracks” activated together might be a bad idea ;-).
 
 ### BRouter (offline) - Advanced
 
 <a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="24%"></a>
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
+> [!NOTE]
+> Work in progress...
 
 ### Route diagram
 
@@ -115,9 +109,8 @@ With the route diagram disabled, the map is shown over the full height of the di
 
 If you want to see the details of a certain point of the route with the route diagram disabled, **long-press the point on the route**. Its details are then displayed in the on-screen-menu [3].
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** This setting here applies only to route planning/browsing the map! If you want to have the diagram also displayed during navigation, this needs to be activated separately in **[ Main ] > [ “Settings” ] > [ “Navigation” ] > [ “Panels” ]**._
+> [!IMPORTANT]
+> This setting here applies only to route planning/browsing the map! If you want to have the diagram also displayed during navigation, this needs to be activated separately in **[ Main ] > [ “Settings” ] > [ “Navigation” ] > [ “Panels” ]**.
 
 ## Appearance
 
@@ -125,24 +118,21 @@ _**Note:** This setting here applies only to route planning/browsing the map! If
 <a href="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382"><img src="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d"><img src="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d" width="24%"></a>
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
+> [!NOTE]
+> Work in progress...
 
 ### Appearance - Colors
 
 <a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="24%"></a>
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
+> [!NOTE]
+> Work in progress...
 
 ## Advanced
 
 <a href="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c"><img src="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c"><img src="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c" width="24%"></a>
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** Work in progress..._
+> [!NOTE]
+> Work in progress...
