@@ -2,7 +2,7 @@ Cruiser offers an integrated (offline) search which helps you finding locations,
 
 <a href="https://github.com/user-attachments/assets/e1818352-8d3e-4366-b777-e5d76fbec1f2"><img src="https://github.com/user-attachments/assets/e1818352-8d3e-4366-b777-e5d76fbec1f2" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/66f70c3b-0b50-4f60-97b3-aa9e55b9a16a"><img src="https://github.com/user-attachments/assets/66f70c3b-0b50-4f60-97b3-aa9e55b9a16a" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/fc85b6c3-2600-42a2-943a-6c12ff8e6d10"><img src="https://github.com/user-attachments/assets/fc85b6c3-2600-42a2-943a-6c12ff8e6d10" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/d925ea9f-82a2-4be3-90e9-299b286c9e93"><img src="https://github.com/user-attachments/assets/d925ea9f-82a2-4be3-90e9-299b286c9e93" width="24%"></a>
 
 ### Search
 
@@ -13,14 +13,10 @@ This setting allows you to define which types of content should be included when
 * **Points of interest** (POI) - adds all types of POI (e.g. ATMs, grocery stores, pharmacies) to the search
 * **Online**
 
-### Points of interest color
-
-You can choose the color in which POI are displayed on the map. In addition to predefined colors from a dropdown, you can define your own custom color in RGB style.
-
 ## Advanced
 
-<a href="https://github.com/user-attachments/assets/732645de-42d3-45a5-97c5-99de120f71f7"><img src="https://github.com/user-attachments/assets/732645de-42d3-45a5-97c5-99de120f71f7" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/54b864fc-b415-42b4-a0ee-2d0abce143de"><img src="https://github.com/user-attachments/assets/54b864fc-b415-42b4-a0ee-2d0abce143de" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9"><img src="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040"><img src="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040" width="24%"></a>
 
 * **Service** - lets you choose the desired online search service provider
   * "GraphHopper" or
