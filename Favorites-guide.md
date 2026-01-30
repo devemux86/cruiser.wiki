@@ -86,15 +86,12 @@ Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carint
 
 You can now send the coordinates of the restaurant to the person in any way you like (e-mail, messenger service, …) and later enjoy dinner together. 
 
-
 ***
 
-
-Work in progress...
-
+> [!NOTE]
+> Work in progress!
 
 ***
-
 
 ## Save a "WOW-spot" favorite
 
