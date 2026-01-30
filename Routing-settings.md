@@ -18,7 +18,7 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 _**Note:** In order to see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in **[ Main ] > [ “Settings” ] > [ “Application” ]**!_
 
-## BRouter (offline) - Routing engine
+### BRouter (offline) - Routing engine
 
 <a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="24%"></a>
@@ -50,7 +50,7 @@ _**Note:** The profile defined in "Route profile" is the default profile which i
 
 During navigation, you'll see the information panels depending on the used routing profile. So if you prefer a different layout/scheme for each type of travel, you can configure a profile adapted precisely for each environment.
 
-### BRouter (offline) - Curvy route profile
+#### BRouter (offline) - Curvy route profile
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="24%"></a>
@@ -87,7 +87,7 @@ The following settings can be applied for each profile:
 
 _**Note:** Of course, no avoidances that interfere with each other should be activated at the same time, e.g. having “Avoid unpaved roads” and “Off-road tracks” activated together might be a bad idea ;-)._
 
-### BRouter (offline) - Advanced
+#### BRouter (offline) - Advanced
 
 <a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="24%"></a>
@@ -96,7 +96,7 @@ _**Note:** Of course, no avoidances that interfere with each other should be act
 
 _**Note:** Work in progress..._
 
-## Route diagram
+### Route diagram
 
 * **Activated** - a diagram of the currently loaded route is displayed on the map [1]
 * **Deactivated** - no route diagram is shown
@@ -119,7 +119,7 @@ If you want to see the details of a certain point of the route with the route di
 
 _**Note:** This setting here applies only to route planning/browsing the map! If you want to have the diagram also displayed during navigation, this needs to be activated separately in **[ Main ] > [ “Settings” ] > [ “Navigation” ] > [ “Panels” ]**._
 
-## Appearance
+### Appearance
 
 <a href="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481"><img src="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382"><img src="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382" width="24%"></a>
@@ -129,7 +129,7 @@ _**Note:** This setting here applies only to route planning/browsing the map! If
 
 _**Note:** Work in progress..._
 
-### Appearance - Colors
+#### Appearance - Colors
 
 <a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="24%"></a>
@@ -138,7 +138,7 @@ _**Note:** Work in progress..._
 
 _**Note:** Work in progress..._
 
-## Advanced
+### Advanced
 
 <a href="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c"><img src="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c"><img src="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c" width="24%"></a>
