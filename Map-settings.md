@@ -2,7 +2,7 @@ The map settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] 
 
 <a href="https://github.com/user-attachments/assets/00143e18-7888-4dc3-8868-76493d7942b9"><img src="https://github.com/user-attachments/assets/00143e18-7888-4dc3-8868-76493d7942b9" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a"><img src="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/c781865a-a8f2-4d1b-87b3-8c0aa678d4cd"><img src="https://github.com/user-attachments/assets/c781865a-a8f2-4d1b-87b3-8c0aa678d4cd" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/03a40943-ef82-41b9-b003-25aa8e8f8edb"><img src="https://github.com/user-attachments/assets/03a40943-ef82-41b9-b003-25aa8e8f8edb" width="24%"></a>
 
 ### Show direction in compass
 
