@@ -12,9 +12,21 @@ The voice guidance settings of Cruiser can be accessed via **[ Main ] > [ “Set
 
 ### Voice guidance
 
+Cruiser provides voice guidance to navigate your route without the need of looking at your display again and again during driving. The voice guidance can be individually parameterized to adapt the turn-by-turn instructions to personal needs.
+
+* **Activated** - turn-by-turn instructions are available
+* **Deactivated** - no acustic directions are given, navigation needs to be done 100% visually
+
 ### Voice language
 
+This setting defines the language used for voice guidance. When set to "Application language" the language that is set for Cruiser is used for the instructions.
+
 ### Voice volume
+
+Defines the volume at which the instructions are played back.
+
+* **System** - the device volume is used
+* **0-100 %** - specific volume level for Cruiser; 10 % increments
 
 ### Voice guidance output
 
