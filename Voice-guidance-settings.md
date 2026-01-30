@@ -19,7 +19,7 @@ Cruiser provides voice guidance to navigate your route without the need of looki
 
 ### Voice language
 
-This setting defines the language used for voice guidance. When set to "Application language" the language that is set for Cruiser is used for the instructions.
+This setting defines the language used for voice guidance. When set to "Application language" the language that is set for Cruiser is used also for the turn-by-turn instructions.
 
 ### Voice volume
 
