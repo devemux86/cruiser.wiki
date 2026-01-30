@@ -4,14 +4,14 @@ The map settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] 
 <a href="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a"><img src="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/c781865a-a8f2-4d1b-87b3-8c0aa678d4cd"><img src="https://github.com/user-attachments/assets/c781865a-a8f2-4d1b-87b3-8c0aa678d4cd" width="24%"></a>
 
-## Show direction in compass
+### Show direction in compass
 
 When activated, the direction your device is currently pointed to is shown below the compass [1] on the screen. If deactivated, the compass just shows the magnetic needle [2].
 
 <a href="https://github.com/user-attachments/assets/8ae0a69f-c468-4331-98d0-80aea7e87b7f"><img src="https://github.com/user-attachments/assets/8ae0a69f-c468-4331-98d0-80aea7e87b7f" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/b675a305-6be3-4e83-bed4-2c01e3cf1f22"><img src="https://github.com/user-attachments/assets/b675a305-6be3-4e83-bed4-2c01e3cf1f22" width="24%"></a>
 
-## Zoom with volume keys
+### Zoom with volume keys
 
 When activated, the map zoom in Cruiser can be additionally increased/decreased with the physical volume keys/buttons of your device. The zoom buttons in the main UI of course work also with this setting activated.
 
