@@ -8,12 +8,24 @@ The location settings of Cruiser can be accessed via **[ Main ] > [ â€œSettingsâ
 
 When activated, Cruiser tries to animate the map display between two GPS signals during navigation. Background: The GPS signal is updated only once a second. The result is that the map display looks smoother while driving.
 
+### Kalman filter
+
+A Kalman filter is analgorithm to calculate a stable, continuous position and motion estimate from noisy sensor data (GPS, acceleration, gyroscope, compass, wheel speed, etc.).
+
+> [!NOTE]
+> Unfortunately, a reliable position calculation in (long) tunnels or underground routes is not yet possible, even with the Kalman filter activated.
+
 ### Location at arrow tip 
 
 When activated, your current location is set to be at the arrow tip in the location indiator [1] during navigation. This allows to have a bit more visibility in front of the arrow, especially at very high zoom levels. If deactivated, your location is set to be in the center of the arrow in the location indicator [2].
 
 <a href="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a"><img src="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50"><img src="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50" width="24%"></a>
+
+### Location orientation
+
+* **Movement direction** - ???
+* **Compass direction** - ???
 
 ### Location service
 
