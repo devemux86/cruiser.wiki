@@ -10,7 +10,9 @@ When activated, Cruiser tries to animate the map display between two GPS signals
 
 ### Kalman filter
 
-A Kalman filter is analgorithm to calculate a stable, continuous position and motion estimate from noisy sensor data (GPS, acceleration, gyroscope, compass, wheel speed, etc.).
+Switch to (de-)/activate the Kalman filter.
+
+A Kalman filter is an algorithm to calculate a stable, continuous position and motion estimate from noisy sensor data (GPS, acceleration, gyroscope, compass, wheel speed, etc.).
 
 > [!NOTE]
 > Unfortunately, a reliable position calculation in (long) tunnels or underground routes is not yet possible, even with the Kalman filter activated.
