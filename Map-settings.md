@@ -40,8 +40,8 @@ The "Map orientation" setting determines how the map is oriented during navigati
 
 ## Appearance
 
-<a href="https://github.com/user-attachments/assets/410a5314-101a-44e6-a64b-dfab73fde7da"><img src="https://github.com/user-attachments/assets/410a5314-101a-44e6-a64b-dfab73fde7da" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/545be6b0-5d02-4e58-964f-938c1e95b220"><img src="https://github.com/user-attachments/assets/545be6b0-5d02-4e58-964f-938c1e95b220" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd"><img src="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a"><img src="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a" width="24%"></a>
 
 * **Map**
   * "Icon size" - display size of the icons on the map; _possible range 50-300%_
