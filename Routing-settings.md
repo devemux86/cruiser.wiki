@@ -96,7 +96,7 @@ _**Note:** Of course, no avoidances that interfere with each other should be act
 
 _**Note:** Work in progress..._
 
-## Route diagram
+### Route diagram
 
 * **Activated** - a diagram of the currently loaded route is displayed on the map [1]
 * **Deactivated** - no route diagram is shown
