@@ -10,15 +10,15 @@ The voice guidance settings of Cruiser can be accessed via **[ Main ] > [ “Set
 <a href="https://github.com/user-attachments/assets/47db32ab-339f-40ea-9959-01208af3605b"><img src="https://github.com/user-attachments/assets/47db32ab-339f-40ea-9959-01208af3605b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/289b446c-09b6-4f27-80d2-df471e2385e8"><img src="https://github.com/user-attachments/assets/289b446c-09b6-4f27-80d2-df471e2385e8" width="24%"></a>
 
-## Voice guidance
+### Voice guidance
 
-## Voice language
+### Voice language
 
-## Voice volume
+### Voice volume
 
-## Voice guidance output
+### Voice guidance output
 
-## Prepare audio connection
+### Prepare audio connection
 
 ## Announcement
 
