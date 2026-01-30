@@ -55,8 +55,8 @@ The "Map orientation" setting determines how the map is oriented during navigati
 
 ## Advanced
 
-<a href="https://github.com/user-attachments/assets/1112e76f-19be-4579-b19a-da9a14ec36d1"><img src="https://github.com/user-attachments/assets/1112e76f-19be-4579-b19a-da9a14ec36d1" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/e07cdc4f-c681-4620-83f8-68cb90332d7d"><img src="https://github.com/user-attachments/assets/e07cdc4f-c681-4620-83f8-68cb90332d7d" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9"><img src="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9"><img src="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9" width="24%"></a>
 
 * **Map rendering** - defines the priority of the map rendering
   * “Performance” - lower quality, but smoother displaying/scrolling
