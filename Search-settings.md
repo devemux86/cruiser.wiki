@@ -4,7 +4,7 @@ Cruiser offers an integrated (offline) search which helps you finding locations,
 <a href="https://github.com/user-attachments/assets/66f70c3b-0b50-4f60-97b3-aa9e55b9a16a"><img src="https://github.com/user-attachments/assets/66f70c3b-0b50-4f60-97b3-aa9e55b9a16a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/fc85b6c3-2600-42a2-943a-6c12ff8e6d10"><img src="https://github.com/user-attachments/assets/fc85b6c3-2600-42a2-943a-6c12ff8e6d10" width="24%"></a>
 
-## Search
+### Search
 
 This setting allows you to define which types of content should be included when executing (offline) searches. Items with active checkmarks are included. The following types can be set:
 * **Favorites** - expands the search to include favorites from "My collection"
@@ -13,7 +13,7 @@ This setting allows you to define which types of content should be included when
 * **Points of interest** (POI) - adds all types of POI (e.g. ATMs, grocery stores, pharmacies) to the search
 * **Online**
 
-## Points of interest color
+### Points of interest color
 
 You can choose the color in which POI are displayed on the map. In addition to predefined colors from a dropdown, you can define your own custom color in RGB style.
 
