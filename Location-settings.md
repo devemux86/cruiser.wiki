@@ -37,8 +37,8 @@ You can switch between different location service providers and see which one wo
 
 ## Appearance
 
-<a href="https://github.com/user-attachments/assets/1851556d-4e99-474d-9081-a5605bb2e427"><img src="https://github.com/user-attachments/assets/1851556d-4e99-474d-9081-a5605bb2e427" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/2b097692-eecb-4f23-ba02-7e769562e039"><img src="https://github.com/user-attachments/assets/2b097692-eecb-4f23-ba02-7e769562e039" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c"><img src="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973"><img src="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973" width="24%"></a>
 
 * **Location color** - changes the color of the location indicator; in addition to predefined colors from a dropdown, you can define your own custom color in RGB style
 * **Location size** - changes the size of the location indicator; _possible range 50-200%_
