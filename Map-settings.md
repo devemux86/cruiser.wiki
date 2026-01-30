@@ -15,10 +15,18 @@ When activated, the direction your device is currently pointed to is shown below
 
 When activated, the map zoom in Cruiser can be additionally increased/decreased with the physical volume keys/buttons of your device. The zoom buttons in the main UI of course work also with this setting activated.
 
+### Map orientation
+
+The "Map orientation" setting determines how the map is oriented during navigation. Cruiser offers a few different options to adapt to personal preferences.
+
+* **Movement direction** - the map is dynamically rotated in the direction of travel, so that the current direction of travel always points upwards; this can be displayed in either a flat 2D view or a perspective 3D view
+* **Compass direction** - orients the map according to the viewing direction or compass direction determined by the device sensor, regardless of the actual direction of travel; also optionally in 2D or 3D
+* **North is up** - fixes the map to (true) north, so the map area moves, but the orientation remains constant
+
 ## Layers
 
-<a href="https://github.com/user-attachments/assets/1c2a79de-0d01-468b-8bc8-97dc400537a8"><img src="https://github.com/user-attachments/assets/1c2a79de-0d01-468b-8bc8-97dc400537a8" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/b1b13ba2-09a5-4fd8-9dce-94df199bb9e9"><img src="https://github.com/user-attachments/assets/b1b13ba2-09a5-4fd8-9dce-94df199bb9e9" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c"><img src="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2"><img src="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2" width="24%"></a>
 
 * **Hillshading** - defines if and where hillshading data should be displayed
   * “Navigation” - when navigation is active
