@@ -17,7 +17,7 @@ When activated, the map zoom in Cruiser can be additionally increased/decreased 
 
 ### Map orientation
 
-The "Map orientation" setting determines how the map is oriented during navigation. Cruiser offers a few different options to adapt to personal preferences.
+The "Map orientation" setting determines how the map is oriented during navigation or in follow mode. Cruiser offers a few different options to adapt to personal preferences.
 
 * **Movement direction** - the map is dynamically rotated in the direction of travel, so that the current direction of travel always points upwards; this can be displayed in either a flat 2D view or a perspective 3D view
 * **Compass direction** - orients the map according to the viewing direction or compass direction determined by the device sensor, regardless of the actual direction of travel; also optionally in 2D or 3D
