@@ -38,13 +38,7 @@ Here you can configure the desired audio stream for the voice guidance. Volume, 
 
 ### Prepare audio connection
 
-Here you can set the time period available to the system to establish the audio path before instructions are actually audibly output.
-
-Without such a preparation phase, the following problems can occur:
-* Cut-off first syllables
-* Crackling noises at startup
-* Missing initial notification samples
-* Bluetooth dropouts
+Here you can set the time period available to the system to establish the audio path before instructions are actually audibly output. Such a preparation phase can minimize typical problems such as cut-off first syllables, crackles at the beginning of instructions, or Bluetooth dropouts.
 
 * **Off** - no audio connection preparation
 * **500-4000 ms** - specific preparation period; 500 ms increments
