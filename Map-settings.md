@@ -44,14 +44,14 @@ The "Map orientation" setting determines how the map is oriented during navigati
 <a href="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a"><img src="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a" width="24%"></a>
 
 * **Map**
-  * "Icon size" - display size of the icons on the map; _possible range 50-300%_
-  * "Font size" - font size of map descriptions/names; _possible range 50-300%_
-  * "Line width" - width of lines on the map; _possible range 50-300%_
+  * "Icon size" - display size of the icons on the map; _possible range 80-200 %_
+  * "Font size" - font size of map descriptions/names; _possible range 80-200 %_
+  * "Line width" - width of lines on the map; _possible range 80-200 %_
 * **Markers**
-  * "Icon size" - display size of the icons on markers; _possible range 50-200%_
-  * "Font size" - font size of marker descriptions/names; _possible range 50-200%_
+  * "Icon size" - display size of the icons on markers; _possible range 80-200 %_
+  * "Font size" - font size of marker descriptions/names; _possible range 80-200 %_
 * **High contrast** - when activated, the map is displayed with increased contrast colors
-* **Group icons on the map** - when activated, icons (POI, ...) which are located close together are displayed in groups to not clutter the map view
+* **Group icons on the map (zoom)** - when activated, icons (POI, ...) which are located close together are displayed in groups to not clutter the map view; _possible range off; 8-20_
 
 ## Advanced
 
