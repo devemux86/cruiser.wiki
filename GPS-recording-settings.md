@@ -48,19 +48,19 @@ When activated, tracks are displayed as dashed lines instead of solid ones
 #### Time interval
 
 Defines the time between two recorded GPS signals.
-* _Possible range: **off; 0-60 s**_
+* _Possible range: **Off; 0-60 s**_
 
 #### Distance interval
 
 Defines the distance between two recorded GPS signals.
-* _Possible range: **off; 0-50 m**_
+* _Possible range: **Off; 0-50 m**_
 
 #### Maximum GPS accuracy
 
 Defines which GPS signals are recorded. When set to a low(er) value, only very accurate GPS locations are taken into account.
-* _Possible range: **off; 0-100 m**_
+* _Possible range: **Off; 0-100 m**_
 
 #### Minimum speed
 
 Defines the min. speed where GPS signals are being recorded.
-* _Possible range: **off; 0-10 km/h**_
+* _Possible range: **Off; 0-10 km/h**_
