@@ -48,7 +48,7 @@ It is furthermore possible to configure separate routing profiles for each type 
 
 During navigation, you'll see the information panels depending on the used routing profile. So if you prefer a different layout/scheme for each type of travel, you can configure a profile adapted precisely for each environment.
 
-#### BRouter (offline) - Curvy route profile
+#### BRouter (offline) profiles - Curvy route
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="24%"></a>
@@ -63,21 +63,21 @@ Depending on the type of avoidance they can
 Setting a lot of avoidances at the same time means that BRouter is quite restricted when calculating your route. You should therefore set as few avoidances as possible, as otherwise strange routes or long detours may be calculated!
 
 The following settings can be applied for each profile:
-* _**Avoid toll roads** - possible range off; 1-100 %_
-* _**Avoid ferries** - possible range off; 1-100 %_
-* _**Avoid motorways** - possible range off; 1-100 %_
-* _**Avoid trunk roads** - possible range off; 1-100 %_
-* _**Avoid primary roads** - possible range off; 1-100 %_
-* _**Avoid secondary roads** - possible range off; 1-100 %_
-* _**Avoid tertiary roads** - possible range off; 1-100 %_
-* _**Avoid unclassified roads** - possible range off; 1-100 %_
-* _**Avoid residential roads** - possible range off; 1-100 %_
-* _**Avoid unpaved roads** - possible range off; on_
-* _**Off-road tracks** - possible range off; on_
-* _**Ignore closed roads**_ - allows to route also via roads which are closed; this can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; _possible range off; on_
-* _**Avoid cities** - possible range off; on_
-* _**Prefer forests and green areas** - possible range off; on_
-* _**Avoid high speed roads** - possible range 10-250 km/h_
+* _**Avoid toll roads** - possible range: **off; 1-100 %**_
+* _**Avoid ferries** - possible range: **off; 1-100 %**_
+* _**Avoid motorways** - possible range: **off; 1-100 %**_
+* _**Avoid trunk roads** - possible range: **off; 1-100 %**_
+* _**Avoid primary roads** - possible range: **off; 1-100 %**_
+* _**Avoid secondary roads** - possible range: **off; 1-100 %**_
+* _**Avoid tertiary roads** - possible range: **off; 1-100 %**_
+* _**Avoid unclassified roads** - possible range: **off; 1-100 %**_
+* _**Avoid residential roads** - possible range: **off; 1-100 %**_
+* _**Avoid unpaved roads** - possible range: **off; on**_
+* _**Off-road tracks** - possible range: **off; on**_
+* _**Ignore closed roads**_ - allows to route also via roads which are closed; this can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; _possible range: **off; on**_
+* _**Avoid cities** - possible range: **off; on**_
+* _**Prefer forests and green areas** - possible range: **off; on**_
+* _**Avoid high speed roads** - possible range: **10-250 km/h**_
 * _**Edit**_ - allows to rename the profile
 * _**Reset**_ - resets the profile to its defaults
 
