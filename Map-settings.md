@@ -54,14 +54,14 @@ Defines if and how 3D buildings should be displayed. Available options are:
 
 #### Map
 
-* _"**Icon size**"_ - display size of the icons on the map; _possible range 80-200 %_
-* _"**Font size**"_ - font size of map descriptions/names; _possible range 80-200 %_
-* _"**Line width**"_ - width of lines on the map; _possible range 80-200 %_
+* _"**Icon size**"_ - display size of the icons on the map; _possible range **80-200 %**_
+* _"**Font size**"_ - font size of map descriptions/names; _possible range **80-200 %**_
+* _"**Line width**"_ - width of lines on the map; _possible range **80-200 %**_
 
 #### Markers
 
-* _"**Icon size**"_ - display size of the icons on markers; _possible range 80-200 %_
-* _"**Font size**"_ - font size of marker descriptions/names; _possible range 80-200 %_
+* _"**Icon size**"_ - display size of the icons on markers; _possible range **80-200 %**_
+* _"**Font size**"_ - font size of marker descriptions/names; _possible range **80-200 %**_
 
 #### High contrast
 
