@@ -14,10 +14,10 @@ The “My collection” menu contains four tiles, the first of which allows you 
 
 When clicking on the **[ “Add favorite” ]** tile [1], a crosshair is displayed - centered on the currently visible map section - which allows you to select the exact location of the new favorite to be added.
 
-<a href="https://github.com/user-attachments/assets/33db039f-5c0e-418f-bdf4-7b10584b6bc3"><img src="https://github.com/user-attachments/assets/33db039f-5c0e-418f-bdf4-7b10584b6bc3" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c"><img src="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b"><img src="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536"><img src="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/33db039f-5c0e-418f-bdf4-7b10584b6bc3"><img src="https://github.com/user-attachments/assets/33db039f-5c0e-418f-bdf4-7b10584b6bc3" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c"><img src="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b"><img src="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536"><img src="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536" width="23%"></a>
 
 Move the map until the crosshair is at the desired location. When done, the location is added as a new favorite by clicking the “checkmark” button [2] on the screen.
 
@@ -28,8 +28,8 @@ After the favorite is stored, it can be shown on the map [6] with its name and d
 > [!TIP]
 > You can easily add your current location as a favorite to "My collection" also during navigation or in follow mode: simply **tap the compass** and click the **[ "Add favorite" ]** tile!_
 
-<a href="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce"><img src="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623"><img src="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce"><img src="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623"><img src="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623" width="23%"></a>
 
 By doing this, your current location is directly saved - with date & time as its name - to the very first of your favorite groups. The favorite can then be edited (renamed, sorted in a more suitable group, etc.) when your ride is finished.
 
@@ -39,10 +39,10 @@ Clicking on the **[ “Favorites” ]** tile [7] opens your collection of favori
 
 Favorites can be organised in any number of groups, whereby the “Default” group as well as the group for "No-go areas" are already available after a new installation of Cruiser.
 
-<a href="https://github.com/user-attachments/assets/ea58e4c5-f1ae-4720-9f42-9fb8550727b2"><img src="https://github.com/user-attachments/assets/ea58e4c5-f1ae-4720-9f42-9fb8550727b2" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c"><img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767"><img src="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6"><img src="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/ea58e4c5-f1ae-4720-9f42-9fb8550727b2"><img src="https://github.com/user-attachments/assets/ea58e4c5-f1ae-4720-9f42-9fb8550727b2" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c"><img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767"><img src="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6"><img src="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6" width="23%"></a>
 
 ### Favorite groups
 
@@ -75,10 +75,10 @@ A similar “**three dots menu**” is available next to each single favorite it
 
 The **[ “Routes” ]** tile [11] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
-<a href="https://github.com/user-attachments/assets/d9e7e13c-6e52-4b76-a09e-a208baf3ab4b"><img src="https://github.com/user-attachments/assets/d9e7e13c-6e52-4b76-a09e-a208baf3ab4b" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e"><img src="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c"><img src="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188"><img src="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/d9e7e13c-6e52-4b76-a09e-a208baf3ab4b"><img src="https://github.com/user-attachments/assets/d9e7e13c-6e52-4b76-a09e-a208baf3ab4b" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e"><img src="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c"><img src="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188"><img src="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188" width="23%"></a>
 
 ### Route groups
 
@@ -113,10 +113,10 @@ A similar “**three dots menu**” is available next to each single route item 
 
 The **[ “Tracks” ]** tile [15] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
-<a href="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51"><img src="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663"><img src="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c"><img src="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476"><img src="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51"><img src="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663"><img src="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c"><img src="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476"><img src="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476" width="23%"></a>
 
 ### Track groups
 
