@@ -13,7 +13,7 @@ If you decide to switch to Cruiser Pro you can choose between two subscription t
 * € 1,49 per month
 * € 9,99 for a yearly subscription
 
-<a href="https://play.google.com/store/apps/details?id=gr.talent.cruiser"><img alt="Get it on Google Play" src="https://github.com/user-attachments/assets/7c466f87-ffb2-470b-85a2-f442a938e28f" height="100" /></a>
-
 > [!NOTE]
 > The shown subscription prices are as current as of January 2026.
+
+<a href="https://play.google.com/store/apps/details?id=gr.talent.cruiser"><img alt="Get it on Google Play" src="https://github.com/user-attachments/assets/7c466f87-ffb2-470b-85a2-f442a938e28f" height="100" /></a>
