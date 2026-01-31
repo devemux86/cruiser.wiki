@@ -16,8 +16,8 @@ The GPS recording settings of Cruiser can be accessed via **[ Main ] > [ “Sett
 
 ## Appearance
 
-<a href="https://github.com/user-attachments/assets/66272b08-d146-4643-8bc3-f1cd64ed597c"><img src="https://github.com/user-attachments/assets/66272b08-d146-4643-8bc3-f1cd64ed597c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/6c4e0f6b-20d0-4509-a8cd-3984370b5f09"><img src="https://github.com/user-attachments/assets/6c4e0f6b-20d0-4509-a8cd-3984370b5f09" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/5544c677-b22b-4275-a5c3-11ba8d6a054b"><img src="https://github.com/user-attachments/assets/5544c677-b22b-4275-a5c3-11ba8d6a054b" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/98a62b0f-b5ec-4bfb-852d-12f71e0468c1"><img src="https://github.com/user-attachments/assets/98a62b0f-b5ec-4bfb-852d-12f71e0468c1" width="24%"></a>
 
 * **Track color** - defines the color in which recorded tracks are displayed on the map; in addition to predefined colors from a dropdown, you can also define your own custom color in RGB style
 * **Track width** - defines the track width of a displayed GPS track; _possible range 1-24 px_
@@ -26,8 +26,8 @@ The GPS recording settings of Cruiser can be accessed via **[ Main ] > [ “Sett
 
 ## Filters
 
-<a href="https://github.com/user-attachments/assets/a276ccd5-2f09-4de8-83c2-58445331bda2"><img src="https://github.com/user-attachments/assets/a276ccd5-2f09-4de8-83c2-58445331bda2" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/cc4f0561-f0d4-4d2d-96be-8d433c08a35f"><img src="https://github.com/user-attachments/assets/cc4f0561-f0d4-4d2d-96be-8d433c08a35f" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/09cfa31d-ea72-4bda-b384-3d37f78c3887"><img src="https://github.com/user-attachments/assets/09cfa31d-ea72-4bda-b384-3d37f78c3887" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/6fca0c87-0766-4f8c-a16e-bcb2ab9ad5f7"><img src="https://github.com/user-attachments/assets/6fca0c87-0766-4f8c-a16e-bcb2ab9ad5f7" width="24%"></a>
 
 * **Time interval** - defines the time between two recorded GPS signals; _possible range off; 0-60 s_
 * **Distance interval** - defines the distance between two recorded GPS signals; _possible range off; 0-50 m_
