@@ -4,61 +4,60 @@ The map settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] 
 <a href="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a"><img src="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/03a40943-ef82-41b9-b003-25aa8e8f8edb"><img src="https://github.com/user-attachments/assets/03a40943-ef82-41b9-b003-25aa8e8f8edb" width="24%"></a>
 
-### Show direction in compass
+#### Show direction in compass
 
 When activated, the direction your device is currently pointed to is shown below the compass [1] on the screen. If deactivated, the compass just shows the magnetic needle [2].
 
 <a href="https://github.com/user-attachments/assets/af506189-9045-4f26-9c2a-0aeec7e53da8"><img src="https://github.com/user-attachments/assets/af506189-9045-4f26-9c2a-0aeec7e53da8" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/1fe2b4c7-249c-4c36-ba83-47463c88bf25"><img src="https://github.com/user-attachments/assets/1fe2b4c7-249c-4c36-ba83-47463c88bf25" width="24%"></a>
 
-### Zoom with volume keys
+#### Zoom with volume keys
 
 When activated, the map zoom in Cruiser can be additionally increased/decreased with the physical volume keys/buttons of your device. The zoom buttons in the main UI of course work also with this setting activated.
 
-### Map orientation
+#### Map orientation
 
-The "Map orientation" setting determines how the map is oriented during navigation or in follow mode. Cruiser offers a few different options to adapt to personal preferences.
+The "Map orientation" setting determines how the map is oriented during navigation or in follow mode. Cruiser offers a few different options to adapt to personal preferences, which are:
+* _"Movement direction"_ - the map is dynamically rotated in the direction of travel, so that the current direction of travel always points upwards; this can be displayed in either a flat 2D view or a perspective 3D view
+* _"Compass direction"_ - orients the map according to the viewing direction or compass direction determined by the device sensor, regardless of the actual direction of travel; also optionally in 2D or 3D
+* _"North is up"_ - fixes the map to (true) north, so the map area moves, but the orientation remains constant
 
-* **Movement direction** - the map is dynamically rotated in the direction of travel, so that the current direction of travel always points upwards; this can be displayed in either a flat 2D view or a perspective 3D view
-* **Compass direction** - orients the map according to the viewing direction or compass direction determined by the device sensor, regardless of the actual direction of travel; also optionally in 2D or 3D
-* **North is up** - fixes the map to (true) north, so the map area moves, but the orientation remains constant
-
-## Layers
+### Layers
 
 <a href="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c"><img src="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2"><img src="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2" width="24%"></a>
 
-* **Hillshading** - (de-)activate hillshading
-* **Hillshading magnitude** - defines the intensity of the hillshading; _possible range 0-255_
-* **3D buildings** - defines if and how 3D buildings should be displayed
+* _"Hillshading"_ - (de-)activate hillshading
+* _"Hillshading magnitude"_ - defines the intensity of the hillshading; _possible range 0-255_
+* _"3D buildings"_ - defines if and how 3D buildings should be displayed
   * “Normal”
   * “Advanced” - incl. additional colors
   * “Off”
 
-## Appearance
+### Appearance
 
 <a href="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd"><img src="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a"><img src="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a" width="24%"></a>
 
-* **Map**
+* _"Map"_
   * "Icon size" - display size of the icons on the map; _possible range 80-200 %_
   * "Font size" - font size of map descriptions/names; _possible range 80-200 %_
   * "Line width" - width of lines on the map; _possible range 80-200 %_
-* **Markers**
+* _"Markers"_
   * "Icon size" - display size of the icons on markers; _possible range 80-200 %_
   * "Font size" - font size of marker descriptions/names; _possible range 80-200 %_
-* **High contrast** - when activated, the map is displayed with increased contrast colors
-* **Group icons on the map (zoom)** - when activated, icons (POI, ...) which are located close together are displayed in groups to not clutter the map view; _possible range off; 8-20_
+* _"High contrast"_ - when activated, the map is displayed with increased contrast colors
+* _"Group icons on the map (zoom)"_ - when activated, icons (POI, ...) which are located close together are displayed in groups to not clutter the map view; _possible range off; 8-20_
 
-## Advanced
+### Advanced
 
 <a href="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9"><img src="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9"><img src="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9" width="24%"></a>
 
-* **Map rendering** - defines the priority of the map rendering
+* _"Map rendering"_ - defines the priority of the map rendering
   * “Performance” - lower quality, but smoother displaying/scrolling
   * “Quality” - higher quality, potentially weaker performance
-* **Map rendering engine** - defines the used rendering engine
+* _"Map rendering engine"_ - defines the used rendering engine
   * “Mapsforge” - 2D view only, compatible with OpenAndroMaps and Freizeitkarte
   * “VTM (OpenGL)” - 3D view, stepless zoom levels
 
