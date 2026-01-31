@@ -40,64 +40,26 @@ Here you can set the time period available to the system to establish the audio 
 * **Off** - no audio connection preparation
 * **500-4000 ms** - specific preparation period; 500 ms increments
 
-***
-
-> [!NOTE]
-> Work in progress!!!
-
-***
-
 ## Announcement
 
 <a href="https://github.com/user-attachments/assets/c1c32f9c-138e-405d-b36c-ba147843919c"><img src="https://github.com/user-attachments/assets/c1c32f9c-138e-405d-b36c-ba147843919c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/00293653-5f59-4dfb-86b1-e844805866ed"><img src="https://github.com/user-attachments/assets/00293653-5f59-4dfb-86b1-e844805866ed" width="24%"></a>
 
-### Announcement - Navigation instructions
-
-### Announcement - Repeat navigation instructions
-
-### Announcement - Points of interest
-
-### Announcement - Favorites
-
-### Announcement - Speed limit
-
-### Announcement - Street names
+> [!NOTE]
+> Work in progress...
 
 ## Distances
 
 <a href="https://github.com/user-attachments/assets/55033048-6548-4449-a5f5-0a6d6ea4fd83"><img src="https://github.com/user-attachments/assets/55033048-6548-4449-a5f5-0a6d6ea4fd83" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/6d95ad10-a6b3-450e-91b8-3a71aa1801d6"><img src="https://github.com/user-attachments/assets/6d95ad10-a6b3-450e-91b8-3a71aa1801d6" width="24%"></a>
 
-### Distances - Arrival announcement
-
-### Distances - Last ammouncement
-
-### Distances - Small distance
-
-### Distances - Medium distance
-
-### Distances - Large distance
-
-### Distances - Repeat navigation instructions
-
-### Distances - Points of interes
-
-### Distances - Favorites
+> [!NOTE]
+> Work in progress...
 
 ## Advanced
 
 <a href="https://github.com/user-attachments/assets/99207735-eee4-4d37-a434-e4017a0bd63f"><img src="https://github.com/user-attachments/assets/99207735-eee4-4d37-a434-e4017a0bd63f" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/21cb1462-70c5-46c7-817a-289977af4470"><img src="https://github.com/user-attachments/assets/21cb1462-70c5-46c7-817a-289977af4470" width="24%"></a>
 
-### Advanced - Pause music
-
-### Advanced - Notify also of the next closely following direction change
-
-### Advanced - Beep instead of speech
-
-### Advanced - Vibration on notifications
-
-### Advanced - Off route warning
-
-### Advanced - Advanced voice guidance
+> [!NOTE]
+> Work in progress...
