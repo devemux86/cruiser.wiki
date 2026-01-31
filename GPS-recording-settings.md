@@ -6,7 +6,7 @@ The GPS recording settings of Cruiser can be accessed via **[ Main ] > [ “Sett
 
 ### Automatic recording of track
 
-* **Activated** - a GPS track of your journey is recorded _during navigation_ as well as _in follow mode_
+* **Activated** - a GPS track of your journey is recorded during navigation as well as in follow mode
 * **Deactivated** - no automatic GPS track recording will be done
 
 ### Show track on map
