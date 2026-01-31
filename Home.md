@@ -6,7 +6,7 @@ This Wiki is intended to become a comprehensive documentation of the Cruiser app
 
 Please consider this Wiki as a permanent “work in progress”! As it is built/maintained in our spare time and on a voluntary basis there is no claim to completeness or timely maintenance of content. Because of the impressive pace of the development of Cruiser, the latest changes to the app may not have been taken into account in this documentation.
 
-That said - if you miss the documentation of a certain function or find an outdated description, please feel free to take action yourself and write an article about it in [Cruiser Discussions](https://github.com/devemux86/cruiser/discussions/490). We will then do our best to add these contributions to the Wiki in time.
+That said - if you miss the documentation of a certain function or find an outdated description, please feel free to take action yourself and update the corresponding Wiki page/section on your own and (optionally) let us know in [Cruiser Discussions](https://github.com/devemux86/cruiser/discussions/490).
 
 We hope you enjoy reading about and, most importantly, using the Cruiser app!
 
