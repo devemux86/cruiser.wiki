@@ -5,7 +5,7 @@
 
 The base functionality of handling all types of favorites in Cruiser is explained on the [[My collection menu]] page.
 
-As there are quite some interesting things you can do after favorites [[are added|My collection menu#add-favorite]] to Cruiser, let's have a look at some example usages or best-practices…
+As there are quite some interesting things you can do after favorites are added to Cruiser, let's have a look at some example usages or best-practices…
 
 ## Navigate to an existing favorite
 
