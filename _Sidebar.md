@@ -32,6 +32,7 @@
 * [[Routing menu]]
 * [[My collection menu]]
 * [[GPS recording menu]]
+* [[Subscriptions]]
 * and Settings (see below)
 
 **Settings**
