@@ -5,6 +5,7 @@ Cruiser offers an integrated (offline) search which helps you finding locations,
 <a href="https://github.com/user-attachments/assets/d925ea9f-82a2-4be3-90e9-299b286c9e93"><img src="https://github.com/user-attachments/assets/d925ea9f-82a2-4be3-90e9-299b286c9e93" width="24%"></a>
 
 #### Search
+
 Allows you to define which types of content should be included when executing (offline) searches. Items with active checkmarks are included, following options can be set:
   * _"Favorites"_ - expands the search to include favorites from "[My collection](https://github.com/devemux86/cruiser/wiki/My-collection-menu)"
   * _"Routes"_ - includes routes from "My collection"
@@ -13,24 +14,29 @@ Allows you to define which types of content should be included when executing (o
   * _"Online"_
 
 ### Advanced
+
 <a href="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9"><img src="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040"><img src="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040" width="24%"></a>
 
 #### Distance from route
+
 Only search results within the set distance from the currently loaded route are displayed. The bigger the distance, the longer a search might take.
 * _Possible range: 10 m - 1 km_
 
 #### Side of route
+
 You can set the side of the route where Cruiser should search for items. This could be useful e.g. on multi-lane highways, where finding a gas station in the opposite direction might make no sense because of a possibly required detour.
 * _"Right"_
 * _"Left"_
 * _"Right + Left"_
 
 #### What's here?
+
 When **long-pressing any point on the map**, you can select **[ "More ..." ]** > **[ "What's here?" ]** which then displays all POI within this radius of the selected point.
 * _Possible range: 10 m - 1 km_
 
 #### Service
+
 Lets you choose the desired online search service provider.<br />
 * _"GraphHopper"_ or
 * _"OpenRouteService"_
