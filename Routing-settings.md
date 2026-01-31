@@ -94,10 +94,7 @@ The following settings can be applied for each profile:
 
 #### Route diagram
 
-* _"**Activated**"_ - a diagram of the currently loaded route is displayed on the map
-* _"**Deactivated**"_ - no route diagram is shown
-
-In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
+When activated, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
 <a href="https://github.com/user-attachments/assets/0d3d3bb6-82e4-46bc-b0f3-016744c9423f"><img src="https://github.com/user-attachments/assets/0d3d3bb6-82e4-46bc-b0f3-016744c9423f" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/a5e69400-509d-4b19-8f62-a1c338a1565c"><img src="https://github.com/user-attachments/assets/a5e69400-509d-4b19-8f62-a1c338a1565c" width="24%"></a>
