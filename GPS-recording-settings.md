@@ -1,8 +1,8 @@
 The GPS recording settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “GPS recording” ]**.
 
-<a href="https://github.com/user-attachments/assets/c9a71f06-5bca-43a8-bbf4-eff7f54a41df"><img src="https://github.com/user-attachments/assets/c9a71f06-5bca-43a8-bbf4-eff7f54a41df" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/8c6f52b4-eaed-48a4-834d-a0d00af2a833"><img src="https://github.com/user-attachments/assets/8c6f52b4-eaed-48a4-834d-a0d00af2a833" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/60e0206c-5317-4ffc-a182-9abc8d59db18"><img src="https://github.com/user-attachments/assets/60e0206c-5317-4ffc-a182-9abc8d59db18" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/c9a71f06-5bca-43a8-bbf4-eff7f54a41df"><img src="https://github.com/user-attachments/assets/c9a71f06-5bca-43a8-bbf4-eff7f54a41df" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/8c6f52b4-eaed-48a4-834d-a0d00af2a833"><img src="https://github.com/user-attachments/assets/8c6f52b4-eaed-48a4-834d-a0d00af2a833" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/60e0206c-5317-4ffc-a182-9abc8d59db18"><img src="https://github.com/user-attachments/assets/60e0206c-5317-4ffc-a182-9abc8d59db18" width="23%"></a>
 
 #### Automatic recording of track
 
@@ -18,8 +18,8 @@ When deactivated, any possibly recorded GPS tracks are not displayed visually.
 
 ### Appearance
 
-<a href="https://github.com/user-attachments/assets/5544c677-b22b-4275-a5c3-11ba8d6a054b"><img src="https://github.com/user-attachments/assets/5544c677-b22b-4275-a5c3-11ba8d6a054b" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/98a62b0f-b5ec-4bfb-852d-12f71e0468c1"><img src="https://github.com/user-attachments/assets/98a62b0f-b5ec-4bfb-852d-12f71e0468c1" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/5544c677-b22b-4275-a5c3-11ba8d6a054b"><img src="https://github.com/user-attachments/assets/5544c677-b22b-4275-a5c3-11ba8d6a054b" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/98a62b0f-b5ec-4bfb-852d-12f71e0468c1"><img src="https://github.com/user-attachments/assets/98a62b0f-b5ec-4bfb-852d-12f71e0468c1" width="23%"></a>
 
 #### Track color
 
@@ -42,8 +42,8 @@ When activated, tracks are displayed as dashed lines instead of solid ones
 
 ### Filters
 
-<a href="https://github.com/user-attachments/assets/09cfa31d-ea72-4bda-b384-3d37f78c3887"><img src="https://github.com/user-attachments/assets/09cfa31d-ea72-4bda-b384-3d37f78c3887" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/6fca0c87-0766-4f8c-a16e-bcb2ab9ad5f7"><img src="https://github.com/user-attachments/assets/6fca0c87-0766-4f8c-a16e-bcb2ab9ad5f7" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/09cfa31d-ea72-4bda-b384-3d37f78c3887"><img src="https://github.com/user-attachments/assets/09cfa31d-ea72-4bda-b384-3d37f78c3887" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/6fca0c87-0766-4f8c-a16e-bcb2ab9ad5f7"><img src="https://github.com/user-attachments/assets/6fca0c87-0766-4f8c-a16e-bcb2ab9ad5f7" width="23%"></a>
 
 #### Time interval
 
