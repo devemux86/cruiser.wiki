@@ -1,15 +1,15 @@
 The map settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Map” ]**.
 
-<a href="https://github.com/user-attachments/assets/00143e18-7888-4dc3-8868-76493d7942b9"><img src="https://github.com/user-attachments/assets/00143e18-7888-4dc3-8868-76493d7942b9" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a"><img src="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/03a40943-ef82-41b9-b003-25aa8e8f8edb"><img src="https://github.com/user-attachments/assets/03a40943-ef82-41b9-b003-25aa8e8f8edb" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/00143e18-7888-4dc3-8868-76493d7942b9"><img src="https://github.com/user-attachments/assets/00143e18-7888-4dc3-8868-76493d7942b9" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a"><img src="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/03a40943-ef82-41b9-b003-25aa8e8f8edb"><img src="https://github.com/user-attachments/assets/03a40943-ef82-41b9-b003-25aa8e8f8edb" width="23%"></a>
 
 #### Show direction in compass
 
 When activated, the direction your device is currently pointed to is shown below the compass [1] on the screen. If deactivated, the compass just shows the magnetic needle [2].
 
-<a href="https://github.com/user-attachments/assets/f607e4b9-5af3-4998-b313-84e81daff7fe"><img src="https://github.com/user-attachments/assets/f607e4b9-5af3-4998-b313-84e81daff7fe" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/b068fb2a-078a-402e-88c9-fa8162b06415"><img src="https://github.com/user-attachments/assets/b068fb2a-078a-402e-88c9-fa8162b06415" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/f607e4b9-5af3-4998-b313-84e81daff7fe"><img src="https://github.com/user-attachments/assets/f607e4b9-5af3-4998-b313-84e81daff7fe" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/b068fb2a-078a-402e-88c9-fa8162b06415"><img src="https://github.com/user-attachments/assets/b068fb2a-078a-402e-88c9-fa8162b06415" width="23%"></a>
 
 #### Zoom with volume keys
 
@@ -26,8 +26,8 @@ The "Map orientation" setting determines how the map is oriented during navigati
 
 ### Layers
 
-<a href="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c"><img src="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2"><img src="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c"><img src="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2"><img src="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2" width="23%"></a>
 
 #### Hillshading
 
@@ -49,8 +49,8 @@ Defines if and how 3D buildings should be displayed. Available options are:
 
 ### Appearance
 
-<a href="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd"><img src="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a"><img src="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd"><img src="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a"><img src="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a" width="23%"></a>
 
 #### Map
 
@@ -76,8 +76,8 @@ When activated, icons (POI, ...) which are located close together are displayed 
 
 ### Advanced
 
-<a href="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9"><img src="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9"><img src="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9"><img src="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9"><img src="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9" width="23%"></a>
 
 #### Map rendering
 
