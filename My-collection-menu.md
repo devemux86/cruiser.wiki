@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the attached images are no longer used in the current version of the Cruiser app. The described functions itself are not affected by the new menus._
+> The large panel/tile buttons on the app screens as shown in the attached images are no longer used in the current version of the Cruiser app. The described functions itself are not affected by the new menus.
 
 ***
 
