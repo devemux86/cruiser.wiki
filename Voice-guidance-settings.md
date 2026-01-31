@@ -4,43 +4,41 @@ The voice guidance settings of Cruiser can be accessed via **[ Main ] > [ “Set
 <a href="https://github.com/user-attachments/assets/47db32ab-339f-40ea-9959-01208af3605b"><img src="https://github.com/user-attachments/assets/47db32ab-339f-40ea-9959-01208af3605b" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/289b446c-09b6-4f27-80d2-df471e2385e8"><img src="https://github.com/user-attachments/assets/289b446c-09b6-4f27-80d2-df471e2385e8" width="24%"></a>
 
-### Voice guidance
+#### Voice guidance
 
 Cruiser provides voice guidance to navigate your route without the need of looking at your display again and again during driving. The voice guidance can be individually parameterized to adapt the turn-by-turn instructions to personal needs.
-
-* **Activated** - turn-by-turn instructions are available
-* **Deactivated** - no acustic directions are given, navigation needs to be done 100% visually
+* _"**Activated**"_ - turn-by-turn instructions are available
+* _"**Deactivated**"_ - no acustic directions are given, navigation needs to be done 100% visually
 
 > [!TIP]
 > You can (de-)/activate voice guidance also during navigation by **long-pressing the direction panel > "Voice guidance"**!
 
-### Voice language
+#### Voice language
 
 This setting defines the language used for voice guidance. When set to "Application language" the language that is set for Cruiser is used also for the turn-by-turn instructions.
 
-### Voice volume
+#### Voice volume
 
 Defines the volume at which the instructions are played back.
+* _"**System**"_ - the device volume is used
+* _"**0-100 %**"_ - specific volume level for Cruiser; 10 % increments
 
-* **System** - the device volume is used
-* **0-100 %** - specific volume level for Cruiser; 10 % increments
-
-### Voice guidance output
+#### Voice guidance output
 
 With this setting you can configure the audio stream used for the voice guidance. Volume, routing, and priority are affected by that setting.
+* _"**Media/music audio**"_ - default for continuous audio; A2DP profile
+* _"**Notification audio**"_ - transient audio; interrupts other streams; possibly louder even with low media volume device setting; mostly A2DP profile
+* _"**Phone call audio**"_ - exclusive audio focus, highest priority; HFP/HSP profile
 
-* **Media/music audio** - default for continuous audio; A2DP profile
-* **Notification audio** - transient audio; interrupts other streams; possibly louder even with low media volume device setting; mostly A2DP profile
-* **Phone call audio** - exclusive audio focus, highest priority; HFP/HSP profile
-
-### Prepare audio connection
+#### Prepare audio connection
 
 Here you can set the time period available to the system to establish the audio path before instructions are actually audibly output. Such a preparation phase can minimize typical problems such as cut-off first syllables, crackles at the beginning of instructions, or Bluetooth dropouts.
+* _"**Off**"_ - no audio connection preparation
+* _"**500-4000 ms**"_ - specific preparation period; 500 ms increments
 
-* **Off** - no audio connection preparation
-* **500-4000 ms** - specific preparation period; 500 ms increments
+<br />
 
-## Announcement
+### Announcement
 
 <a href="https://github.com/user-attachments/assets/c1c32f9c-138e-405d-b36c-ba147843919c"><img src="https://github.com/user-attachments/assets/c1c32f9c-138e-405d-b36c-ba147843919c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/00293653-5f59-4dfb-86b1-e844805866ed"><img src="https://github.com/user-attachments/assets/00293653-5f59-4dfb-86b1-e844805866ed" width="24%"></a>
@@ -48,7 +46,9 @@ Here you can set the time period available to the system to establish the audio 
 > [!NOTE]
 > Work in progress...
 
-## Distances
+<br />
+
+### Distances
 
 <a href="https://github.com/user-attachments/assets/55033048-6548-4449-a5f5-0a6d6ea4fd83"><img src="https://github.com/user-attachments/assets/55033048-6548-4449-a5f5-0a6d6ea4fd83" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/6d95ad10-a6b3-450e-91b8-3a71aa1801d6"><img src="https://github.com/user-attachments/assets/6d95ad10-a6b3-450e-91b8-3a71aa1801d6" width="24%"></a>
@@ -56,7 +56,9 @@ Here you can set the time period available to the system to establish the audio 
 > [!NOTE]
 > Work in progress...
 
-## Advanced
+<br />
+
+### Advanced
 
 <a href="https://github.com/user-attachments/assets/99207735-eee4-4d37-a434-e4017a0bd63f"><img src="https://github.com/user-attachments/assets/99207735-eee4-4d37-a434-e4017a0bd63f" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/21cb1462-70c5-46c7-817a-289977af4470"><img src="https://github.com/user-attachments/assets/21cb1462-70c5-46c7-817a-289977af4470" width="24%"></a>
