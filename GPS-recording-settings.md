@@ -23,7 +23,7 @@ The GPS recording settings of Cruiser can be accessed via **[ Main ] > [ “Sett
 
 #### Track color
 
-Defines the color in which recorded tracks are displayed on the map. In addition to predefined colors from a dropdown, you can also freely define your own custom color in RGB style.
+Defines the color in which recorded tracks are displayed on the map. In addition to predefined colors from a dropdown, you can freely define your own custom color in RGB style.
 
 #### Track width
 
