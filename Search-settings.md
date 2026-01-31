@@ -19,18 +19,18 @@ Allows you to define which types of content should be included when executing (o
 <a href="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040"><img src="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040" width="24%"></a>
 
 #### Distance from route
-Only search results within the set distance from the currently loaded route are displayed. The bigger the distance, the longer a search might take.<br />
-_Possible range: 10 m - 1 km_
+Only search results within the set distance from the currently loaded route are displayed. The bigger the distance, the longer a search might take.
+* _Possible range: 10 m - 1 km_
 
 #### Side of route
-You can set the side of the route where Cruiser should search for items. This could be useful e.g. on multi-lane highways, where finding a gas station in the opposite direction might make no sense because of a possibly required detour.<br />
+You can set the side of the route where Cruiser should search for items. This could be useful e.g. on multi-lane highways, where finding a gas station in the opposite direction might make no sense because of a possibly required detour.
 * _"Right"_
 * _"Left"_
 * _"Right + Left"_
 
 #### What's here?
-When **long-pressing any point on the map**, you can select **[ "More ..." ]** > **[ "What's here?" ]** which then displays all POI within this radius of the selected point.<br />
-_Possible range: 10 m - 1 km_
+When **long-pressing any point on the map**, you can select **[ "More ..." ]** > **[ "What's here?" ]** which then displays all POI within this radius of the selected point.
+* _Possible range: 10 m - 1 km_
 
 #### Service
 Lets you choose the desired online search service provider.<br />
