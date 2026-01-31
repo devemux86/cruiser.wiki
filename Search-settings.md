@@ -20,7 +20,12 @@ Allows you to define which types of content should be included when executing (o
 <a href="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9"><img src="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040"><img src="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040" width="24%"></a>
 
-#### Distance from route
+#### Distance from route (POI)
+
+Only search results within the set distance from the currently loaded route are displayed. The bigger the distance, the longer a search might take.
+* _Possible range: **10 m - 1 km**_
+
+#### Distance from route (favorites)
 
 Only search results within the set distance from the currently loaded route are displayed. The bigger the distance, the longer a search might take.
 * _Possible range: **10 m - 1 km**_
