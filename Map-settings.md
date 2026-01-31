@@ -27,37 +27,60 @@ The "Map orientation" setting determines how the map is oriented during navigati
 <a href="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c"><img src="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2"><img src="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2" width="24%"></a>
 
-* _"**Hillshading**"_ - (de-)activate hillshading
-* _"**Hillshading magnitude**"_ - defines the intensity of the hillshading; _possible range 0-255_
-* _"**3D buildings**"_ - defines if and how 3D buildings should be displayed
-  * “Normal”
-  * “Advanced” - incl. additional colors
-  * “Off”
+#### Hillshading
+
+This switch (de-)activates the display of hillshading data.
+
+#### Hillshading magnitude
+
+Defines the intensity of the displayed hillshading.
+* _Possible range: **0-255**_
+
+#### 3D buildings
+
+Defines if and how 3D buildings should be displayed. Available options are:
+* _"**Normal**"_
+* _"**Advanced**"_ (incl. additional colors)
+* _"**Off**"_
 
 ### Appearance
 
 <a href="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd"><img src="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a"><img src="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a" width="24%"></a>
 
-* _"**Map**"_
-  * "Icon size" - display size of the icons on the map; _possible range 80-200 %_
-  * "Font size" - font size of map descriptions/names; _possible range 80-200 %_
-  * "Line width" - width of lines on the map; _possible range 80-200 %_
-* _"**Markers**"_
-  * "Icon size" - display size of the icons on markers; _possible range 80-200 %_
-  * "Font size" - font size of marker descriptions/names; _possible range 80-200 %_
-* _"**High contrast**"_ - when activated, the map is displayed with increased contrast colors
-* _"**Group icons on the map (zoom)**"_ - when activated, icons (POI, ...) which are located close together are displayed in groups to not clutter the map view; _possible range off; 8-20_
+#### Map
+
+* _"**Icon size**"_ - display size of the icons on the map; _possible range 80-200 %_
+* _"**Font size**"_ - font size of map descriptions/names; _possible range 80-200 %_
+* _"**Line width**"_ - width of lines on the map; _possible range 80-200 %_
+
+#### Markers
+
+* _"**Icon size**"_ - display size of the icons on markers; _possible range 80-200 %_
+* _"**Font size**"_ - font size of marker descriptions/names; _possible range 80-200 %_
+
+#### High contrast
+
+When activated, the map is displayed with increased contrast colors.
+
+#### Group icons on the map (zoom)
+
+When activated, icons (POI, ...) which are located close together are displayed in groups to not clutter the map view.
+* _Possible range: **off; 8-20**_
 
 ### Advanced
 
 <a href="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9"><img src="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9"><img src="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9" width="24%"></a>
 
-* _"**Map rendering**"_ - defines the priority of the map rendering
-  * “Performance” - lower quality, but smoother displaying/scrolling
-  * “Quality” - higher quality, potentially weaker performance
-* _"**Map rendering engine**"_ - defines the used rendering engine
-  * “Mapsforge” - 2D view only, compatible with OpenAndroMaps and Freizeitkarte
-  * “VTM (OpenGL)” - 3D view, stepless zoom levels
+#### Map rendering
+
+Defines the priority of the map rendering. Options are:
+* _"**Performance**"_ - lower quality, but smoother displaying/scrolling
+* _"**Quality**"_ - higher quality, potentially weaker performance
+
+#### Map rendering engine
+
+* _"**Mapsforge**"_ - 2D view only, compatible with OpenAndroMaps and Freizeitkarte
+* _"**VTM (OpenGL)**"_ - 3D view, stepless zoom levels
 
