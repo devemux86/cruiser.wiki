@@ -28,6 +28,9 @@ BRouter (offline) offers several routing profiles for different riding preferenc
 * **Curvy** route
 * **Extra curvy** route
 
+> [!IMPORTANT]
+> The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!
+
 The notion of "curvy" vs. "fast" can be explained by a simple A-to-B route that might be taken on a motorway under normal circumstances but happens to have a selection of primary/secondary roads running almost parallel to it. These roads may not be as straight (or "boring") as the motorway and offer a more thrilling ride.
 
 Here is an example of a route calculated with different profiles. The 1st, shown in green, has a motorway/toll avoidance and thus routes via the slower roads. The 2nd, shown in orange, takes motorways into account. As a result, the same route has a different length and requires a different time to ride.
@@ -40,9 +43,6 @@ The default routing options for each profile may work for you right out of the b
 All routing profiles can be renamed, so if you wanted to change "Fastest" to "No motorways/tolls", you can do so (and set the avoidances accordingly).
 
 It is furthermore possible to configure separate routing profiles for each type of riding, e.g. commuting, weekend twisty roads, toll-free touring etc. Each routing profile may also have its own route colour, e.g. blue for "fastest" (motorways), purple for curvy/twisty and perhaps brown (dirt) for a routing profile that favors off-road/tracks.
-
-> [!IMPORTANT]
-> The profile defined in "Route profile" is the default profile which is used by BRouter (offline)!
 
 During navigation, you'll see the information panels depending on the used routing profile. So if you prefer a different layout/scheme for each type of travel, you can configure a profile adapted precisely for each environment.
 
