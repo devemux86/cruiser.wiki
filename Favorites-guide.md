@@ -86,17 +86,12 @@ Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carint
 
 You can now send the coordinates of the restaurant to the person in any way you like (e-mail, messenger service, …) and later enjoy dinner together. 
 
-***
-
-> [!NOTE]
-> Work in progress!!!
-
-***
-
 ## Save a "WOW-spot" favorite
 
-Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC.
+> [!NOTE]
+> Work in progress...
 
 ## Check the surroundings of a favorite on Google Maps
 
-The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.
+> [!NOTE]
+> Work in progress...
