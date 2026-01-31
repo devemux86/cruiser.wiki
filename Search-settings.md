@@ -5,7 +5,6 @@ Cruiser offers an integrated (offline) search which helps you finding locations,
 <a href="https://github.com/user-attachments/assets/d925ea9f-82a2-4be3-90e9-299b286c9e93"><img src="https://github.com/user-attachments/assets/d925ea9f-82a2-4be3-90e9-299b286c9e93" width="24%"></a>
 
 #### Search
-
 Allows you to define which types of content should be included when executing (offline) searches. Items with active checkmarks are included, following options can be set:
   * _"Favorites"_ - expands the search to include favorites from "[My collection](https://github.com/devemux86/cruiser/wiki/My-collection-menu)"
   * _"Routes"_ - includes routes from "My collection"
@@ -14,7 +13,6 @@ Allows you to define which types of content should be included when executing (o
   * _"Online"_
 
 ### Advanced
-
 <a href="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9"><img src="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040"><img src="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040" width="24%"></a>
 
