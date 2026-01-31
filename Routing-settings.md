@@ -1,8 +1,8 @@
 The routing settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Routing” ]**.
 
-<a href="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0"><img src="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705"><img src="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/b7be510a-e41c-44e3-b5a6-aea67fad9f76"><img src="https://github.com/user-attachments/assets/b7be510a-e41c-44e3-b5a6-aea67fad9f76" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0"><img src="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705"><img src="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/b7be510a-e41c-44e3-b5a6-aea67fad9f76"><img src="https://github.com/user-attachments/assets/b7be510a-e41c-44e3-b5a6-aea67fad9f76" width="23%"></a>
 
 The routing settings contain all of the "rules" Cruiser uses to calculate a route. To do so, a bunch of different routing engines are supported:
 * **BRouter (offline)**
@@ -21,8 +21,8 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 ### BRouter (offline) - Routing engine
 
-<a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="23%"></a>
 
 BRouter (offline) offers several routing profiles for different riding preferences:
 * **Fastest** route
@@ -37,8 +37,8 @@ The notion of "curvy" vs. "fast" can be explained by a simple A-to-B route that 
 
 Here is an example of a route calculated with different profiles. The 1st, shown in green, has a motorway/toll avoidance and thus routes via the slower roads. The 2nd, shown in orange, takes motorways into account. As a result, the same route has a different length and requires a different time to ride.
 
-<a href="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0"><img src="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/5c798881-70f8-43ed-a11d-68dfc55f97ac"><img src="https://github.com/user-attachments/assets/5c798881-70f8-43ed-a11d-68dfc55f97ac" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0"><img src="https://github.com/user-attachments/assets/ce3de60a-2309-4d8f-9498-0fa9608ee1e0" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/5c798881-70f8-43ed-a11d-68dfc55f97ac"><img src="https://github.com/user-attachments/assets/5c798881-70f8-43ed-a11d-68dfc55f97ac" width="23%"></a>
 
 The default routing options for each profile may work for you right out of the box - but if not, you can easily change them. For example, if you want to avoid motorways, tolls, ferries or even cities, you can do so. The type of roads allowed (or avoided) will determine how Cruiser calculates your route, so a little experimentation with the values may be required.
 
@@ -50,9 +50,9 @@ During navigation, you'll see the information panels depending on the used routi
 
 #### BRouter (offline) profiles - Curvy route
 
-<a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/2d2ac68b-f8e4-4fa0-a483-ca1e9d0d183e"><img src="https://github.com/user-attachments/assets/2d2ac68b-f8e4-4fa0-a483-ca1e9d0d183e" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/2d2ac68b-f8e4-4fa0-a483-ca1e9d0d183e"><img src="https://github.com/user-attachments/assets/2d2ac68b-f8e4-4fa0-a483-ca1e9d0d183e" width="23%"></a>
 
 Here in this Wiki we're dealing with the "Curvy route" profile as an example, which was - as you can see in the screenshots above - setup with a strong avoidance of motorways and trunk roads, with other roads having varying degrees of "avoid" level.
 
@@ -86,8 +86,8 @@ The following settings can be applied for each profile:
 
 #### BRouter (offline) - Advanced
 
-<a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="23%"></a>
 
 > [!NOTE]
 > Work in progress...
@@ -96,9 +96,9 @@ The following settings can be applied for each profile:
 
 When activated, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
-<a href="https://github.com/user-attachments/assets/0d3d3bb6-82e4-46bc-b0f3-016744c9423f"><img src="https://github.com/user-attachments/assets/0d3d3bb6-82e4-46bc-b0f3-016744c9423f" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/a5e69400-509d-4b19-8f62-a1c338a1565c"><img src="https://github.com/user-attachments/assets/a5e69400-509d-4b19-8f62-a1c338a1565c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/bff9fd9e-eb78-49fd-9d6f-8d0956392b42"><img src="https://github.com/user-attachments/assets/bff9fd9e-eb78-49fd-9d6f-8d0956392b42" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/0d3d3bb6-82e4-46bc-b0f3-016744c9423f"><img src="https://github.com/user-attachments/assets/0d3d3bb6-82e4-46bc-b0f3-016744c9423f" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/a5e69400-509d-4b19-8f62-a1c338a1565c"><img src="https://github.com/user-attachments/assets/a5e69400-509d-4b19-8f62-a1c338a1565c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/bff9fd9e-eb78-49fd-9d6f-8d0956392b42"><img src="https://github.com/user-attachments/assets/bff9fd9e-eb78-49fd-9d6f-8d0956392b42" width="23%"></a>
 
 When you **tap a point on the route**, the very same point is indicated in the route diagram showing its details (distance from start/to end, elevation etc.) - see the vertical line in the diagram in [1].
 
@@ -115,17 +115,17 @@ If you want to see the details of a certain point of the route with the route di
 
 ### Appearance
 
-<a href="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481"><img src="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382"><img src="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d"><img src="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481"><img src="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382"><img src="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d"><img src="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d" width="23%"></a>
 
 > [!NOTE]
 > Work in progress...
 
 #### Appearance - Colors
 
-<a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="23%"></a>
 
 > [!NOTE]
 > Work in progress...
@@ -134,8 +134,8 @@ If you want to see the details of a certain point of the route with the route di
 
 ### Advanced
 
-<a href="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c"><img src="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c"><img src="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c"><img src="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c"><img src="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c" width="23%"></a>
 
 > [!NOTE]
 > Work in progress...
