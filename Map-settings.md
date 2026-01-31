@@ -45,6 +45,8 @@ Defines if and how 3D buildings should be displayed. Available options are:
 * _"**Advanced**"_ (incl. additional colors)
 * _"**Off**"_
 
+<br />
+
 ### Appearance
 
 <a href="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd"><img src="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd" width="24%"></a>
@@ -69,6 +71,8 @@ When activated, the map is displayed with increased contrast colors.
 
 When activated, icons (POI, ...) which are located close together are displayed in groups to not clutter the map view.
 * _Possible range: **off; 8-20**_
+
+<br />
 
 ### Advanced
 
