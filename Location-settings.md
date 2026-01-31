@@ -4,11 +4,11 @@ The location settings of Cruiser can be accessed via **[ Main ] > [ â€œSettingsâ
 <a href="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861"><img src="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/3d63da8b-d1ec-4bee-991f-910ffea3f95d"><img src="https://github.com/user-attachments/assets/3d63da8b-d1ec-4bee-991f-910ffea3f95d" width="24%"></a>
 
-### Animated location 
+#### Animated location 
 
 When activated, Cruiser tries to animate the map display between two GPS signals during navigation. Background: The GPS signal is updated only once a second. The result is that the map display looks smoother while driving.
 
-### Kalman filter
+#### Kalman filter
 
 Switch to (de-)/activate the Kalman filter.
 
@@ -17,40 +17,56 @@ A Kalman filter is an algorithm to calculate a stable, continuous position and m
 > [!NOTE]
 > Unfortunately, a reliable position calculation in (long) tunnels or underground routes is not yet possible, even with the Kalman filter activated.
 
-### Location at arrow tip 
+#### Location at arrow tip 
 
 When activated, your current location is set to be at the arrow tip in the location indiator [1] during navigation. This allows to have a bit more visibility in front of the arrow, especially at very high zoom levels. If deactivated, your location is set to be in the center of the arrow in the location indicator [2].
 
 <a href="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a"><img src="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50"><img src="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50" width="24%"></a>
 
-### Location orientation
+#### Location orientation
 
-* **Movement direction** - the location arrow gets its orientation by the movement direction or
-* **Compass direction** - by compass direction
+* _"**Movement direction**"_ - the location arrow gets its orientation by the movement direction or
+* _"**Compass direction**"_ - by compass direction
 
-### Location service
+#### Location service
 
 You can switch between different location service providers and see which one works better on your device.
-* **Android** - directly uses the GPS sensor
-* **Google** - is advertised to combine signals, maximize accuracy and reduce battery usage
+* _"**Android**"_ - directly uses the GPS sensor
+* _"**Google**"_ - is advertised to combine signals, maximize accuracy and reduce battery usage
 
-## Appearance
+### Appearance
 
 <a href="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c"><img src="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973"><img src="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973" width="24%"></a>
 
-* **Location color** - changes the color of the location indicator; in addition to predefined colors from a dropdown, you can define your own custom color in RGB style
-* **Location size** - changes the size of the location indicator; _possible range 50-200%_
-* **Location circle** - defines the look of the location indicator
-  * "Default" - fixed circle diameter
-  * "Accuracy" - variable circle diameter depending on GPS signal accuracy
-  * "Off" - no circle at all
+#### Location color
 
-## Advanced
+Changes the color of the location indicator. In addition to predefined colors from a dropdown, you can freely define your own custom color in RGB style.
+
+#### Location size
+
+Changes the size of the location indicator.
+* _Possible range: **50-200 %**_
+
+#### Location circle
+
+Defines the look of the location indicator. Available options are:
+* _"**Default**"_ - fixed circle diameter
+* _"**Accuracy**"_ - variable circle diameter depending on GPS signal accuracy
+* _"**Off**"_ - no circle at all
+
+### Advanced
 
 <a href="https://github.com/user-attachments/assets/1ddbf9bd-4249-4aa0-8f4b-277986f9c3d7"><img src="https://github.com/user-attachments/assets/1ddbf9bd-4249-4aa0-8f4b-277986f9c3d7" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/94898bc2-288c-4310-a488-ea99a395ac8a"><img src="https://github.com/user-attachments/assets/94898bc2-288c-4310-a488-ea99a395ac8a" width="24%"></a>
 
-* **Auto center map view** - defines after how many seconds the map is again centered at the current location after it has been moved manually; _possible range 5-90 s_
-* **Orientation threshold** - defines at what speed the map is again centered when moving; _possible range 0-30 km/h_
+#### Auto center map view
+
+This setting defines after how many seconds the map is again centered at the current location after it has been moved manually.
+* _Possible range: **5-90 s**_
+
+#### Orientation threshold
+
+Defines at what speed the map is again centered when moving.
+* _Possible range: **0-30 km/h**_
