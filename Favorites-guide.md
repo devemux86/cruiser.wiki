@@ -28,10 +28,10 @@ You have now a few different ways to do so…
 
 ### Select the favorite from the "My collection" menu
 
-<a href="https://github.com/user-attachments/assets/409a5395-2ffa-4d60-a729-7b6668a6002b"><img src="https://github.com/user-attachments/assets/409a5395-2ffa-4d60-a729-7b6668a6002b" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/9f4268dc-c828-4c3e-b899-207aaee5fd65"><img src="https://github.com/user-attachments/assets/9f4268dc-c828-4c3e-b899-207aaee5fd65" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/13562c67-b2ac-4160-9d4e-0c61df2d22db"><img src="https://github.com/user-attachments/assets/13562c67-b2ac-4160-9d4e-0c61df2d22db" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36"><img src="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/409a5395-2ffa-4d60-a729-7b6668a6002b"><img src="https://github.com/user-attachments/assets/409a5395-2ffa-4d60-a729-7b6668a6002b" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/9f4268dc-c828-4c3e-b899-207aaee5fd65"><img src="https://github.com/user-attachments/assets/9f4268dc-c828-4c3e-b899-207aaee5fd65" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/13562c67-b2ac-4160-9d4e-0c61df2d22db"><img src="https://github.com/user-attachments/assets/13562c67-b2ac-4160-9d4e-0c61df2d22db" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36"><img src="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36" width="23%"></a>
 
 1. Click on the **[ Main ] > [ “My collection” ]** tile [1].
 1. Select the **[ “Favorites” ]** tile [2] and open the favorites list which contains the wanted favorite.
@@ -51,10 +51,10 @@ Of course it is also possible to simply
 
 Starting from version 5.3.0, Cruiser offers an option to generate round trips using the built-in BRouter (offline) engine. To create such a round trip from/to a favorite, follow the next steps.
 
-<a href="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed"><img src="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668"><img src="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/591f526c-25fa-4a40-8268-f7d375182c8c"><img src="https://github.com/user-attachments/assets/591f526c-25fa-4a40-8268-f7d375182c8c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca"><img src="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed"><img src="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668"><img src="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/591f526c-25fa-4a40-8268-f7d375182c8c"><img src="https://github.com/user-attachments/assets/591f526c-25fa-4a40-8268-f7d375182c8c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca"><img src="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca" width="23%"></a>
 
 1. **Long-press** on a favorite shown on the map [1] to open its context menu.
 1. Click on the **[ “Round trip” ]** tile [2] to open the round trip menu with its different options.
@@ -74,10 +74,10 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
 
 Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carinthia), Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
 
-<a href="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b"><img src="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/7312e4ff-658d-4054-a091-3aef21446953"><img src="https://github.com/user-attachments/assets/7312e4ff-658d-4054-a091-3aef21446953" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/9f1afd77-5958-45b3-b6b2-3db9df207f97"><img src="https://github.com/user-attachments/assets/9f1afd77-5958-45b3-b6b2-3db9df207f97" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0"><img src="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b"><img src="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/7312e4ff-658d-4054-a091-3aef21446953"><img src="https://github.com/user-attachments/assets/7312e4ff-658d-4054-a091-3aef21446953" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/9f1afd77-5958-45b3-b6b2-3db9df207f97"><img src="https://github.com/user-attachments/assets/9f1afd77-5958-45b3-b6b2-3db9df207f97" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0"><img src="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0" width="23%"></a>
 
 1. **Long-press** on a favorite shown on the map [1] to open its context menu.
 1. Click on the **[ “More …” ]** tile twice [2] > [3] until the share menu with its different options is opened.
