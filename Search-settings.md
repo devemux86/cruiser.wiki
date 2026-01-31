@@ -13,6 +13,8 @@ Allows you to define which types of content should be included when executing (o
   * _"**Points of interest**"_ (POI) - adds all types of POI (e.g. ATMs, grocery stores, pharmacies) to the search
   * _"**Online**"_
 
+<br />
+
 ### Advanced
 
 <a href="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9"><img src="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9" width="24%"></a>
