@@ -15,6 +15,5 @@ If you decide to switch to Cruiser Pro you can choose between two subscription t
 
 <a href="https://play.google.com/store/apps/details?id=gr.talent.cruiser"><img alt="Get it on Google Play" src="https://github.com/user-attachments/assets/7c466f87-ffb2-470b-85a2-f442a938e28f" height="100" /></a>
 
-<img align="left" src="https://github.com/user-attachments/assets/9c853fe6-d114-4351-9dda-b64b1bb0518e" width="20">
-
-_**Note:** The shown subscription prices are as current as of January 30, 2026 and may change in the future!_
+> [!NOTE]
+> The shown subscription prices are as current as of January 30, 2026 and may change in the future!
