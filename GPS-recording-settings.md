@@ -10,7 +10,7 @@ When activated, a GPS track of your journey is recorded during navigation as wel
 
 #### Show track on map
 
-When activated, the recorded track of your journey will be displayed on the map. This allows you to see the route traveled right away during navigation/follow mode, but also to have a nice overview of where you've been after your ride is finished.
+When activated, a recorded GPS track will be displayed on the map. This allows you to see the route traveled right away during navigation/follow mode, but also to have a nice overview of where you've been after your ride is finished.
 
 When deactivated, any possibly recorded GPS tracks are not displayed visually.
 
