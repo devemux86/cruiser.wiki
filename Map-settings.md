@@ -22,6 +22,8 @@ The "Map orientation" setting determines how the map is oriented during navigati
 * _"**Compass direction**"_ - orients the map according to the viewing direction or compass direction determined by the device sensor, regardless of the actual direction of travel; also optionally in 2D or 3D
 * _"**North is up**"_ - fixes the map to (true) north, so the map area moves, but the orientation remains constant
 
+<br />
+
 ### Layers
 
 <a href="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c"><img src="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c" width="24%"></a>
