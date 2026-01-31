@@ -8,8 +8,8 @@ The map settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] 
 
 When activated, the direction your device is currently pointed to is shown below the compass [1] on the screen. If deactivated, the compass just shows the magnetic needle [2].
 
-<a href="https://github.com/user-attachments/assets/af506189-9045-4f26-9c2a-0aeec7e53da8"><img src="https://github.com/user-attachments/assets/af506189-9045-4f26-9c2a-0aeec7e53da8" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/1fe2b4c7-249c-4c36-ba83-47463c88bf25"><img src="https://github.com/user-attachments/assets/1fe2b4c7-249c-4c36-ba83-47463c88bf25" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/f607e4b9-5af3-4998-b313-84e81daff7fe"><img src="https://github.com/user-attachments/assets/f607e4b9-5af3-4998-b313-84e81daff7fe" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/b068fb2a-078a-402e-88c9-fa8162b06415"><img src="https://github.com/user-attachments/assets/b068fb2a-078a-402e-88c9-fa8162b06415" width="24%"></a>
 
 #### Zoom with volume keys
 
