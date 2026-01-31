@@ -15,7 +15,7 @@ The routing settings contain all of the "rules" Cruiser uses to calculate a rout
 With the **BRouter (offline)** routing engine, a powerful set of options is available to tailor your routing preferences. For now, only the options for this routing engine are explained here (the others may follow).
 
 > [!NOTE]
-> In order to see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in **[ Main ] > [ “Settings” ] > [ “Application” ]**!
+> To see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in **[ Main ] > [ “Settings” ] > [ “Application” ]**!
 
 ## BRouter (offline) - Routing engine
 
