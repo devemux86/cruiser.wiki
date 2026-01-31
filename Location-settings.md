@@ -26,8 +26,8 @@ When activated, your current location is set to be at the arrow tip in the locat
 
 ### Location orientation
 
-* **Movement direction** - ???
-* **Compass direction** - ???
+* **Movement direction** - the location arrow gets its orientation by the movement direction or
+* **Compass direction** - by compass direction
 
 ### Location service
 
