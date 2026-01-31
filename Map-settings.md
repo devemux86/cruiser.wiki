@@ -70,7 +70,7 @@ When activated, the map is displayed with increased contrast colors.
 #### Group icons on the map (zoom)
 
 When activated, icons (POI, ...) which are located close together are displayed in groups to not clutter the map view.
-* _Possible range: **off; 8-20**_
+* _Possible range: **Off; 8-20**_
 
 <br />
 
