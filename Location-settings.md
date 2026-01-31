@@ -1,8 +1,8 @@
 The location settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Location” ]**.
 
-<a href="https://github.com/user-attachments/assets/ead6ea18-a289-4218-9c32-b05b22705cdc"><img src="https://github.com/user-attachments/assets/ead6ea18-a289-4218-9c32-b05b22705cdc" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861"><img src="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/3d63da8b-d1ec-4bee-991f-910ffea3f95d"><img src="https://github.com/user-attachments/assets/3d63da8b-d1ec-4bee-991f-910ffea3f95d" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/ead6ea18-a289-4218-9c32-b05b22705cdc"><img src="https://github.com/user-attachments/assets/ead6ea18-a289-4218-9c32-b05b22705cdc" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861"><img src="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/3d63da8b-d1ec-4bee-991f-910ffea3f95d"><img src="https://github.com/user-attachments/assets/3d63da8b-d1ec-4bee-991f-910ffea3f95d" width="23%"></a>
 
 #### Animated location 
 
@@ -21,8 +21,8 @@ A Kalman filter is an algorithm to calculate a stable, continuous position and m
 
 When activated, your current location is set to be at the arrow tip in the location indiator [1] during navigation. This allows to have a bit more visibility in front of the arrow, especially at very high zoom levels. If deactivated, your location is set to be in the center of the arrow in the location indicator [2].
 
-<a href="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a"><img src="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50"><img src="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a"><img src="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50"><img src="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50" width="23%"></a>
 
 #### Location orientation
 
@@ -39,8 +39,8 @@ You can switch between different location service providers and see which one wo
 
 ### Appearance
 
-<a href="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c"><img src="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973"><img src="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c"><img src="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973"><img src="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973" width="23%"></a>
 
 #### Location color
 
@@ -62,8 +62,8 @@ Defines the look of the location indicator. Available options are:
 
 ### Advanced
 
-<a href="https://github.com/user-attachments/assets/1ddbf9bd-4249-4aa0-8f4b-277986f9c3d7"><img src="https://github.com/user-attachments/assets/1ddbf9bd-4249-4aa0-8f4b-277986f9c3d7" width="24%"></a>
-<a href="https://github.com/user-attachments/assets/94898bc2-288c-4310-a488-ea99a395ac8a"><img src="https://github.com/user-attachments/assets/94898bc2-288c-4310-a488-ea99a395ac8a" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/1ddbf9bd-4249-4aa0-8f4b-277986f9c3d7"><img src="https://github.com/user-attachments/assets/1ddbf9bd-4249-4aa0-8f4b-277986f9c3d7" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/94898bc2-288c-4310-a488-ea99a395ac8a"><img src="https://github.com/user-attachments/assets/94898bc2-288c-4310-a488-ea99a395ac8a" width="23%"></a>
 
 #### Auto center map view
 
