@@ -35,6 +35,8 @@ You can switch between different location service providers and see which one wo
 * _"**Android**"_ - directly uses the GPS sensor
 * _"**Google**"_ - is advertised to combine signals, maximize accuracy and reduce battery usage
 
+<br />
+
 ### Appearance
 
 <a href="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c"><img src="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c" width="24%"></a>
@@ -55,6 +57,8 @@ Defines the look of the location indicator. Available options are:
 * _"**Default**"_ - fixed circle diameter
 * _"**Accuracy**"_ - variable circle diameter depending on GPS signal accuracy
 * _"**Off**"_ - no circle at all
+
+<br />
 
 ### Advanced
 
