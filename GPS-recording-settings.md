@@ -62,5 +62,5 @@ Defines which GPS signals are recorded. When set to a low(er) value, only very a
 
 #### Minimum speed
 
-Defines the min. speed where GPS signals start being recorded.
+Defines the min. speed where GPS signals are being recorded.
 * _Possible range: **off; 0-10 km/h**_
