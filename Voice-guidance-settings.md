@@ -21,7 +21,7 @@ This setting defines the language used for voice guidance. When set to "Applicat
 
 Defines the volume at which the instructions are played back.
 * _"**System**"_ - the device volume is used
-* _"**0-100 %**"_ - specific volume level for Cruiser; 10 % increments
+* _"**0-100 %**"_ - specific volume level for Cruiser
 
 #### Voice guidance output
 
