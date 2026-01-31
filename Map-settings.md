@@ -28,10 +28,7 @@ The "Map orientation" setting determines how the map is oriented during navigati
 <a href="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c"><img src="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c" width="24%"></a>
 <a href="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2"><img src="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2" width="24%"></a>
 
-* **Hillshading** - defines if and where hillshading data should be displayed
-  * “Navigation” - when navigation is active
-  * “Follow location” - in follow mode, when no navigation is active but your location is tracked
-  * “Browse map” - when planning or just when browsing the map
+* **Hillshading** - (de-)activate hillshading
 * **Hillshading magnitude** - defines the intensity of the hillshading; _possible range 0-255_
 * **3D buildings** - defines if and how 3D buildings should be displayed
   * “Normal”
