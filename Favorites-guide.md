@@ -57,11 +57,11 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
    * Approximate **distance** of the created round trip; _possible range **5-300 km**_
    * The number of **points** which should be taken into account for generating the round trip; _possible range **5-10**_
    * Approximate **compass direction** in which you want to go (optional); if unchecked, BRouter (offline) uses a totally random direction for each round trip calculation
-1. When done, **tap the checkmark** icon to make Cruiser start calculating the round trip.
-1. After the calculation is finished, Cruiser shows the generated round trip on the screen. If you want a **new round trip** to be generated with the **same settings**, **tap the recalculation button** [4] and wait for another round trip to be displayed.
-1. If you want to **adjust the round trip settings**, **long-press** either the route line or the favorite icon and select **"Round trip"** [2] to open the round trip menu again.
+1. When done, tap the **checkmark** icon to make Cruiser start calculating the round trip.
+1. After the calculation is finished, Cruiser shows the generated round trip on the screen. If you want a **new round trip** to be generated with the **same settings**, tap the **recalculation button** [4] and wait for another round trip to be displayed.
+1. If you want to **adjust the round trip settings**, **long-press** either the route line or the favorite icon and select **"Round trip"** [2] again to open the round trip menu.
 1. If you are satisfied with the generated round trip you can either
-   * **Tap the navigation button** to immediately start the navigation (or **long-press** it to **simulate** the route first)
+   * Tap the **navigation button** to immediately start the navigation (or **long-press** it to **simulate** the route first)
    * **Edit the round trip** like you would do for a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional way points, reverse the route, etc.)
    * **Save** it to "[[My collection|My collection menu]]" for later usage
 
