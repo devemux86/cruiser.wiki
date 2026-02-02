@@ -11,7 +11,7 @@ You have now a few different ways to do so…
 ### Select the favorite using the search function
 
 <a href="https://github.com/user-attachments/assets/10a8c7cd-e20f-4d27-82b1-262eaecc8597"><img src="https://github.com/user-attachments/assets/10a8c7cd-e20f-4d27-82b1-262eaecc8597" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/09c9757d-dc25-44d9-b268-8fe9c4460dbb"><img src="https://github.com/user-attachments/assets/09c9757d-dc25-44d9-b268-8fe9c4460dbb" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/e1822b3b-e5e4-4ca6-977a-7676eed79cd2"><img src="https://github.com/user-attachments/assets/e1822b3b-e5e4-4ca6-977a-7676eed79cd2" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/12c9c66a-7130-4768-ae30-9127320b1dc0"><img src="https://github.com/user-attachments/assets/12c9c66a-7130-4768-ae30-9127320b1dc0" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/d5923587-7c34-4fe9-9d2f-3a63988038e7"><img src="https://github.com/user-attachments/assets/d5923587-7c34-4fe9-9d2f-3a63988038e7" width="23%"></a>
 
