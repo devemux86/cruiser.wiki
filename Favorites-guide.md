@@ -12,7 +12,7 @@ You have now a few different ways to do so…
 
 <a href="https://github.com/user-attachments/assets/10a8c7cd-e20f-4d27-82b1-262eaecc8597"><img src="https://github.com/user-attachments/assets/10a8c7cd-e20f-4d27-82b1-262eaecc8597" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/e1822b3b-e5e4-4ca6-977a-7676eed79cd2"><img src="https://github.com/user-attachments/assets/e1822b3b-e5e4-4ca6-977a-7676eed79cd2" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/12c9c66a-7130-4768-ae30-9127320b1dc0"><img src="https://github.com/user-attachments/assets/12c9c66a-7130-4768-ae30-9127320b1dc0" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/f7a4aa60-083e-4854-92d6-ba43be52eb21"><img src="https://github.com/user-attachments/assets/f7a4aa60-083e-4854-92d6-ba43be52eb21" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/d5923587-7c34-4fe9-9d2f-3a63988038e7"><img src="https://github.com/user-attachments/assets/d5923587-7c34-4fe9-9d2f-3a63988038e7" width="23%"></a>
 
 1. Tap the **search button** on Cruiser's main screen [1] to open the (offline) search function.
@@ -26,7 +26,7 @@ You have now a few different ways to do so…
 <a href="https://github.com/user-attachments/assets/1c44a33e-4a0e-4eff-9fea-b62bc522f040"><img src="https://github.com/user-attachments/assets/1c44a33e-4a0e-4eff-9fea-b62bc522f040" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/04a57770-eb57-4ba1-9bb4-eabdc1fa6294"><img src="https://github.com/user-attachments/assets/04a57770-eb57-4ba1-9bb4-eabdc1fa6294" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/f0f58fa4-cc74-487e-a37d-16ebac207ba8"><img src="https://github.com/user-attachments/assets/f0f58fa4-cc74-487e-a37d-16ebac207ba8" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/140f7f0b-6ac8-4fb2-8d82-e7910f2632f0"><img src="https://github.com/user-attachments/assets/140f7f0b-6ac8-4fb2-8d82-e7910f2632f0" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/f7a4aa60-083e-4854-92d6-ba43be52eb21"><img src="https://github.com/user-attachments/assets/f7a4aa60-083e-4854-92d6-ba43be52eb21" width="23%"></a>
 
 1. Open **[ Main ] > “My collection”** [1].
 1. Select **“Favorites”** [2] and open the favorites list which contains the wanted favorite.
