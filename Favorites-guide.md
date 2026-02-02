@@ -1,8 +1,3 @@
-> [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the attached images are no longer used in the current version of the Cruiser app. The described functions itself are not affected by the new menus.
-
-***
-
 The base functionality of handling all types of favorites in Cruiser is explained on the [[My collection menu]] page.
 
 As there are quite some interesting things you can do after favorites are added to Cruiser, let's have a look at some example usages or best-practices…
@@ -46,6 +41,11 @@ Of course it is also possible to simply
 1. **Long-press** on any favorite shown on the map to open its context menu.
 1. Select **“Set end”** from that context menu to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (or **long-press it** to **simulate** the route first).
+
+> [!IMPORTANT]
+> The large panel/tile buttons on the app screens as shown in the following images are no longer used in the current version of the Cruiser app. However, the functions are still available and work as explained here.
+
+***
 
 ## Start a round trip calculation from/to a favorite
 
