@@ -21,7 +21,7 @@ You have now a few different ways to do so…
 <a href="https://github.com/user-attachments/assets/d5923587-7c34-4fe9-9d2f-3a63988038e7"><img src="https://github.com/user-attachments/assets/d5923587-7c34-4fe9-9d2f-3a63988038e7" width="23%"></a>
 
 1. Click the **search button** on Cruiser's main screen [1] to open the (offline) search function.
-1. Start typing “Oilers” in the **search field** [2]; Cruiser starts searching and displays the search results.
+1. Start typing the favorite's name - e.g. “Oilers” in our example - in the **search field** [2]; Cruiser starts searching and displays the search results.
 1. Click the “**three dots menu**” next to the found favorite [3]; Cruiser selects the favorite and opens its context menu.
 1. Select **[ “Set end” ]** from that context menu [4] to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. If you want to start navigating the route, just tap the **navigation button** [5] to immediately start the navigation (or **long-press it** to have the possibility to **simulate** the route first).
