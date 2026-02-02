@@ -45,7 +45,7 @@ Of course it is also possible to simply
 ***
 
 > [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the following images are no longer used in the current version of the Cruiser app. However, the functions are still present and work as explained here; only the screenshots need to be updated.
+> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and work as explained here; only the screenshots need to be updated.
 
 ***
 
