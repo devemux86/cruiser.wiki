@@ -41,8 +41,8 @@ You have now a few different ways to do so…
 <a href="https://github.com/user-attachments/assets/f0f58fa4-cc74-487e-a37d-16ebac207ba8"><img src="https://github.com/user-attachments/assets/f0f58fa4-cc74-487e-a37d-16ebac207ba8" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/140f7f0b-6ac8-4fb2-8d82-e7910f2632f0"><img src="https://github.com/user-attachments/assets/140f7f0b-6ac8-4fb2-8d82-e7910f2632f0" width="23%"></a>
 
-1. Select **[ Main ] > “My collection”** [1].
-1. Select **“Favorites”**[2] and open the favorites list which contains the wanted favorite.
+1. Open **[ Main ] > “My collection”** [1].
+1. Select **“Favorites”** [2] and open the favorites list which contains the wanted favorite.
 1. Simply **swipe-right** [3] on the wanted favorite's name (or **long-press** its name and **tap “Select on map”**); Cruiser selects the favorite and opens its context menu.
 1. Select **[ “Set end” ]** [4] to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
