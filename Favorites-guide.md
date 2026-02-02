@@ -65,15 +65,6 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
    * **Edit the round trip** like you would do for a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional way points, reverse the route, etc.)
    * **Save** it to "[[My collection|My collection menu]]" for later usage
 
-<!--
-***
-
-> [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
-
-***
--->
-
 ## Use/share a favorite's coordinates
 
 Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carinthia), Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
@@ -85,8 +76,7 @@ Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carint
 1. **Long-press** on a favorite icon shown on the map [1] to open its context menu.
 1. Select **“Coordinates”** [2] to copy the favorite's coordinates (latitude, longitude) to the clipboard.
 1. A toast message informs about the **copied information** [3].
-
-You can now **send** the coordinates of the restaurant to the person in any way you like (WhatsApp, e-mail, …) and later enjoy dinner together. 
+1. You can now **send** the coordinates of the restaurant to the person in any way you like (WhatsApp, e-mail, …) and later enjoy dinner together. 
 
 ## Save a "WOW-spot" favorite
 
