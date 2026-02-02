@@ -42,21 +42,14 @@ Of course it is also possible to simply
 1. Select **“Set end”** from that context menu to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (or **long-press it** to **simulate** the route first).
 
-***
-
-> [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
-
-***
-
 ## Start a round trip calculation from/to a favorite
 
 Starting from version 5.3.0, Cruiser offers an option to generate round trips using the built-in BRouter (offline) engine. To create such a round trip from/to a favorite, follow the next steps.
 
-<a href="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed"><img src="https://github.com/user-attachments/assets/47ff4e6c-456f-4347-ae84-100d29f9d9ed" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668"><img src="https://github.com/user-attachments/assets/72fc2775-ea1d-4575-9e50-99022f544668" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/591f526c-25fa-4a40-8268-f7d375182c8c"><img src="https://github.com/user-attachments/assets/591f526c-25fa-4a40-8268-f7d375182c8c" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca"><img src="https://github.com/user-attachments/assets/5ef028a0-35b7-406d-a1b4-e6c34ef303ca" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/50254dd8-84ab-4855-aaed-708ea985db75"><img src="https://github.com/user-attachments/assets/50254dd8-84ab-4855-aaed-708ea985db75" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/202b607a-0ced-45ee-9938-6f06e71baba0"><img src="https://github.com/user-attachments/assets/202b607a-0ced-45ee-9938-6f06e71baba0" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/b6d2ec39-0e21-4d0b-9e35-6f7b8500772e"><img src="https://github.com/user-attachments/assets/b6d2ec39-0e21-4d0b-9e35-6f7b8500772e" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/23ac632d-c352-4956-8000-4137fa0d3c47"><img src="https://github.com/user-attachments/assets/23ac632d-c352-4956-8000-4137fa0d3c47" width="23%"></a>
 
 1. **Long-press** on a favorite shown on the map [1] to open its context menu.
 1. Click on the **[ “Round trip” ]** tile [2] to open the round trip menu with its different options.
@@ -71,6 +64,13 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
    * **Tap the navigation button** to immediately start the navigation (or **long-press** it to have the possibility to **simulate** the route first)
    * **Edit the round trip** like a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional shaping points, reverse the route, etc.)
    * **Save** it to "[[My collection|My collection menu]]" for later usage
+
+***
+
+> [!IMPORTANT]
+> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
+
+***
 
 ## Use/share a favorite's coordinates
 
