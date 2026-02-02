@@ -83,8 +83,8 @@ Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carint
 <a href="https://github.com/user-attachments/assets/ab9bae0a-acf4-456b-afb8-4404d7434afa"><img src="https://github.com/user-attachments/assets/ab9bae0a-acf4-456b-afb8-4404d7434afa" width="23%"></a>
 
 1. **Long-press** on a favorite icon shown on the map [1] to open its context menu.
-1. Select **“Coordinates”** [2] to copy the favorite's coordinates to the clipboard.
-1. A toast message informs about the copied information [3].
+1. Select **“Coordinates”** [2] to copy the favorite's coordinates (latitude, longitude) to the clipboard.
+1. A toast message informs about the **copied information** [3].
 
 You can now **send** the coordinates of the restaurant to the person in any way you like (WhatsApp, e-mail, …) and later enjoy dinner together. 
 
