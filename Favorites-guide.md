@@ -42,8 +42,10 @@ Of course it is also possible to simply
 1. Select **“Set end”** from that context menu to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (or **long-press it** to **simulate** the route first).
 
+***
+
 > [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the following images are no longer used in the current version of the Cruiser app. However, the functions are still available and work as explained here.
+> The large panel/tile buttons on the app screens as shown in the following images are no longer used in the current version of the Cruiser app. However, the functions are still present and work as explained here; only the screenshots need to be updated.
 
 ***
 
