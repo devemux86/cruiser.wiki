@@ -52,7 +52,7 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
 <a href="https://github.com/user-attachments/assets/23ac632d-c352-4956-8000-4137fa0d3c47"><img src="https://github.com/user-attachments/assets/23ac632d-c352-4956-8000-4137fa0d3c47" width="23%"></a>
 
 1. **Long-press** on a favorite shown on the map [1] to open its context menu.
-1. Click on **“Round trip”** [2] to open the round trip menu with its different options.
+1. Select **“Round trip”** [2] to open the round trip menu with its different options.
 1. Adjust the desired **settings** [3] for the round trip generation, which are:
    * Approximate **distance** of the created round trip; _possible range **5-300 km**_
    * The number of **points** which should be taken into account for generating the round trip; _possible range **5-10**_
