@@ -23,9 +23,9 @@ You have now a few different ways to do so…
 
 ### Select the favorite from the "My collection" menu
 
-<a href="https://github.com/user-attachments/assets/1c44a33e-4a0e-4eff-9fea-b62bc522f040"><img src="https://github.com/user-attachments/assets/1c44a33e-4a0e-4eff-9fea-b62bc522f040" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/04a57770-eb57-4ba1-9bb4-eabdc1fa6294"><img src="https://github.com/user-attachments/assets/04a57770-eb57-4ba1-9bb4-eabdc1fa6294" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/f0f58fa4-cc74-487e-a37d-16ebac207ba8"><img src="https://github.com/user-attachments/assets/f0f58fa4-cc74-487e-a37d-16ebac207ba8" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/9c5f9513-c51b-4b4b-8cc6-f0056f2bde5c"><img src="https://github.com/user-attachments/assets/9c5f9513-c51b-4b4b-8cc6-f0056f2bde5c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/927b904f-c1ef-4334-8ca5-74391fd762c9"><img src="https://github.com/user-attachments/assets/927b904f-c1ef-4334-8ca5-74391fd762c9" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/aabcb486-615e-4653-a1e5-1c4b36438791"><img src="https://github.com/user-attachments/assets/aabcb486-615e-4653-a1e5-1c4b36438791" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/f7a4aa60-083e-4854-92d6-ba43be52eb21"><img src="https://github.com/user-attachments/assets/f7a4aa60-083e-4854-92d6-ba43be52eb21" width="23%"></a>
 
 1. Open **[ Main ] > “My collection”** [1].
