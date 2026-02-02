@@ -28,15 +28,23 @@ You have now a few different ways to do so…
 
 ### Select the favorite from the "My collection" menu
 
+<!--
 <a href="https://github.com/user-attachments/assets/409a5395-2ffa-4d60-a729-7b6668a6002b"><img src="https://github.com/user-attachments/assets/409a5395-2ffa-4d60-a729-7b6668a6002b" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/9f4268dc-c828-4c3e-b899-207aaee5fd65"><img src="https://github.com/user-attachments/assets/9f4268dc-c828-4c3e-b899-207aaee5fd65" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/13562c67-b2ac-4160-9d4e-0c61df2d22db"><img src="https://github.com/user-attachments/assets/13562c67-b2ac-4160-9d4e-0c61df2d22db" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36"><img src="https://github.com/user-attachments/assets/7f395ecc-22ca-47b5-a31a-c5422c6cbc36" width="23%"></a>
+-->
 
-1. Click on the **[ Main ] > [ “My collection” ]** tile [1].
-1. Select the **[ “Favorites” ]** tile [2] and open the favorites list which contains the wanted favorite.
+
+<a href="https://github.com/user-attachments/assets/1c44a33e-4a0e-4eff-9fea-b62bc522f040"><img src="https://github.com/user-attachments/assets/1c44a33e-4a0e-4eff-9fea-b62bc522f040" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/04a57770-eb57-4ba1-9bb4-eabdc1fa6294"><img src="https://github.com/user-attachments/assets/04a57770-eb57-4ba1-9bb4-eabdc1fa6294" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/f0f58fa4-cc74-487e-a37d-16ebac207ba8"><img src="https://github.com/user-attachments/assets/f0f58fa4-cc74-487e-a37d-16ebac207ba8" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/140f7f0b-6ac8-4fb2-8d82-e7910f2632f0"><img src="https://github.com/user-attachments/assets/140f7f0b-6ac8-4fb2-8d82-e7910f2632f0" width="23%"></a>
+
+1. Select **[ Main ] > “My collection”** [1].
+1. Select **“Favorites”**[2] and open the favorites list which contains the wanted favorite.
 1. Simply **swipe-right** [3] on the wanted favorite's name (or **long-press** its name and **tap “Select on map”**); Cruiser selects the favorite and opens its context menu.
-1. Click on the **[ “Set end” ]** tile [4] to make Cruiser start calculating a route from your current location to the favorite.
+1. Select **[ “Set end” ]** [4] to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (**or long-press it** to have the possibility to **simulate** the route first).
 
 ### Select the favorite directly from the map
