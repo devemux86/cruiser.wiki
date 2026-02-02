@@ -52,17 +52,17 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
 <a href="https://github.com/user-attachments/assets/23ac632d-c352-4956-8000-4137fa0d3c47"><img src="https://github.com/user-attachments/assets/23ac632d-c352-4956-8000-4137fa0d3c47" width="23%"></a>
 
 1. **Long-press** on a favorite shown on the map [1] to open its context menu.
-1. Click on the **[ “Round trip” ]** tile [2] to open the round trip menu with its different options.
-1. Adjust the desired **settings** for the round trip generation, which are:
-   * Approximate **distance** of the created round trip [3]; possible range 5-300 km
-   * The number of **points** which should be taken into account for generating the round trip [4]; possible range 5-10
-   * Approximate **compass direction** in which you want to go [5] (optional); if unchecked, BRouter uses a totally random direction for each round trip calculation
+1. Click on **“Round trip”** [2] to open the round trip menu with its different options.
+1. Adjust the desired **settings** [3] for the round trip generation, which are:
+   * Approximate **distance** of the created round trip; _possible range **5-300 km**_
+   * The number of **points** which should be taken into account for generating the round trip; _possible range **5-10**_
+   * Approximate **compass direction** in which you want to go (optional); if unchecked, BRouter (offline) uses a totally random direction for each round trip calculation
 1. When done, **tap the checkmark** icon to make Cruiser start calculating the round trip.
-1. After the calculation is finished, Cruiser shows the generated round trip on the screen. If you want a **new round trip** to be generated with the **same settings**, **tap the recalculation button** [6] and wait for another round trip to be displayed.
-1. If you want to **adjust the round trip settings**, **long-press** either the route line or the favorite icon and select the **[ "Round trip" ]** tile [2] to open the round trip menu with its different options again.
+1. After the calculation is finished, Cruiser shows the generated round trip on the screen. If you want a **new round trip** to be generated with the **same settings**, **tap the recalculation button** [4] and wait for another round trip to be displayed.
+1. If you want to **adjust the round trip settings**, **long-press** either the route line or the favorite icon and select **"Round trip"** [2] to open the round trip menu again.
 1. If you are satisfied with the generated round trip you can either
-   * **Tap the navigation button** to immediately start the navigation (or **long-press** it to have the possibility to **simulate** the route first)
-   * **Edit the round trip** like a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional shaping points, reverse the route, etc.)
+   * **Tap the navigation button** to immediately start the navigation (or **long-press** it to **simulate** the route first)
+   * **Edit the round trip** like you would do for a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional way points, reverse the route, etc.)
    * **Save** it to "[[My collection|My collection menu]]" for later usage
 
 ***
