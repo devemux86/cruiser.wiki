@@ -65,28 +65,28 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
    * **Edit the round trip** like you would do for a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional way points, reverse the route, etc.)
    * **Save** it to "[[My collection|My collection menu]]" for later usage
 
+<!--
 ***
 
 > [!IMPORTANT]
 > The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
 
 ***
+-->
 
 ## Use/share a favorite's coordinates
 
 Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carinthia), Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
 
-<a href="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b"><img src="https://github.com/user-attachments/assets/0059dd40-57f1-412a-aa0f-22c4977a110b" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/7312e4ff-658d-4054-a091-3aef21446953"><img src="https://github.com/user-attachments/assets/7312e4ff-658d-4054-a091-3aef21446953" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/9f1afd77-5958-45b3-b6b2-3db9df207f97"><img src="https://github.com/user-attachments/assets/9f1afd77-5958-45b3-b6b2-3db9df207f97" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0"><img src="https://github.com/user-attachments/assets/9fbdf688-f6bf-4ab9-b9f5-1765f00596b0" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/a12e23ce-13e9-4eb8-87f8-274a93056e42"><img src="https://github.com/user-attachments/assets/a12e23ce-13e9-4eb8-87f8-274a93056e42" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/81c9c9de-b07b-4844-bcf4-47780ea96b76"><img src="https://github.com/user-attachments/assets/81c9c9de-b07b-4844-bcf4-47780ea96b76" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/ab9bae0a-acf4-456b-afb8-4404d7434afa"><img src="https://github.com/user-attachments/assets/ab9bae0a-acf4-456b-afb8-4404d7434afa" width="23%"></a>
 
-1. **Long-press** on a favorite shown on the map [1] to open its context menu.
-1. Click on the **[ “More …” ]** tile twice [2] > [3] until the share menu with its different options is opened.
-1. Click on the **[ “Coordinates” ]** tile [4] to copy the favorite's coordinates to the clipboard.
-1. A toast message informs about the copied information [5].
+1. **Long-press** on a favorite icon shown on the map [1] to open its context menu.
+1. Select **“Coordinates”** [2] to copy the favorite's coordinates to the clipboard.
+1. A toast message informs about the copied information [3].
 
-You can now send the coordinates of the restaurant to the person in any way you like (e-mail, messenger service, …) and later enjoy dinner together. 
+You can now **send** the coordinates of the restaurant to the person in any way you like (WhatsApp, e-mail, …) and later enjoy dinner together. 
 
 ## Save a "WOW-spot" favorite
 
