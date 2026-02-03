@@ -116,8 +116,8 @@ If you want to see the details of a certain point of the route with the route di
 ### Appearance
 
 <a href="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481"><img src="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382"><img src="https://github.com/user-attachments/assets/63299a51-b58d-4617-9b2f-3445006d7382" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d"><img src="https://github.com/user-attachments/assets/becc11b3-fc45-462c-9b33-168e5deef06d" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/91d9539c-d869-4d77-85c5-b804da42e34d"><img src="https://github.com/user-attachments/assets/91d9539c-d869-4d77-85c5-b804da42e34d" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/5124f602-9437-40e7-abcb-16697ee64c15"><img src="https://github.com/user-attachments/assets/5124f602-9437-40e7-abcb-16697ee64c15" width="23%"></a>
 
 > [!NOTE]
 > Work in progress...
