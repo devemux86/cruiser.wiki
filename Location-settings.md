@@ -21,8 +21,8 @@ A Kalman filter is an algorithm to calculate a stable, continuous position and m
 
 When activated, your current location is set to be at the arrow tip in the location indiator [1] during navigation. This allows to have a bit more visibility in front of the arrow, especially at very high zoom levels. If deactivated, your location is set to be in the center of the arrow in the location indicator [2].
 
-<a href="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a"><img src="https://github.com/user-attachments/assets/495df36f-a2d0-4b46-a44c-f34d9c82cf8a" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50"><img src="https://github.com/user-attachments/assets/120f8035-9d5c-47d8-8fb7-614484a67e50" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/5d72731b-efe3-46ce-b7ff-3558c3a30371"><img src="https://github.com/user-attachments/assets/5d72731b-efe3-46ce-b7ff-3558c3a30371" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/c8cdc828-39c7-45aa-ac1a-d791e35a147a"><img src="https://github.com/user-attachments/assets/c8cdc828-39c7-45aa-ac1a-d791e35a147a" width="23%"></a>
 
 #### Location orientation
 
