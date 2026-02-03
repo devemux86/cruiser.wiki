@@ -51,8 +51,8 @@ During navigation, you'll see the information panels depending on the used routi
 #### BRouter (offline) profiles - Curvy route
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6"><img src="https://github.com/user-attachments/assets/0b051fba-827d-4bc8-9ecd-82898bbd47c6" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/2d2ac68b-f8e4-4fa0-a483-ca1e9d0d183e"><img src="https://github.com/user-attachments/assets/2d2ac68b-f8e4-4fa0-a483-ca1e9d0d183e" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c"><img src="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/6569c4a5-4cc2-48ab-8d93-6f166d10d87b"><img src="https://github.com/user-attachments/assets/6569c4a5-4cc2-48ab-8d93-6f166d10d87b" width="23%"></a>
 
 Here in this Wiki we're dealing with the "Curvy route" profile as an example, which was - as you can see in the screenshots above - setup with a strong avoidance of motorways and trunk roads, with other roads having varying degrees of "avoid" level.
 
