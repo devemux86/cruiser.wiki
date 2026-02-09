@@ -77,7 +77,7 @@ A similar “**three dots menu**” is available next to each single favorite it
 * _**Delete**_
 
 > [!NOTE]
-> Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options. The orange arrow in above screenshot [4] should indicate this.
+> Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
 
 ***
 
