@@ -3,7 +3,7 @@
 
 ***
 
-Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > “My collection”** menu.
+Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > “[ My collection ]”** menu.
 
 The “My collection” menu contains four tiles, the first of which allows you to directly add a new favorite (POI). The remaining three tiles take you to the three main sections:
 * Favorites
@@ -12,7 +12,7 @@ The “My collection” menu contains four tiles, the first of which allows you 
 
 ## Add favorite
 
-After selecting **“Add favorite”** [1], a crosshair centered on the currently visible map section is displayed [2] which allows you to select the exact location of the new favorite to be added.
+After selecting **“[ Add favorite ]”** [1], a crosshair centered on the currently visible map section is displayed [2] which allows you to select the exact location of the new favorite to be added.
 
 <a href="https://github.com/user-attachments/assets/1c25084d-8269-4a93-a060-c8cefc3784af"><img src="https://github.com/user-attachments/assets/1c25084d-8269-4a93-a060-c8cefc3784af" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/0edad4b9-e199-4ab5-8903-a3dd8c46e5c5"><img src="https://github.com/user-attachments/assets/0edad4b9-e199-4ab5-8903-a3dd8c46e5c5" width="23%"></a>
