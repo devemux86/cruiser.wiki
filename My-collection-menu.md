@@ -97,10 +97,12 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 * _**Edit**_
 * _**Color**_ - allows you to define a color for all routes in that group
 * _**Show on map**_ - when active, all routes of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
-* _**Save planned route**_ - when a route is currently planned and loaded/shown on the screen, selecting this menu item saves this planned route to the selected group
+* _**Save planned route <sup>1</sup>**_ - only shown when a route is currently planned and loaded/shown on the screen; selecting this option saves the currently loaded route to the selected group
+* _**Sort**_ - with options to sort by name from A-Z or Z-A
+* _**Import**_ - initiates the import process to add new routes to the selected folder; *.gpx, *.gpz, *.geojson, *.json, *.kurviger, *.kml, *.kmz and *.zip are supported formats
+* _**Export**_ - allows you to export your routes to your phone storage; *.gpx, *.json, *.kurviger and *.csv are supported formats; you are asked whether you want to export only the items of the selected group or of all groups
+* _**Share**_ - allows you to share your routes; you are asked whether you want to share only the items of the selected group or of all groups
 * _**Delete**_
-* _**Import**_ - initiates the import process to add new routes to “My collection” (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)
-* _**Export / Share**_ - allows you to export your routes to your phone storage or share them by e.g. mail
 
 ### Route lists
 
