@@ -120,6 +120,9 @@ A similar “**three dots menu**” is available next to each single route item 
 * _**Share**_ - allows you to share the selected route item(s)
 * _**Delete**_
 
+> [!NOTE]
+> Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
+
 ***
 
 > [!IMPORTANT]
