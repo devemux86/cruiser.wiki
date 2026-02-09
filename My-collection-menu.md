@@ -30,9 +30,9 @@ By doing this, your current location is directly saved - with date & time as its
 
 ## Favorites
 
-Favorites can be organised in any number of groups, whereby “Default” as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
-
 By tapping **[ “Favorites” ]** [1] your collection of favorites (POI) is opened.
+
+Favorites can be organised in any number of groups, whereby “Default” as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
 
 <a href="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051"><img src="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/7fe8bd97-3927-4354-aa9c-d38dd757a2b3"><img src="https://github.com/user-attachments/assets/7fe8bd97-3927-4354-aa9c-d38dd757a2b3" width="23%"></a>
@@ -79,13 +79,6 @@ A similar “**three dots menu**” is available next to each single favorite it
 > [!NOTE]
 > Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
 
-***
-
-> [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
-
-***
-
 ## Routes
 
 Selecting **[ “Routes” ]** [1] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
@@ -93,7 +86,7 @@ Selecting **[ “Routes” ]** [1] brings you to all routes stored in your colle
 <a href="https://github.com/user-attachments/assets/d1771627-76af-4647-98cd-f0c28ae918b8"><img src="https://github.com/user-attachments/assets/d1771627-76af-4647-98cd-f0c28ae918b8" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/385ffea7-35a7-46c4-b946-c9d3f724ca30"><img src="https://github.com/user-attachments/assets/385ffea7-35a7-46c4-b946-c9d3f724ca30" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/20de53aa-4f3f-4afa-b538-538a85331d01"><img src="https://github.com/user-attachments/assets/20de53aa-4f3f-4afa-b538-538a85331d01" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/b41eae91-380e-49c0-8a9c-67fa638e5794"><img src="https://github.com/user-attachments/assets/b41eae91-380e-49c0-8a9c-67fa638e5794" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/c2b713db-a9bc-4ae0-a23e-c59cda11046b"><img src="https://github.com/user-attachments/assets/c2b713db-a9bc-4ae0-a23e-c59cda11046b" width="23%"></a>
 
 ### Route groups
 
@@ -123,6 +116,14 @@ A similar “**three dots menu**” is available next to each single route item 
 * _**Sort**_
 * _**Select all / Deselect all**_ - allows you to (de)select all items within the list for multi-item-actions
 * _**Export / Share**_ - allows you to export the selected route(s) to your phone storage or share it by e.g. mail
+
+***
+
+> [!IMPORTANT]
+> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
+
+***
+
 
 ## Tracks
 
