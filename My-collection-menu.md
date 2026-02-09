@@ -67,7 +67,7 @@ A similar “**three dots menu**” is available next to each single favorite it
 * _**Color**_ - allows you to define a color for that ^^ icon
 * _**Center on map**_ - moves the map and places the favorite in the center of the screen of your device
 * _**Select on map**_ - selects the favorite on the map and allows to involve it in certain navigation steps (e.g. set as destination, define as shaping point, extend existing route to it etc.)
-* _**Change group**_ - allows to move the favorite to a different (existing) favorites group
+* _**Change group**_ - allows you to move the selected favorite item(s) to a different (existing!) favorites group
 * _**Sort**_- with options to either sort by name from A-Z or Z-A or by distance (to you current location)
 * _**Select all / Deselect all**_ - allows you to (de)select all items within the group for multi-item-actions
 * _**Export**_ - allows you to export the selected favorite item(s) to your phone storage in *.gpx format
