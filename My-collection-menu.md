@@ -30,9 +30,9 @@ By doing this, your current location is directly saved - with date & time as its
 
 ## Favorites
 
-By tapping **[ “Favorites” ]** [1] your collection of favorites (POI) is opened.
-
 Favorites can be organised in any number of groups, whereby “Default” as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
+
+By tapping **[ “Favorites” ]** [1] your collection of favorites (POI) is opened.
 
 <a href="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051"><img src="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/7fe8bd97-3927-4354-aa9c-d38dd757a2b3"><img src="https://github.com/user-attachments/assets/7fe8bd97-3927-4354-aa9c-d38dd757a2b3" width="23%"></a>
@@ -41,18 +41,23 @@ Favorites can be organised in any number of groups, whereby “Default” as wel
 
 ### Favorite groups
 
-By clicking the “**three dots menu**” next to a group [8] (or by **long-pressing its name**) you are offered a context menu with options to manage your favorites collection [9], most of which are self-explanatory:
-* New group
-* Edit
-* Icon - _allows you to define an icon, which later is shown on the map for all favorites of that group_
-* Color - _allows you to define a color for that ^^ icon_
-* Show on map - _when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set_
-* Use in navigation - _when active, the favorites of that group can be used during navigation and announced as “nearby favorites”_
-* Delete - _note: the very first group of your list as well as the "No-go areas" group can't be deleted!_
-* Import - _starts the import process to add new favorites to “My collection” (*.gpx, *.gpz, *.geojson and *.zip are supported formats)_
-* Export / Share - _allows you to export your favorites to your phone storage or share them by e.g. mail_
+By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your favorites collection [3]. Most of them are self-explanatory:
+* _**New group**_
+* _**Edit**_
+* _**Icon**_ - allows you to define an icon, which later is shown on the map for all favorites of that group
+* _**Color**_ - allows you to define a color for that ^^ icon
+* _**Show on map**_ - when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
+* _**Use in navigation**_ - when active, the favorites of that group can be used during navigation and announced as “nearby favorites”
+* _**Sort**_ - with options to sort by name from A-Z or Z-A
+* _**Import**_ - starts the import process to add new favorites to “My collection” (*.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats); you are asked whether you want to create a new group or update the selected group with the imported items
+* _**Export**_ - allows you to export your favorites to your phone storage in *.gpx format; you are asked whether you want to export only the items of the selected group or all of your groups
+* _**Share**_ - allows you to share your favorites; you are asked whether you want to share only the items of the selected group or all of your groups
+* _**Delete**_
 
-By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
+> [!NOTE]
+> The very first group of your list as well as the "No-go areas" group can't be deleted!
+
+By just **tapping the name** of a group or **swiping it to the right** it is opened and shows all contained items.
 
 ### Favorite lists
 
