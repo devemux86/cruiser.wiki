@@ -41,6 +41,8 @@ By tapping **[ “Favorites” ]** [1] your collection of favorites (POI) is ope
 
 ### Favorite groups
 
+By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored to that group.
+
 By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your favorites collection [3]. Most of them are self-explanatory:
 * _**New group**_
 * _**Edit**_
@@ -49,7 +51,7 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 * _**Show on map**_ - when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
 * _**Use in navigation**_ - when active, the favorites of that group can be used during navigation and announced as “nearby favorites”
 * _**Sort**_ - with options to sort by name from A-Z or Z-A
-* _**Import**_ - starts the import process to add new favorites to “My collection” (*.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats); you are asked whether you want to create a new group or update the selected group with the imported items
+* _**Import**_ - starts the import process to add new favorites to “My collection”; *.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats; you are asked whether you want to create a new group or update the selected group with the imported items
 * _**Export**_ - allows you to export your favorites to your phone storage in *.gpx format; you are asked whether you want to export only the items of the selected group or all of your groups
 * _**Share**_ - allows you to share your favorites; you are asked whether you want to share only the items of the selected group or all of your groups
 * _**Delete**_
@@ -57,19 +59,25 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 > [!NOTE]
 > The very first group of your list as well as the "No-go areas" group can't be deleted!
 
-By just **tapping the name** of a group or **swiping it to the right** it is opened and shows all contained items.
-
 ### Favorite lists
 
-A similar “**three dots menu**” is available next to each single favorite item within a group. By clicking it (or by **long-pressing the favorite's name**), the item-specific context menu is opened which allows you to manage the selected favorite [10]:
-* Edit
-* Center on map - _moves the map and places the favorite in the center of the screen of your device_
-* Select on map - _selects the favorite on the map and allows to involve it in certain navigation steps (e.g. set as destination, define as shaping point, extend existing route to it etc.)_
-* Change group
-* Delete
-* Sort
-* Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
-* Export / Share - _allows you to export the selected favorite(s) to your phone storage or share it by e.g. mail_
+A similar “**three dots menu**” is available next to each single favorite item within a group. By clicking it (or by **long-pressing the favorite's name**), the item-specific context menu is opened which allows you to manage the selected favorite [4]:
+* _**Edit**_
+* _**Icon**_ - allows you to define an item-specific icon
+* _**Color**_ - allows you to define a color for that ^^ icon
+* _**Center on map**_ - moves the map and places the favorite in the center of the screen of your device
+* _**Select on map**_ - selects the favorite on the map and allows to involve it in certain navigation steps (e.g. set as destination, define as shaping point, extend existing route to it etc.)
+* _**Change group**_ - allows to move the favorite to a different (existing) favorites group
+* _**Sort**_- with options to either sort by name from A-Z or Z-A or by distance (to you current location)
+* _**Select all / Deselect all**_ - allows you to (de)select all items within the group for multi-item-actions
+* _**Export**_ - allows you to export the selected favorite item(s) to your phone storage in *.gpx format
+* _**Share**_ - allows you to share the selected favorite item(s)
+* _**Coordinates**_ - copies the coordinates (latitude, longitude) of the selected favorite item(s) to the clipboard
+* _**Plus code**_ - copies the [plus code](https://en.wikipedia.org/wiki/Open_Location_Code) of the selected favorite item(s) to the clipboard
+* _**Delete**_
+
+> [!NOTE]
+> Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options. The orange arrow in above screenshot [4] should indicate this.
 
 ***
 
