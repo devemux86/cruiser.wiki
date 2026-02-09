@@ -51,7 +51,7 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 * _**Show on map**_ - when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
 * _**Use in navigation**_ - when active, the favorites of that group can be used during navigation and announced as “nearby favorites”
 * _**Sort**_ - with options to sort by name from A-Z or Z-A
-* _**Import**_ - starts the import process to add new favorites to “My collection”; *.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats; you are asked whether you want to create a new group or update the selected group with the imported items
+* _**Import**_ - initiates the import process to add new favorites to “My collection”; *.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats; you are asked whether you want to create a new group or update the selected group with the imported items
 * _**Export**_ - allows you to export your favorites to your phone storage in *.gpx format; you are asked whether you want to export only the items of the selected group or all of your groups
 * _**Share**_ - allows you to share your favorites; you are asked whether you want to share only the items of the selected group or all of your groups
 * _**Delete**_
@@ -88,41 +88,41 @@ A similar “**three dots menu**” is available next to each single favorite it
 
 ## Routes
 
-The **[ “Routes” ]** tile [11] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
+Selecting **[ “Routes” ]** [1] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
-<a href="https://github.com/user-attachments/assets/d9e7e13c-6e52-4b76-a09e-a208baf3ab4b"><img src="https://github.com/user-attachments/assets/d9e7e13c-6e52-4b76-a09e-a208baf3ab4b" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e"><img src="https://github.com/user-attachments/assets/29967477-8212-41bc-aa6d-67c2d2bf827e" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c"><img src="https://github.com/user-attachments/assets/d16a5893-9f40-4f5a-be33-9ff25fb6369c" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188"><img src="https://github.com/user-attachments/assets/3d55a88f-73f2-4e37-ae42-0bf41f453188" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/d1771627-76af-4647-98cd-f0c28ae918b8"><img src="https://github.com/user-attachments/assets/d1771627-76af-4647-98cd-f0c28ae918b8" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/385ffea7-35a7-46c4-b946-c9d3f724ca30"><img src="https://github.com/user-attachments/assets/385ffea7-35a7-46c4-b946-c9d3f724ca30" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/20de53aa-4f3f-4afa-b538-538a85331d01"><img src="https://github.com/user-attachments/assets/20de53aa-4f3f-4afa-b538-538a85331d01" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/b41eae91-380e-49c0-8a9c-67fa638e5794"><img src="https://github.com/user-attachments/assets/b41eae91-380e-49c0-8a9c-67fa638e5794" width="23%"></a>
 
 ### Route groups
 
-By clicking the “**three dots menu**” next to a group [12] (or by **long-pressing its name**) you are offered a context menu with options to manage your routes collection [13], most of which are self-explanatory:
-* New group
-* Edit
-* Color - _allows you to define a color for all routes in that group_
-* Show on map - _when active, all routes of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set_
-* Save planned route - _when a route is currently planned and loaded/shown on the screen, selecting this menu item saves this planned route to the selected group_
-* Delete
-* Import - _starts the import process to add new routes to “My collection” (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)_
-* Export / Share - _allows you to export your routes to your phone storage or share them by e.g. mail_
+By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored to that group.
 
-By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
+By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your routes collection [3], most of which are self-explanatory:
+* _**New group**_
+* _**Edit**_
+* _**Color**_ - allows you to define a color for all routes in that group
+* _**Show on map**_ - when active, all routes of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
+* _**Save planned route**_ - when a route is currently planned and loaded/shown on the screen, selecting this menu item saves this planned route to the selected group
+* _**Delete**_
+* _**Import**_ - initiates the import process to add new routes to “My collection” (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)
+* _**Export / Share**_ - allows you to export your routes to your phone storage or share them by e.g. mail
 
 ### Route lists
 
 A similar “**three dots menu**” is available next to each single route item within a group. By clicking it (or by **long-pressing the route's name**), the item-specific context menu is opened which allows you to manage the selected route [14]:
-* Edit
-* Color - _allows you to define a specific color for each route; by default, the color defined for the parent group is used_
-* Route diagram - _opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route_
-* Show on map - _when active, the selected route is shown on the map; the zoom level, from which it should be displayed, needs to be set_
-* Load route - _loads the route and allows to edit it or start navigating right away_
-* Overwrite with planned route - _when a route is currently planned and loaded/shown on the screen, selecting this menu item overwrites the selected route with the currently planned one_
-* Change group
-* Delete
-* Sort
-* Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
-* Export / Share - _allows you to export the selected route(s) to your phone storage or share it by e.g. mail_
+* _**Edit**_
+* _**Color**_ - allows you to define a specific color for each route; by default, the color defined for the parent group is used
+* _**Route diagram**_ - opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route
+* _**Show on map**_ - when active, the selected route is shown on the map; the zoom level, from which it should be displayed, needs to be set
+* _**Load route**_ - loads the route and allows to edit it or start navigating right away
+* _**Overwrite with planned route**_ - when a route is currently planned and loaded/shown on the screen, selecting this menu item overwrites the selected route with the currently planned one
+* _**Change group**_
+* _**Delete**_
+* _**Sort**_
+* _**Select all / Deselect all**_ - allows you to (de)select all items within the list for multi-item-actions
+* _**Export / Share**_ - allows you to export the selected route(s) to your phone storage or share it by e.g. mail
 
 ## Tracks
 
