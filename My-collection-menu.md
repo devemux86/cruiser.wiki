@@ -28,13 +28,6 @@ After the favorite is stored, it can be shown on the map [5] with its name and d
 
 By doing this, your current location is directly saved - with date & time as its name - to the very first of the favorite groups on your device. The favorite can then later be edited (renamed, sorted in a more suitable group, etc.) when your ride is finished.
 
-***
-
-> [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
-
-***
-
 ## Favorites
 
 By tapping **[ “Favorites” ]** [1] your collection of favorites (POI) is opened.
@@ -42,9 +35,9 @@ By tapping **[ “Favorites” ]** [1] your collection of favorites (POI) is ope
 Favorites can be organised in any number of groups, whereby “Default” as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
 
 <a href="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051"><img src="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c"><img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767"><img src="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6"><img src="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/7fe8bd97-3927-4354-aa9c-d38dd757a2b3"><img src="https://github.com/user-attachments/assets/7fe8bd97-3927-4354-aa9c-d38dd757a2b3" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/75843456-2247-45c5-8b5d-f2a40d018d28"><img src="https://github.com/user-attachments/assets/75843456-2247-45c5-8b5d-f2a40d018d28" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/a339b6dc-7e1d-40bd-afe4-e5f557701a03"><img src="https://github.com/user-attachments/assets/a339b6dc-7e1d-40bd-afe4-e5f557701a03" width="23%"></a>
 
 ### Favorite groups
 
@@ -72,6 +65,13 @@ A similar “**three dots menu**” is available next to each single favorite it
 * Sort
 * Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
 * Export / Share - _allows you to export the selected favorite(s) to your phone storage or share it by e.g. mail_
+
+***
+
+> [!IMPORTANT]
+> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
+
+***
 
 ## Routes
 
