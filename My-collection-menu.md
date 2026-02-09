@@ -61,14 +61,14 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 
 ### Favorite lists
 
-A similar “**three dots menu**” is available next to each single favorite item within a group. By clicking it (or by **long-pressing the favorite's name**), the item-specific context menu is opened which allows you to manage the selected favorite [4]:
+A similar “**three dots menu**” is available next to each single favorite item within a group. By clicking it or by **long-pressing the favorite's name**, the item-specific context menu is opened which allows you to manage the selected favorite [4]:
 * _**Edit**_
 * _**Icon**_ - allows you to define an item-specific icon
 * _**Color**_ - allows you to define a color for that ^^ icon
 * _**Center on map**_ - moves the map and places the favorite in the center of the screen of your device
 * _**Select on map**_ - selects the favorite on the map and allows to involve it in certain navigation steps (e.g. set as destination, define as shaping point, extend existing route to it etc.)
 * _**Change group**_ - allows you to move the selected favorite item(s) to a different (existing!) favorites group
-* _**Sort**_- with options to either sort by name from A-Z or Z-A or by distance (to you current location)
+* _**Sort**_ - with options to either sort by name from A-Z or Z-A or by distance (to you current location)
 * _**Select all / Deselect all**_ - allows you to (de)select all items within the group for multi-item-actions
 * _**Export**_ - allows you to export the selected favorite item(s) to your phone storage in *.gpx format
 * _**Share**_ - allows you to share the selected favorite item(s)
@@ -97,7 +97,7 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 * _**Edit**_
 * _**Color**_ - allows you to define a color for all routes in that group
 * _**Show on map**_ - when active, all routes of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
-* _**Save planned route <sup>*</sup>**_ - selecting this option saves the currently loaded route to the selected group; _*: only shown when a route is currently planned and loaded/shown on the screen_
+* _**Save planned route <sup>*</sup>**_ - selecting this option saves the currently loaded route to the selected group; _*) only shown when a route is currently planned and loaded/shown on the screen_
 * _**Sort**_ - with options to sort by name from A-Z or Z-A
 * _**Import**_ - initiates the import process to add new routes to the selected group; *.gpx, *.gpz, *.geojson, *.json, *.kurviger, *.kml, *.kmz and *.zip are supported formats
 * _**Export**_ - allows you to export your routes to your phone storage; *.gpx, *.json, *.kurviger and *.csv are supported formats; you are asked whether you want to export only the items of the selected group or of all groups
@@ -106,18 +106,19 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 
 ### Route lists
 
-A similar “**three dots menu**” is available next to each single route item within a group. By clicking it (or by **long-pressing the route's name**), the item-specific context menu is opened which allows you to manage the selected route [14]:
+A similar “**three dots menu**” is available next to each single route item within a group. By clicking it or by **long-pressing the route's name**, the item-specific context menu is opened which allows you to manage the selected route [14]:
 * _**Edit**_
 * _**Color**_ - allows you to define a specific color for each route; by default, the color defined for the parent group is used
 * _**Route diagram**_ - opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route
 * _**Show on map**_ - when active, the selected route is shown on the map; the zoom level, from which it should be displayed, needs to be set
 * _**Load route**_ - loads the route and allows to edit it or start navigating right away
-* _**Overwrite with planned route**_ - when a route is currently planned and loaded/shown on the screen, selecting this menu item overwrites the selected route with the currently planned one
-* _**Change group**_
+* _**Overwrite with planned route <sup>*</sup>**_ - selecting this option overwrites the selected route with the currently loaded one; _*) only shown when a route is currently planned and loaded/shown on the screen_
+* _**Change group**_ - allows you to move the selected route item(s) to a different (existing!) routes group
+* _**Sort**_ - with options to either sort by name from A-Z or Z-A, by route length or by route duration
+* _**Select all / Deselect all**_ - allows you to (de)select all items within the group for multi-item-actions
+* _**Export**_ - allows you to export the selected route item(s) to your phone storage; *.gpx, *.json, *.kurviger and *.csv are supported formats
+* _**Share**_ - allows you to share the selected route item(s)
 * _**Delete**_
-* _**Sort**_
-* _**Select all / Deselect all**_ - allows you to (de)select all items within the list for multi-item-actions
-* _**Export / Share**_ - allows you to export the selected route(s) to your phone storage or share it by e.g. mail
 
 ***
 
