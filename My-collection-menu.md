@@ -37,11 +37,11 @@ By doing this, your current location is directly saved - with date & time as its
 
 ## Favorites
 
-Clicking on the **[ “Favorites” ]** tile [7] opens your collection of favorites (POI).
+By tapping **[ “Favorites” ]** [1] your collection of favorites (POI) is opened.
 
-Favorites can be organised in any number of groups, whereby the “Default” group as well as the group for "No-go areas" are already available after a new installation of Cruiser.
+Favorites can be organised in any number of groups, whereby “Default” as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
 
-<a href="https://github.com/user-attachments/assets/ea58e4c5-f1ae-4720-9f42-9fb8550727b2"><img src="https://github.com/user-attachments/assets/ea58e4c5-f1ae-4720-9f42-9fb8550727b2" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051"><img src="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c"><img src="https://github.com/user-attachments/assets/26fb6041-9a76-47e4-bd24-e15ce25d5f5c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767"><img src="https://github.com/user-attachments/assets/9a9acd15-c908-4436-b2ab-b74035052767" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6"><img src="https://github.com/user-attachments/assets/9b13eafc-c1d2-4605-8859-783ccc15bad6" width="23%"></a>
