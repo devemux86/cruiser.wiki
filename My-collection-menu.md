@@ -12,21 +12,21 @@ The “My collection” menu contains four tiles, the first of which allows you 
 
 ## Add favorite
 
-When clicking on the **[ “Add favorite” ]** tile [1], a crosshair is displayed - centered on the currently visible map section - which allows you to select the exact location of the new favorite to be added.
+After selecting **[ “Add favorite” ]** [1], a crosshair centered on the currently visible map section is displayed [2] which allows you to select the exact location of the new favorite to be added.
 
-<a href="https://github.com/user-attachments/assets/33db039f-5c0e-418f-bdf4-7b10584b6bc3"><img src="https://github.com/user-attachments/assets/33db039f-5c0e-418f-bdf4-7b10584b6bc3" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c"><img src="https://github.com/user-attachments/assets/a4505a4b-e10d-43dd-b759-ff0d4328928c" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b"><img src="https://github.com/user-attachments/assets/334e999a-ea5c-49e8-9042-578218f03e4b" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536"><img src="https://github.com/user-attachments/assets/44b7bf4e-825d-4a61-96ce-984130e79536" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/1c25084d-8269-4a93-a060-c8cefc3784af"><img src="https://github.com/user-attachments/assets/1c25084d-8269-4a93-a060-c8cefc3784af" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/0edad4b9-e199-4ab5-8903-a3dd8c46e5c5"><img src="https://github.com/user-attachments/assets/0edad4b9-e199-4ab5-8903-a3dd8c46e5c5" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/c78edba1-bea9-457e-ae11-c7a4a032b55d"><img src="https://github.com/user-attachments/assets/c78edba1-bea9-457e-ae11-c7a4a032b55d" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/1d3e5299-9a1b-454f-9f4c-c7de5af309ce"><img src="https://github.com/user-attachments/assets/1d3e5299-9a1b-454f-9f4c-c7de5af309ce" width="23%"></a>
 
-Move the map until the crosshair is at the desired location. When done, the location is added as a new favorite by clicking the “checkmark” button [2] on the screen.
+Move the map until the crosshair is at the desired location. When done, the location is added as a new favorite by clicking the “checkmark” button [3] on the screen.
 
-After that, a name [3], a description [4] and the desired favorite group [5] can be defined. _If you don't add any information, the location's coordinates are used as the favorite's name and the first of your favorite groups is selected by default._
+After that, properties like name, description and the desired favorite group [4] can be defined. _If you don't add any information, the location's coordinates are used as its name and the first of the favorite groups on your device is selected by default._
 
-After the favorite is stored, it can be shown on the map [6] with its name and description, as well as the defined icon and color of the selected group.
+After the favorite is stored, it can be shown on the map [5] with its name and description, as well as the defined icon and color of the selected group.
 
 > [!TIP]
-> You can easily add your current location as a favorite to "My collection" also during navigation or in follow mode: simply **tap the compass** and click the **[ "Add favorite" ]** tile!_
+> You can easily add your current location as a favorite to "My collection" also during navigation or in follow mode: simply **tap the compass** and select **[ "Add favorite" ]**!_
 
 <a href="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce"><img src="https://github.com/user-attachments/assets/56b9a70e-052c-4017-af38-754204bca8ce" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623"><img src="https://github.com/user-attachments/assets/b43b1181-dfc1-405e-98f1-fe6a49c94623" width="23%"></a>
