@@ -1,8 +1,3 @@
-> [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
-
-***
-
 Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > “[ My collection ]”** menu.
 
 The “My collection” menu contains four options, the first of which allows you to directly add a new favorite (POI). The remaining three options take you to the three main sections:
@@ -32,6 +27,13 @@ After the favorite is stored, it can be shown on the map [5] with its name and d
 <a href="https://github.com/user-attachments/assets/d4bb7332-0765-4c11-aa35-092f486f05d0"><img src="https://github.com/user-attachments/assets/d4bb7332-0765-4c11-aa35-092f486f05d0" width="23%"></a>
 
 By doing this, your current location is directly saved - with date & time as its name - to the very first of the favorite groups on your device. The favorite can then later be edited (renamed, sorted in a more suitable group, etc.) when your ride is finished.
+
+***
+
+> [!IMPORTANT]
+> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
+
+***
 
 ## Favorites
 
