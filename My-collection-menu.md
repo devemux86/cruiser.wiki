@@ -1,13 +1,13 @@
-Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > “My collection”** menu.
+Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > "My collection"** menu.
 
-The “My collection” menu contains four options, the first of which allows you to directly add a new favorite (POI). The remaining three options take you to the three main sections:
+The "My collection" menu contains four options, the first of which allows you to directly add a new favorite (POI). The remaining three options take you to the three main sections:
 * Favorites
 * Routes
 * Tracks
 
 ## Add favorite
 
-After selecting **“Add favorite”** [1], a crosshair centered on the currently visible map section is displayed [2] which allows you to select the exact location of the new favorite to be added.
+After selecting **"My collection" > "Add favorite"** [1], a crosshair centered on the currently visible map section is displayed [2] which allows you to select the exact location of the new favorite to be added.
 
 <a href="https://github.com/user-attachments/assets/1c25084d-8269-4a93-a060-c8cefc3784af"><img src="https://github.com/user-attachments/assets/1c25084d-8269-4a93-a060-c8cefc3784af" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/0edad4b9-e199-4ab5-8903-a3dd8c46e5c5"><img src="https://github.com/user-attachments/assets/0edad4b9-e199-4ab5-8903-a3dd8c46e5c5" width="23%"></a>
@@ -30,7 +30,7 @@ By doing this, your current location is directly saved - with date & time as its
 
 ## Favorites
 
-By tapping **“Favorites”** [1] your collection of favorites (POI) is opened.
+By tapping **"My collection" > "Favorites"** [1] your collection of favorites (POI) is opened.
 
 Favorites can be organised in any number of groups, whereby “Default” as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
 
@@ -81,7 +81,7 @@ A similar “**three dots menu**” is available next to each single favorite it
 
 ## Routes
 
-Selecting **“Routes”** [1] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
+Selecting **"My collection" > "Routes"** [1] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
 <a href="https://github.com/user-attachments/assets/d1771627-76af-4647-98cd-f0c28ae918b8"><img src="https://github.com/user-attachments/assets/d1771627-76af-4647-98cd-f0c28ae918b8" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/385ffea7-35a7-46c4-b946-c9d3f724ca30"><img src="https://github.com/user-attachments/assets/385ffea7-35a7-46c4-b946-c9d3f724ca30" width="23%"></a>
@@ -133,7 +133,7 @@ A similar “**three dots menu**” is available next to each single route item 
 
 ## Tracks
 
-The **[ “Tracks” ]** tile [15] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
+The **[ "Tracks" ]** tile [15] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
 <a href="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51"><img src="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663"><img src="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663" width="23%"></a>
@@ -148,7 +148,7 @@ By clicking the “**three dots menu**” next to a group [16] (or by **long-pre
 * Color - _allows you to define a color for all tracks in that group_
 * Show on map - _when active, all tracks of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set_
 * Delete
-* Import - _starts the import process to add new routes to “My collection” (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)_
+* Import - _starts the import process to add new routes to "My collection" (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)_
 * Export / Share - _allows you to export your tracks to your phone storage or share them by e.g. mail_
 
 By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
@@ -170,13 +170,13 @@ A similar “**three dots menu**” is available next to each single track item 
 
 ## Swiping / selecting / sorting of items
 
-Cruiser provides the following functions for all items in “My collection”:
+Cruiser provides the following functions for all items in "My collection":
 * **Swipe** any group or item to the **left** - _allows to delete the group/item (needs confirmation)_
 * **Swipe** any group to the **right** or just **tap its name** - _opens the group and shows all items in it_
 * **Swipe** a single favorite entry to the **right** - _selects and shows the favorite on the map and allows to set it as start point, destination, calculate a rount trip from/to the favorite's location or edit/move/delete or share it_
 * **Swipe** a single route entry to the **right** - _allows to load the route and/or just show it on the map_
 * **Swipe** a single track entry to the **right** - _allows to import it, depending on its format; the number of waypoints to be added can be defined_
-* **Tap the name** of any ~~group or~~ single list item - _marks the ~~group or~~ item; allows for multi-item-actions_
+* **Tap the name** of any single list item - _marks the item; allows for multi-item-actions_
 * **Tap & drag the icon** of any group or item vertically - _allows to manually (re)order the list_
 
 Some best-practices and example usages of favorites in Cruiser are shown on the [[Favorites guide]] page…
