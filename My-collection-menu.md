@@ -106,7 +106,7 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 
 ### Route lists
 
-A similar “**three dots menu**” is available next to each single route item within a group. By clicking it or by **long-pressing the route's name**, the item-specific context menu is opened which allows you to manage the selected route [14]:
+A similar “**three dots menu**” is available next to each single route item within a group. By clicking it or by **long-pressing the route's name**, the item-specific context menu is opened which allows you to manage the selected route [4]:
 * _**Edit**_
 * _**Color**_ - allows you to define a specific color for each route; by default, the color defined for the parent group is used
 * _**Route diagram**_ - opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route
