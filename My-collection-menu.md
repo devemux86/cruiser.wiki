@@ -26,7 +26,7 @@ After that, properties like name, description and the desired favorite group [4]
 After the favorite is stored, it can be shown on the map [5] with its name and description, as well as the defined icon and color of the selected group.
 
 > [!TIP]
-> You can easily add your current location as a favorite to "My collection" also _during navigation_ or _in follow mode_: simply **tap the compass** [1] and select **[ "Add favorite" ]** [2]!
+> You can easily add your current location as a favorite to "My collection" directly _during navigation_ or _in follow mode_: simply **tap the compass** [1] and select **[ "Add favorite" ]** [2]!
 
 <a href="https://github.com/user-attachments/assets/0feef13b-4f2d-4e8c-868f-e270e82a7250"><img src="https://github.com/user-attachments/assets/0feef13b-4f2d-4e8c-868f-e270e82a7250" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/d4bb7332-0765-4c11-aa35-092f486f05d0"><img src="https://github.com/user-attachments/assets/d4bb7332-0765-4c11-aa35-092f486f05d0" width="23%"></a>
