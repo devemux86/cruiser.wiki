@@ -19,7 +19,7 @@ After selecting **“[ Add favorite ]”** [1], a crosshair centered on the curr
 <a href="https://github.com/user-attachments/assets/c78edba1-bea9-457e-ae11-c7a4a032b55d"><img src="https://github.com/user-attachments/assets/c78edba1-bea9-457e-ae11-c7a4a032b55d" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/1d3e5299-9a1b-454f-9f4c-c7de5af309ce"><img src="https://github.com/user-attachments/assets/1d3e5299-9a1b-454f-9f4c-c7de5af309ce" width="23%"></a>
 
-Move the map until the crosshair is at the desired location. When done, the location is added as a new favorite by clicking the “checkmark” button [3] on the screen.
+Move the map until the crosshair is at the desired location. When done, add the new favorite by tapping the “checkmark” button [3] on the screen.
 
 After that, properties like name, description and the desired favorite group [4] can be defined. _If you don't add any information, the location's coordinates are used as its name and the first of the favorite groups on your device is selected by default._
 
