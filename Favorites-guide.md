@@ -49,7 +49,7 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
 <a href="https://github.com/user-attachments/assets/50254dd8-84ab-4855-aaed-708ea985db75"><img src="https://github.com/user-attachments/assets/50254dd8-84ab-4855-aaed-708ea985db75" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/202b607a-0ced-45ee-9938-6f06e71baba0"><img src="https://github.com/user-attachments/assets/202b607a-0ced-45ee-9938-6f06e71baba0" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/b6d2ec39-0e21-4d0b-9e35-6f7b8500772e"><img src="https://github.com/user-attachments/assets/b6d2ec39-0e21-4d0b-9e35-6f7b8500772e" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/23ac632d-c352-4956-8000-4137fa0d3c47"><img src="https://github.com/user-attachments/assets/23ac632d-c352-4956-8000-4137fa0d3c47" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/910f2758-1edf-46a5-93c8-85a0703e97d6"><img src="https://github.com/user-attachments/assets/910f2758-1edf-46a5-93c8-85a0703e97d6" width="23%"></a>
 
 1. **Long-press** on a favorite icon shown on the map [1] to open its context menu.
 1. Select **“Round trip”** [2] to open the round trip menu with its different options.
