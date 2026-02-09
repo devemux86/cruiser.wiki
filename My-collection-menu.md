@@ -1,4 +1,4 @@
-Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > “[ My collection ]”** menu.
+Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > “My collection”** menu.
 
 The “My collection” menu contains four options, the first of which allows you to directly add a new favorite (POI). The remaining three options take you to the three main sections:
 * Favorites
@@ -7,7 +7,7 @@ The “My collection” menu contains four options, the first of which allows yo
 
 ## Add favorite
 
-After selecting **“[ Add favorite ]”** [1], a crosshair centered on the currently visible map section is displayed [2] which allows you to select the exact location of the new favorite to be added.
+After selecting **“Add favorite”** [1], a crosshair centered on the currently visible map section is displayed [2] which allows you to select the exact location of the new favorite to be added.
 
 <a href="https://github.com/user-attachments/assets/1c25084d-8269-4a93-a060-c8cefc3784af"><img src="https://github.com/user-attachments/assets/1c25084d-8269-4a93-a060-c8cefc3784af" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/0edad4b9-e199-4ab5-8903-a3dd8c46e5c5"><img src="https://github.com/user-attachments/assets/0edad4b9-e199-4ab5-8903-a3dd8c46e5c5" width="23%"></a>
@@ -21,7 +21,7 @@ After that, properties like name, description and the desired favorite group [4]
 After the favorite is stored, it can be shown on the map [5] with its name and description, as well as the defined icon and color of the selected group.
 
 > [!TIP]
-> You can easily add your current location as a favorite to "My collection" directly _during navigation_ or _in follow mode_: simply **tap the compass** [1] and select **[ "Add favorite" ]** [2]!
+> You can easily add your current location as a favorite to "My collection" directly _during navigation_ or _in follow mode_: simply **tap the compass** [1] and select **"Add favorite"** [2]!
 
 <a href="https://github.com/user-attachments/assets/0feef13b-4f2d-4e8c-868f-e270e82a7250"><img src="https://github.com/user-attachments/assets/0feef13b-4f2d-4e8c-868f-e270e82a7250" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/d4bb7332-0765-4c11-aa35-092f486f05d0"><img src="https://github.com/user-attachments/assets/d4bb7332-0765-4c11-aa35-092f486f05d0" width="23%"></a>
@@ -30,7 +30,7 @@ By doing this, your current location is directly saved - with date & time as its
 
 ## Favorites
 
-By tapping **[ “Favorites” ]** [1] your collection of favorites (POI) is opened.
+By tapping **“Favorites”** [1] your collection of favorites (POI) is opened.
 
 Favorites can be organised in any number of groups, whereby “Default” as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
 
@@ -81,7 +81,7 @@ A similar “**three dots menu**” is available next to each single favorite it
 
 ## Routes
 
-Selecting **[ “Routes” ]** [1] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
+Selecting **“Routes”** [1] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
 <a href="https://github.com/user-attachments/assets/d1771627-76af-4647-98cd-f0c28ae918b8"><img src="https://github.com/user-attachments/assets/d1771627-76af-4647-98cd-f0c28ae918b8" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/385ffea7-35a7-46c4-b946-c9d3f724ca30"><img src="https://github.com/user-attachments/assets/385ffea7-35a7-46c4-b946-c9d3f724ca30" width="23%"></a>
