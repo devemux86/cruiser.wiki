@@ -1,4 +1,4 @@
-The routing settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Routing” ]**.
+The routing settings of Cruiser can be accessed via **[ Main ] > "Settings" > "Routing"**.
 
 <a href="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0"><img src="https://github.com/user-attachments/assets/6b625f97-c867-4a0d-b98d-25a309905ac0" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705"><img src="https://github.com/user-attachments/assets/9f429a56-3bf5-45a8-9803-59eba0959705" width="23%"></a>
@@ -15,7 +15,7 @@ The routing settings contain all of the "rules" Cruiser uses to calculate a rout
 With the **BRouter (offline)** routing engine, a powerful set of options is available to tailor your routing preferences. For now, only the options for this routing engine are explained here (the others may follow).
 
 > [!NOTE]
-> To see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in **[ Main ] > [ “Settings” ] > [ “Application” ]**!
+> To see all of the routing settings explained here, you might need to enable Cruiser's "Extended settings" in **[ Main ] > "Settings" > "Application"**!
 
 <br />
 
@@ -109,7 +109,7 @@ With the route diagram disabled, the map is shown over the full height of the di
 If you want to see the details of a certain point of the route with the route diagram disabled, **long-press the point on the route**. Its details are then displayed in the on-screen-menu [3].
 
 > [!IMPORTANT]
-> This setting here applies only to route planning/browsing the map! If you want to have the diagram also displayed during navigation, this needs to be activated separately in **[ Main ] > [ “Settings” ] > [ “Navigation” ] > [ “Panels” ]**.
+> This setting here applies only to route planning/browsing the map! If you want to have the diagram also displayed during navigation, this needs to be activated separately in **[ Main ] > "Settings" > "Navigation" > "Panels"**.
 
 <br />
 
