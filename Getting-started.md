@@ -12,7 +12,7 @@ The app's **main UI** in general looks as follows:
 1. **Zoom-in** button
 1. **Zoom-out** button
 1. **GPS/location** button (tapping it centers the map at your current location)
-1. Current map zoom
+1. Current **map zoom**
 
 From here, you have a variety of options:
 
