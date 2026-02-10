@@ -1,4 +1,4 @@
-The map settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Map” ]**.
+The map settings of Cruiser can be accessed via **[ Main ] > "Settings" > "Map"**.
 
 <a href="https://github.com/user-attachments/assets/00143e18-7888-4dc3-8868-76493d7942b9"><img src="https://github.com/user-attachments/assets/00143e18-7888-4dc3-8868-76493d7942b9" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a"><img src="https://github.com/user-attachments/assets/032a389e-7509-45de-a9a0-0dbbc69ecc2a" width="23%"></a>
