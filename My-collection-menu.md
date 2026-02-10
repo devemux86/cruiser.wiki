@@ -161,7 +161,7 @@ By clicking the "**three dots menu**" next to a group [2] or by **long-pressing 
 
 A similar "**three dots menu**" is available next to each single track item within a group. By clicking it or by **long-pressing the track's name** the item-specific context menu is opened which allows you to manage the selected track [4]:
 * _**Edit**_
-* _**Color **_- allows you to define a specific color for each track; by default, the color defined for the parent group is used
+* _**Color**_- allows you to define a specific color for each track; by default, the color defined for the parent group is used
 * _**Track diagram**_ - opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track
 * _**Show on map**_ - when active, the selected track is shown on the map; the zoom level, from which it should be displayed, needs to be set
 * _**Center on map**_ - moves the map and places the track in the center of the screen of your device
