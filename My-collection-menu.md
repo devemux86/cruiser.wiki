@@ -1,6 +1,6 @@
 Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > "My collection"** menu.
 
-The "My collection" menu contains four options, the first of which allows you to directly add a new favorite (POI). The remaining three options take you to the three main sections:
+The **"My collection"** menu contains four options, the first of which allows you to directly add a new favorite (POI). The remaining three options take you to the **three main sections**:
 * Favorites
 * Routes
 * Tracks
@@ -14,11 +14,11 @@ After selecting **"My collection" > "Add favorite"** [1], a crosshair centered o
 <a href="https://github.com/user-attachments/assets/c78edba1-bea9-457e-ae11-c7a4a032b55d"><img src="https://github.com/user-attachments/assets/c78edba1-bea9-457e-ae11-c7a4a032b55d" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/1d3e5299-9a1b-454f-9f4c-c7de5af309ce"><img src="https://github.com/user-attachments/assets/1d3e5299-9a1b-454f-9f4c-c7de5af309ce" width="23%"></a>
 
-Move the map until the crosshair is at the desired location. When done, add the new favorite by tapping the "checkmark" button [3] on the screen.
+**Move** the map until **the crosshair** is at the desired location. When done, **add** the new favorite by **tapping the "checkmark"** button [3] on the screen.
 
-After that, properties like name, description and the desired favorite group [4] can be defined. _If you don't add any information, the location's coordinates are used as its name and the first of the favorite groups on your device is selected by default._
+After that, **properties** like name, description and the desired favorite group [4] can be defined. _If you don't add any information, the location's coordinates are used as its name and the first of the favorite groups on your device is selected by default._
 
-After the favorite is stored, it can be shown on the map [5] with its name and description, as well as the defined icon and color of the selected group.
+After the favorite is stored, it can be **shown** on the map [5] with its name and description, as well as the defined icon and color of the selected group.
 
 > [!TIP]
 > You can easily add your current location as a favorite to "My collection" directly _during navigation_ or _in follow mode_: simply **tap the compass** [1] and select **"Add favorite"** [2]!
@@ -139,11 +139,13 @@ By **tapping the name** of a group or **swiping it to the right** it is opened a
 By clicking the "**three dots menu**" next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your tracks collection [3], most of which are self-explanatory:
 * _**New group**_
 * _**Edit**_
-* _**Color **_- allows you to define a color for all tracks in that group
+* _**Color**_- allows you to define a color for all tracks in that group
 * _**Show on map**_ - when active, all tracks of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
+* _**Sort**_ - with options to sort by name from A-Z or Z-A
+* _**Import**_ - initiates the import process to add new tracks to the selected group; *.gpx, *.gpz, *.geojson, *.json, *.kurviger, *.kml, *.kmz and *.zip are supported formats
+* _**Export**_ - allows you to export your tracks to your phone storage in *.zip format; you are asked whether you want to export only the items of the selected group or of all groups
+* _**Share**_ - allows you to share your tracks; you are asked whether you want to share only the items of the selected group or of all groups
 * _**Delete**_
-* _**Import**_ - initiates the import process to add new routes to "My collection" (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)
-* _**Export / Share**_ - allows you to export your tracks to your phone storage or share them by e.g. mail
 
 ### Track lists
 
