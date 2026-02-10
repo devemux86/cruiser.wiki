@@ -1,4 +1,4 @@
-Cruiser offers an integrated (offline) search which helps you finding locations, routes, POI etc. The search settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Search” ]**.
+Cruiser offers an integrated (offline) search which helps you finding locations, routes, POI etc. The search settings of Cruiser can be accessed via **[ Main ] > "Settings" > "Search"**.
 
 <a href="https://github.com/user-attachments/assets/e1818352-8d3e-4366-b777-e5d76fbec1f2"><img src="https://github.com/user-attachments/assets/e1818352-8d3e-4366-b777-e5d76fbec1f2" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/66f70c3b-0b50-4f60-97b3-aa9e55b9a16a"><img src="https://github.com/user-attachments/assets/66f70c3b-0b50-4f60-97b3-aa9e55b9a16a" width="23%"></a>
