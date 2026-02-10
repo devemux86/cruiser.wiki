@@ -155,12 +155,16 @@ A similar "**three dots menu**" is available next to each single track item with
 * _**Track diagram**_ - opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track
 * _**Show on map**_ - when active, the selected track is shown on the map; the zoom level, from which it should be displayed, needs to be set
 * _**Center on map**_ - moves the map and places the track in the center of the screen of your device
-* _**Calculate route**_ - calculates a route from the given track and allows for directly navigating it
-* _**Change group**_
+* _**Calculate route**_ - calculates a route from the selected track and allows for directly navigating it
+* _**Change group**_ - allows you to move the selected track item(s) to a different (existing!) tracks group
+* _**Sort**_ -with options to either sort by name from A-Z or Z-A, by track length or by track duration
+* _**Select all / Deselect all**_ - allows you to (de)select all items within the group for multi-item-actions
+* _**Export**_ - allows you to export the selected track item(s) to your phone storage in *.gpx format
+* _**Share**_ - allows you to share the selected track item(s)
 * _**Delete**_
-* _**Sort**_
-* _**Select all / Deselect all**_ - allows you to (de)select all items within the list for multi-item-actions
-* _**Export / Share**_ - allows you to export the selected track(s) to your phone storage or share it by e.g. mail
+
+> [!NOTE]
+> Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
 
 ## Swiping / selecting / sorting of items
 
