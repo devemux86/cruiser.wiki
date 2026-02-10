@@ -1,4 +1,4 @@
-The location settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “Location” ]**.
+The location settings of Cruiser can be accessed via **[ Main ] > "Settings" > "Location"**.
 
 <a href="https://github.com/user-attachments/assets/ead6ea18-a289-4218-9c32-b05b22705cdc"><img src="https://github.com/user-attachments/assets/ead6ea18-a289-4218-9c32-b05b22705cdc" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861"><img src="https://github.com/user-attachments/assets/f9bbe873-aaba-48c4-a32c-36d5af979861" width="23%"></a>
