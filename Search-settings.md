@@ -39,7 +39,7 @@ You can set the side of the route where Cruiser should search for items. This co
 
 #### What's here?
 
-When **long-pressing any point on the map**, you can select **[ "More ..." ]** > **[ "What's here?" ]** which then displays all POI within this radius of the selected point.
+When **long-pressing any point on the map**, you can select **"More ..." > "What's here?"** which then displays all POI within this radius of the selected point.
 * _Possible range: **10 m - 1 km**_
 
 #### Service
