@@ -123,22 +123,14 @@ A similar “**three dots menu**” is available next to each single route item 
 > [!NOTE]
 > Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
 
-***
-
-> [!IMPORTANT]
-> The large panel/tile buttons on the app screens as shown in the following images are no longer available in the current version of the Cruiser app. However, the functions are still present and should work as explained here, only the screenshots need to be updated.
-
-***
-
-
 ## Tracks
 
 The **[ "Tracks" ]** tile [15] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
-<a href="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51"><img src="https://github.com/user-attachments/assets/b9a5499c-3e40-4d8c-be1c-3f71cf337d51" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663"><img src="https://github.com/user-attachments/assets/5c4623bb-ef68-4bf3-b3c9-368e69388663" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c"><img src="https://github.com/user-attachments/assets/b84efeb0-ad93-440f-8281-d70fd108274c" width="23%"></a>
-<a href="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476"><img src="https://github.com/user-attachments/assets/e200919b-a067-495b-b89c-ff4e75e97476" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/f481c9ef-8052-4954-ad83-3007af52d705"><img src="https://github.com/user-attachments/assets/f481c9ef-8052-4954-ad83-3007af52d705" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/6fa780b9-70e0-44bb-9d46-3dbdfc00eae3"><img src="https://github.com/user-attachments/assets/6fa780b9-70e0-44bb-9d46-3dbdfc00eae3" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/71f7239b-9ac2-4e3d-ba99-00ea34f8d15d"><img src="https://github.com/user-attachments/assets/71f7239b-9ac2-4e3d-ba99-00ea34f8d15d" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/c9ae7269-885c-4e2b-9c5c-79274108adde"><img src="https://github.com/user-attachments/assets/c9ae7269-885c-4e2b-9c5c-79274108adde" width="23%"></a>
 
 ### Track groups
 
