@@ -41,7 +41,7 @@ Favorites can be organised in any number of groups, whereby “Default” as wel
 
 ### Favorite groups
 
-By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored to that group.
+By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in that group.
 
 By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your favorites collection [3]. Most of them are self-explanatory:
 * _**New group**_
@@ -90,7 +90,7 @@ Selecting **"My collection" > "Routes"** [1] brings you to all routes stored in 
 
 ### Route groups
 
-By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored to that group.
+By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in that group.
 
 By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your routes collection [3], most of which are self-explanatory:
 * _**New group**_
@@ -125,7 +125,7 @@ A similar “**three dots menu**” is available next to each single route item 
 
 ## Tracks
 
-The **[ "Tracks" ]** tile [15] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
+Opening **My Collection >  Tracks** [1] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
 <a href="https://github.com/user-attachments/assets/f481c9ef-8052-4954-ad83-3007af52d705"><img src="https://github.com/user-attachments/assets/f481c9ef-8052-4954-ad83-3007af52d705" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/6fa780b9-70e0-44bb-9d46-3dbdfc00eae3"><img src="https://github.com/user-attachments/assets/6fa780b9-70e0-44bb-9d46-3dbdfc00eae3" width="23%"></a>
@@ -134,41 +134,41 @@ The **[ "Tracks" ]** tile [15] brings you to all tracks of your collection. Whic
 
 ### Track groups
 
-By clicking the “**three dots menu**” next to a group [16] (or by **long-pressing its name**) you are offered a context menu with options to manage your tracks collection [17], most of which are self-explanatory:
-* New group
-* Edit
-* Color - _allows you to define a color for all tracks in that group_
-* Show on map - _when active, all tracks of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set_
-* Delete
-* Import - _starts the import process to add new routes to "My collection" (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)_
-* Export / Share - _allows you to export your tracks to your phone storage or share them by e.g. mail_
+By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in it.
 
-By just **tapping the name** of a group (or swiping it to the right), it is opened and shows all contained items.
+By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your tracks collection [3], most of which are self-explanatory:
+* _**New group**_
+* _**Edit**_
+* _**Color **_- allows you to define a color for all tracks in that group
+* _**Show on map**_ - when active, all tracks of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
+* _**Delete**_
+* _**Import**_ - initiates the import process to add new routes to "My collection" (*.gpx, *.gpz, *.geojson, *.json, *.kurviger and *.zip are supported formats)
+* _**Export / Share**_ - allows you to export your tracks to your phone storage or share them by e.g. mail
 
 ### Track lists
 
-A similar “**three dots menu**” is available next to each single track item within a group. By clicking it (or by **long-pressing the track's name**), the item-specific context menu is opened which allows you to manage the selected track [18]:
-* Edit
-* Color - _allows you to define a specific color for each track; by default, the color defined for the parent group is used_
-* Track diagram - _opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track_
-* Show on map - _when active, the selected track is shown on the map; the zoom level, from which it should be displayed, needs to be set_
-* Center on map - _moves the map and places the track in the center of the screen of your device_
-* Calculate route - _calculates a route from the given track and allows for directly navigating it_
-* Change group
-* Delete
-* Sort
-* Select all / Deselect all - _allows you to (de)select all items within the list for multi-item-actions_
-* Export / Share - _allows you to export the selected track(s) to your phone storage or share it by e.g. mail_
+A similar “**three dots menu**” is available next to each single track item within a group. By clicking it or by **long-pressing the track's name** the item-specific context menu is opened which allows you to manage the selected track [4]:
+* _**Edit**_
+* _**Color **_- allows you to define a specific color for each track; by default, the color defined for the parent group is used
+* _**Track diagram**_ - opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track
+* _**Show on map**_ - when active, the selected track is shown on the map; the zoom level, from which it should be displayed, needs to be set
+* _**Center on map**_ - moves the map and places the track in the center of the screen of your device
+* _**Calculate route**_ - calculates a route from the given track and allows for directly navigating it
+* _**Change group**_
+* _**Delete**_
+* _**Sort**_
+* _**Select all / Deselect all**_ - allows you to (de)select all items within the list for multi-item-actions
+* _**Export / Share**_ - allows you to export the selected track(s) to your phone storage or share it by e.g. mail
 
 ## Swiping / selecting / sorting of items
 
 Cruiser provides the following functions for all items in "My collection":
-* **Swipe** any group or item to the **left** - _allows to delete the group/item (needs confirmation)_
-* **Swipe** any group to the **right** or just **tap its name** - _opens the group and shows all items in it_
-* **Swipe** a single favorite entry to the **right** - _selects and shows the favorite on the map and allows to set it as start point, destination, calculate a rount trip from/to the favorite's location or edit/move/delete or share it_
-* **Swipe** a single route entry to the **right** - _allows to load the route and/or just show it on the map_
-* **Swipe** a single track entry to the **right** - _allows to import it, depending on its format; the number of waypoints to be added can be defined_
-* **Tap the name** of any single list item - _marks the item; allows for multi-item-actions_
-* **Tap & drag the icon** of any group or item vertically - _allows to manually (re)order the list_
+* **Swipe** any group or item to the **left** - allows to delete the group/item _(needs confirmation)_
+* **Swipe** any group to the **right** or just **tap its name** - opens the group and shows all items in it
+* **Swipe** a single favorite entry to the **right** - selects and shows the favorite on the map and allows to set it as start point, destination, calculate a rount trip from/to the favorite's location or edit/move/delete or share it
+* **Swipe** a single route entry to the **right** - allows to load the route and/or just show it on the map
+* **Swipe** a single track entry to the **right** - allows to import it, depending on its format; the number of waypoints to be added can be defined
+* **Tap the name** of any single list item - marks the item; allows for multi-item-actions
+* **Tap & drag the icon** of any group or item vertically - allows to manually (re)order the list
 
 Some best-practices and example usages of favorites in Cruiser are shown on the [[Favorites guide]] page…
