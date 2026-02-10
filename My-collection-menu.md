@@ -5,7 +5,9 @@ The **"My collection"** menu contains four options, the first of which allows yo
 * **Routes**
 * **Tracks**
 
-## Add favorite
+<br />
+
+### Add favorite
 
 After selecting **"My collection" > "Add favorite"** [1], a crosshair centered on the currently visible map section is displayed [2] which allows you to select the exact location of the new favorite to be added.
 
@@ -28,7 +30,9 @@ After the favorite is stored, it can be **shown** on the map [5] with its name a
 
 By doing this, your current location is directly saved - with date & time as its name - to the very first of the favorite groups on your device. The favorite can then later be edited (renamed, sorted in a more suitable group, etc.) when your ride is finished.
 
-## Favorites
+<br />
+
+### Favorites
 
 By tapping **"My collection" > "Favorites"** [1] your collection of favorites (POI) is opened.
 
@@ -39,7 +43,7 @@ Favorites can be organised in any number of groups, whereby "Default" as well as
 <a href="https://github.com/user-attachments/assets/75843456-2247-45c5-8b5d-f2a40d018d28"><img src="https://github.com/user-attachments/assets/75843456-2247-45c5-8b5d-f2a40d018d28" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/a339b6dc-7e1d-40bd-afe4-e5f557701a03"><img src="https://github.com/user-attachments/assets/a339b6dc-7e1d-40bd-afe4-e5f557701a03" width="23%"></a>
 
-### Favorite groups
+#### Favorite groups
 
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in that group.
 
@@ -59,7 +63,7 @@ By clicking the "**three dots menu**" next to a group [2] or by **long-pressing 
 > [!NOTE]
 > The very first group of your list as well as the "No-go areas" group can't be deleted!
 
-### Favorite lists
+#### Favorite lists
 
 A similar "**three dots menu**" is available next to each single favorite item within a group. By clicking it or by **long-pressing the favorite's name**, the item-specific context menu is opened which allows you to manage the selected favorite [4]:
 * _**Edit**_
@@ -79,7 +83,9 @@ A similar "**three dots menu**" is available next to each single favorite item w
 > [!NOTE]
 > Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
 
-## Routes
+<br />
+
+### Routes
 
 Selecting **"My collection" > "Routes"** [1] brings you to all routes stored in your collection. Similar to favorites, also routes can be organised in groups.
 
@@ -88,7 +94,7 @@ Selecting **"My collection" > "Routes"** [1] brings you to all routes stored in 
 <a href="https://github.com/user-attachments/assets/d8781883-c8a6-40a1-937a-eff9e0a1ec0c"><img src="https://github.com/user-attachments/assets/d8781883-c8a6-40a1-937a-eff9e0a1ec0c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/c2b713db-a9bc-4ae0-a23e-c59cda11046b"><img src="https://github.com/user-attachments/assets/c2b713db-a9bc-4ae0-a23e-c59cda11046b" width="23%"></a>
 
-### Route groups
+#### Route groups
 
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in that group.
 
@@ -104,7 +110,7 @@ By clicking the "**three dots menu**" next to a group [2] or by **long-pressing 
 * _**Share**_ - allows you to share your routes; you are asked whether you want to share only the items of the selected group or of all groups
 * _**Delete**_
 
-### Route lists
+#### Route lists
 
 A similar "**three dots menu**" is available next to each single route item within a group. By clicking it or by **long-pressing the route's name**, the item-specific context menu is opened which allows you to manage the selected route [4]:
 * _**Edit**_
@@ -123,7 +129,9 @@ A similar "**three dots menu**" is available next to each single route item with
 > [!NOTE]
 > Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
 
-## Tracks
+<br />
+
+### Tracks
 
 Opening **"My Collection" >  "Tracks"** [1] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
@@ -132,7 +140,7 @@ Opening **"My Collection" >  "Tracks"** [1] brings you to all tracks of your col
 <a href="https://github.com/user-attachments/assets/71f7239b-9ac2-4e3d-ba99-00ea34f8d15d"><img src="https://github.com/user-attachments/assets/71f7239b-9ac2-4e3d-ba99-00ea34f8d15d" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/c9ae7269-885c-4e2b-9c5c-79274108adde"><img src="https://github.com/user-attachments/assets/c9ae7269-885c-4e2b-9c5c-79274108adde" width="23%"></a>
 
-### Track groups
+#### Track groups
 
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in it.
 
@@ -147,7 +155,7 @@ By clicking the "**three dots menu**" next to a group [2] or by **long-pressing 
 * _**Share**_ - allows you to share your tracks; you are asked whether you want to share only the items of the selected group or of all groups
 * _**Delete**_
 
-### Track lists
+#### Track lists
 
 A similar "**three dots menu**" is available next to each single track item within a group. By clicking it or by **long-pressing the track's name** the item-specific context menu is opened which allows you to manage the selected track [4]:
 * _**Edit**_
@@ -166,7 +174,9 @@ A similar "**three dots menu**" is available next to each single track item with
 > [!NOTE]
 > Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
 
-## Swiping / selecting / sorting of items
+<br />
+
+### Swiping / selecting / sorting of items
 
 Cruiser provides the following functions for all items in "My collection":
 * **Swipe** any group or item to the **left** - allows to delete the group/item _(needs confirmation)_
