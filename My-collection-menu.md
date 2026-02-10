@@ -1,9 +1,9 @@
 Cruiser provides you with a helpful management of favorites (POI), routes and tracks - to be found in the **[ Main ] > "My collection"** menu.
 
 The **"My collection"** menu contains four options, the first of which allows you to directly add a new favorite (POI). The remaining three options take you to the **three main sections**:
-* Favorites
-* Routes
-* Tracks
+* **Favorites**
+* **Routes**
+* **Tracks**
 
 ## Add favorite
 
