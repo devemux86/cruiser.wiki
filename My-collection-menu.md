@@ -14,7 +14,7 @@ After selecting **"My collection" > "Add favorite"** [1], a crosshair centered o
 <a href="https://github.com/user-attachments/assets/c78edba1-bea9-457e-ae11-c7a4a032b55d"><img src="https://github.com/user-attachments/assets/c78edba1-bea9-457e-ae11-c7a4a032b55d" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/1d3e5299-9a1b-454f-9f4c-c7de5af309ce"><img src="https://github.com/user-attachments/assets/1d3e5299-9a1b-454f-9f4c-c7de5af309ce" width="23%"></a>
 
-Move the map until the crosshair is at the desired location. When done, add the new favorite by tapping the “checkmark” button [3] on the screen.
+Move the map until the crosshair is at the desired location. When done, add the new favorite by tapping the "checkmark" button [3] on the screen.
 
 After that, properties like name, description and the desired favorite group [4] can be defined. _If you don't add any information, the location's coordinates are used as its name and the first of the favorite groups on your device is selected by default._
 
@@ -32,7 +32,7 @@ By doing this, your current location is directly saved - with date & time as its
 
 By tapping **"My collection" > "Favorites"** [1] your collection of favorites (POI) is opened.
 
-Favorites can be organised in any number of groups, whereby “Default” as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
+Favorites can be organised in any number of groups, whereby "Default" as well as "No-go areas" are predefined groups after a fresh installation of Cruiser.
 
 <a href="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051"><img src="https://github.com/user-attachments/assets/d558f4af-46fc-40a3-99d3-95fa32904051" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/7fe8bd97-3927-4354-aa9c-d38dd757a2b3"><img src="https://github.com/user-attachments/assets/7fe8bd97-3927-4354-aa9c-d38dd757a2b3" width="23%"></a>
@@ -43,15 +43,15 @@ Favorites can be organised in any number of groups, whereby “Default” as wel
 
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in that group.
 
-By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your favorites collection [3]. Most of them are self-explanatory:
+By clicking the "**three dots menu**" next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your favorites collection [3]. Most of them are self-explanatory:
 * _**New group**_
 * _**Edit**_
 * _**Icon**_ - allows you to define an icon, which later is shown on the map for all favorites of that group
 * _**Color**_ - allows you to define a color for that ^^ icon
 * _**Show on map**_ - when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
-* _**Use in navigation**_ - when active, the favorites of that group can be used during navigation and announced as “nearby favorites”
+* _**Use in navigation**_ - when active, the favorites of that group can be used during navigation and announced as "nearby favorites"
 * _**Sort**_ - with options to sort by name from A-Z or Z-A
-* _**Import**_ - initiates the import process to add new favorites to “My collection”; *.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats; you are asked whether you want to create a new group or update the selected group with the imported items
+* _**Import**_ - initiates the import process to add new favorites to "My collection"; *.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats; you are asked whether you want to create a new group or update the selected group with the imported items
 * _**Export**_ - allows you to export your favorites to your phone storage in *.gpx format; you are asked whether you want to export only the items of the selected group or all of your groups
 * _**Share**_ - allows you to share your favorites; you are asked whether you want to share only the items of the selected group or all of your groups
 * _**Delete**_
@@ -61,7 +61,7 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 
 ### Favorite lists
 
-A similar “**three dots menu**” is available next to each single favorite item within a group. By clicking it or by **long-pressing the favorite's name**, the item-specific context menu is opened which allows you to manage the selected favorite [4]:
+A similar "**three dots menu**" is available next to each single favorite item within a group. By clicking it or by **long-pressing the favorite's name**, the item-specific context menu is opened which allows you to manage the selected favorite [4]:
 * _**Edit**_
 * _**Icon**_ - allows you to define an item-specific icon
 * _**Color**_ - allows you to define a color for that ^^ icon
@@ -92,7 +92,7 @@ Selecting **"My collection" > "Routes"** [1] brings you to all routes stored in 
 
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in that group.
 
-By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your routes collection [3], most of which are self-explanatory:
+By clicking the "**three dots menu**" next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your routes collection [3], most of which are self-explanatory:
 * _**New group**_
 * _**Edit**_
 * _**Color**_ - allows you to define a color for all routes in that group
@@ -106,7 +106,7 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 
 ### Route lists
 
-A similar “**three dots menu**” is available next to each single route item within a group. By clicking it or by **long-pressing the route's name**, the item-specific context menu is opened which allows you to manage the selected route [4]:
+A similar "**three dots menu**" is available next to each single route item within a group. By clicking it or by **long-pressing the route's name**, the item-specific context menu is opened which allows you to manage the selected route [4]:
 * _**Edit**_
 * _**Color**_ - allows you to define a specific color for each route; by default, the color defined for the parent group is used
 * _**Route diagram**_ - opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route
@@ -125,7 +125,7 @@ A similar “**three dots menu**” is available next to each single route item 
 
 ## Tracks
 
-Opening **My Collection >  Tracks** [1] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
+Opening **"My Collection" >  "Tracks"** [1] brings you to all tracks of your collection. Which also, you guessed it, can be organised in groups.
 
 <a href="https://github.com/user-attachments/assets/f481c9ef-8052-4954-ad83-3007af52d705"><img src="https://github.com/user-attachments/assets/f481c9ef-8052-4954-ad83-3007af52d705" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/6fa780b9-70e0-44bb-9d46-3dbdfc00eae3"><img src="https://github.com/user-attachments/assets/6fa780b9-70e0-44bb-9d46-3dbdfc00eae3" width="23%"></a>
@@ -136,7 +136,7 @@ Opening **My Collection >  Tracks** [1] brings you to all tracks of your collect
 
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in it.
 
-By clicking the “**three dots menu**” next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your tracks collection [3], most of which are self-explanatory:
+By clicking the "**three dots menu**" next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your tracks collection [3], most of which are self-explanatory:
 * _**New group**_
 * _**Edit**_
 * _**Color **_- allows you to define a color for all tracks in that group
@@ -147,7 +147,7 @@ By clicking the “**three dots menu**” next to a group [2] or by **long-press
 
 ### Track lists
 
-A similar “**three dots menu**” is available next to each single track item within a group. By clicking it or by **long-pressing the track's name** the item-specific context menu is opened which allows you to manage the selected track [4]:
+A similar "**three dots menu**" is available next to each single track item within a group. By clicking it or by **long-pressing the track's name** the item-specific context menu is opened which allows you to manage the selected track [4]:
 * _**Edit**_
 * _**Color **_- allows you to define a specific color for each track; by default, the color defined for the parent group is used
 * _**Track diagram**_ - opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track
