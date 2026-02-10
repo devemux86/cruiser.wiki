@@ -2,16 +2,16 @@ When Cruiser starts up for the first time, an online map will attempt to load. Y
 
 The app's **main UI** in general looks as follows:
 
-<a href="https://github.com/user-attachments/assets/8b0e557d-62c2-4825-b3d4-7967aa5baa71"><img src="https://github.com/user-attachments/assets/8b0e557d-62c2-4825-b3d4-7967aa5baa71" width="24%"></a>
+<a href="https://github.com/user-attachments/assets/49be45e8-8607-4fc2-809f-24922052fb65"><img src="https://github.com/user-attachments/assets/49be45e8-8607-4fc2-809f-24922052fb65" width="24%"></a>
 
-1. Indicator of your current location
-1. Compass rose
-1. Search button (for the integrated offline search)
-1. Navigation button (to start _navigation_, _simulation_ of a route or _follow mode_)
-1. Main menu button
-1. Zoom-in button
-1. Zoom-out button
-1. GPS/location button (tapping it centers the map at your current location)
+1. Indicator of your **current location**
+1. **Compass** rose
+1. **Search** button (for the integrated offline search)
+1. **Navigation** button (to start _navigation_, _simulation_ of a route or _follow mode_)
+1. **Main menu** button
+1. **Zoom-in** button
+1. **Zoom-out** button
+1. **GPS/location** button (tapping it centers the map at your current location)
 1. Current map zoom
 
 From here, you have a variety of options:
