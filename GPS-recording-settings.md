@@ -1,4 +1,4 @@
-The GPS recording settings of Cruiser can be accessed via **[ Main ] > [ “Settings” ] > [ “GPS recording” ]**.
+The GPS recording settings of Cruiser can be accessed via **[ Main ] > "Settings" > "GPS recording"**.
 
 <a href="https://github.com/user-attachments/assets/c9a71f06-5bca-43a8-bbf4-eff7f54a41df"><img src="https://github.com/user-attachments/assets/c9a71f06-5bca-43a8-bbf4-eff7f54a41df" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/8c6f52b4-eaed-48a4-834d-a0d00af2a833"><img src="https://github.com/user-attachments/assets/8c6f52b4-eaed-48a4-834d-a0d00af2a833" width="23%"></a>
