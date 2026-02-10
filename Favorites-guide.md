@@ -2,13 +2,15 @@ The base functionality of handling all types of favorites in Cruiser is explaine
 
 As there are quite some interesting things you can do after favorites are added to Cruiser, let's have a look at some example usages or best-practices…
 
-## Navigate to an existing favorite
+<br />
+
+### Navigate to an existing favorite
 
 Let's say you have a favorite group which contains nice restaurants, diners or bars. You now want to go for a trip to one of the diners - e.g. to the (unfortunately now closed) “Oilers 69” in Haiming (Tyrol), Austria.
 
 You have now a few different ways to do so…
 
-### Select the favorite using the search function
+#### Select the favorite using the search function
 
 <a href="https://github.com/user-attachments/assets/10a8c7cd-e20f-4d27-82b1-262eaecc8597"><img src="https://github.com/user-attachments/assets/10a8c7cd-e20f-4d27-82b1-262eaecc8597" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/e1822b3b-e5e4-4ca6-977a-7676eed79cd2"><img src="https://github.com/user-attachments/assets/e1822b3b-e5e4-4ca6-977a-7676eed79cd2" width="23%"></a>
@@ -21,7 +23,7 @@ You have now a few different ways to do so…
 1. Select **“Set end”** from that context menu [4] to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** [5] to immediately start the navigation (or **long-press it** to **simulate** the route first).
 
-### Select the favorite from the "My collection" menu
+#### Select the favorite from the "My collection" menu
 
 <a href="https://github.com/user-attachments/assets/9c5f9513-c51b-4b4b-8cc6-f0056f2bde5c"><img src="https://github.com/user-attachments/assets/9c5f9513-c51b-4b4b-8cc6-f0056f2bde5c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/927b904f-c1ef-4334-8ca5-74391fd762c9"><img src="https://github.com/user-attachments/assets/927b904f-c1ef-4334-8ca5-74391fd762c9" width="23%"></a>
@@ -34,7 +36,7 @@ You have now a few different ways to do so…
 1. Select **“Set end”** from that context menu [4] to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (or **long-press it** to **simulate** the route first).
 
-### Select the favorite directly from the map
+#### Select the favorite directly from the map
 
 Of course it is also possible to simply
 
@@ -42,7 +44,9 @@ Of course it is also possible to simply
 1. Select **“Set end”** from that context menu to make Cruiser start calculating a route from your current location to the favorite.
 1. After the calculation is finished, Cruiser shows the route on the screen. Tap the **navigation button** to immediately start the navigation (or **long-press it** to **simulate** the route first).
 
-## Start a round trip calculation from/to a favorite
+<br />
+
+### Start a round trip calculation from/to a favorite
 
 Starting from version 5.3.0, Cruiser offers an option to generate round trips using the built-in BRouter (offline) engine. To create such a round trip from/to a favorite, follow the next steps.
 
@@ -65,7 +69,9 @@ Starting from version 5.3.0, Cruiser offers an option to generate round trips us
    * **Edit the round trip** like you would do for a normal route to further adapt it to your liking (i.e. change the routing profile, add/remove additional way points, reverse the route, etc.)
    * **Save** it to "[[My collection|My collection menu]]" for later usage
 
-## Use/share a favorite's coordinates
+<br />
+
+### Use/share a favorite's coordinates
 
 Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carinthia), Austria. You want to send the person the coordinates of the restaurant so they can easily find it.
 
@@ -78,12 +84,16 @@ Scenario: You want to meet a friend for dinner at a steakhouse in Velden (Carint
 1. A toast message informs about the **copied information** [3].
 1. You can now **send** the coordinates of the restaurant to the person in any way you like (WhatsApp, e-mail, …) and later enjoy dinner together. 
 
-## Save a "WOW-spot" favorite
+<br />
+
+### Save a "WOW-spot" favorite
 
 > [!NOTE]
 > Work in progress...
 
-## Check the surroundings of a favorite on Google Maps
+<br />
+
+### Check the surroundings of a favorite on Google Maps
 
 > [!NOTE]
 > Work in progress...
