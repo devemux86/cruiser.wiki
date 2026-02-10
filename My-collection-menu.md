@@ -50,17 +50,17 @@ Favorites can be organised in any number of groups, whereby "Default" as well as
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in that group.
 
 By clicking the "**three dots menu**" next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your favorites collection [3]. Most of them are self-explanatory:
-* _**New group**_
-* _**Edit**_
-* _**Icon**_ - allows you to define an icon, which later is shown on the map for all favorites of that group
-* _**Color**_ - allows you to define a color for that ^^ icon
-* _**Show on map**_ - when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
-* _**Use in navigation**_ - when active, the favorites of that group can be used during navigation and announced as "nearby favorites"
-* _**Sort**_ - with options to sort by name from A-Z or Z-A
-* _**Import**_ - initiates the import process to add new favorites to "My collection"; *.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats; you are asked whether you want to create a new group or update the selected group with the imported items
-* _**Export**_ - allows you to export your favorites to your phone storage in *.gpx format; you are asked whether you want to export only the items of the selected group or all of your groups
-* _**Share**_ - allows you to share your favorites; you are asked whether you want to share only the items of the selected group or all of your groups
-* _**Delete**_
+* _**"New group"**_
+* _**"Edit"**_
+* _**"Icon"**_ - allows you to define an icon, which later is shown on the map for all favorites of that group
+* _**"Color"**_ - allows you to define a color for that ^^ icon
+* _**"Show on map"**_ - when active, all favorites of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
+* _**"Use in navigation"**_ - when active, the favorites of that group can be used during navigation and announced as "nearby favorites"
+* _**"Sort"**_ - with options to sort by name from A-Z or Z-A
+* _**"Import"**_ - initiates the import process to add new favorites to "My collection"; *.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats; you are asked whether you want to create a new group or update the selected group with the imported items
+* _**"Export"**_ - allows you to export your favorites to your phone storage in *.gpx format; you are asked whether you want to export only the items of the selected group or all of your groups
+* _**"Share"**_ - allows you to share your favorites; you are asked whether you want to share only the items of the selected group or all of your groups
+* _**"Delete"**_
 
 > [!NOTE]
 > The very first group of your list as well as the "No-go areas" group can't be deleted!
@@ -68,19 +68,19 @@ By clicking the "**three dots menu**" next to a group [2] or by **long-pressing 
 #### Favorite lists
 
 A similar "**three dots menu**" is available next to each single favorite item within a group. By clicking it or by **long-pressing the favorite's name**, the item-specific context menu is opened which allows you to manage the selected favorite [4]:
-* _**Edit**_
-* _**Icon**_ - allows you to define an item-specific icon
-* _**Color**_ - allows you to define a color for that ^^ icon
-* _**Center on map**_ - moves the map and places the favorite in the center of the screen of your device
-* _**Select on map**_ - selects the favorite on the map and allows to involve it in certain navigation steps (e.g. set as destination, define as shaping point, extend existing route to it etc.)
-* _**Change group**_ - allows you to move the selected favorite item(s) to a different (existing!) favorites group
-* _**Sort**_ - with options to either sort by name from A-Z or Z-A or by distance (to you current location)
-* _**Select all / Deselect all**_ - allows you to (de)select all items within the group for multi-item-actions
-* _**Export**_ - allows you to export the selected favorite item(s) to your phone storage in *.gpx format
-* _**Share**_ - allows you to share the selected favorite item(s)
-* _**Coordinates**_ - copies the coordinates (latitude, longitude) of the selected favorite item(s) to the clipboard
-* _**Plus code**_ - copies the [plus code](https://en.wikipedia.org/wiki/Open_Location_Code) of the selected favorite item(s) to the clipboard
-* _**Delete**_
+* _**"Edit"**_
+* _**"Icon"**_ - allows you to define an item-specific icon
+* _**"Color"**_ - allows you to define a color for that ^^ icon
+* _**"Center on map"**_ - moves the map and places the favorite in the center of the screen of your device
+* _**"Select on map"**_ - selects the favorite on the map and allows to involve it in certain navigation steps (e.g. set as destination, define as shaping point, extend existing route to it etc.)
+* _**"Change group"**_ - allows you to move the selected favorite item(s) to a different (existing!) favorites group
+* _**"Sort"**_ - with options to either sort by name from A-Z or Z-A or by distance (to you current location)
+* _**"Select all / Deselect all"**_ - allows you to (de)select all items within the group for multi-item-actions
+* _**"Export"**_ - allows you to export the selected favorite item(s) to your phone storage in *.gpx format
+* _**"Share"**_ - allows you to share the selected favorite item(s)
+* _**"Coordinates"**_ - copies the coordinates (latitude, longitude) of the selected favorite item(s) to the clipboard
+* _**"Plus code"**_ - copies the [plus code](https://en.wikipedia.org/wiki/Open_Location_Code) of the selected favorite item(s) to the clipboard
+* _**"Delete"**_
 
 > [!NOTE]
 > Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
@@ -101,32 +101,32 @@ Selecting **"My collection" > "Routes"** [1] brings you to all routes stored in 
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in that group.
 
 By clicking the "**three dots menu**" next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your routes collection [3], most of which are self-explanatory:
-* _**New group**_
-* _**Edit**_
-* _**Color**_ - allows you to define a color for all routes in that group
-* _**Show on map**_ - when active, all routes of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
-* _**Save planned route <sup>*</sup>**_ - selecting this option saves the currently loaded route to the selected group; _*) only shown when a route is currently planned and loaded/shown on the screen_
-* _**Sort**_ - with options to sort by name from A-Z or Z-A
-* _**Import**_ - initiates the import process to add new routes to the selected group; *.gpx, *.gpz, *.geojson, *.json, *.kurviger, *.kml, *.kmz and *.zip are supported formats
-* _**Export**_ - allows you to export your routes to your phone storage; *.gpx, *.json, *.kurviger and *.csv are supported formats; you are asked whether you want to export only the items of the selected group or of all groups
-* _**Share**_ - allows you to share your routes; you are asked whether you want to share only the items of the selected group or of all groups
-* _**Delete**_
+* _**"New group"**_
+* _**"Edit"**_
+* _**"Color"**_ - allows you to define a color for all routes in that group
+* _**"Show on map"**_ - when active, all routes of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
+* _**"Save planned route <sup>*</sup>"**_ - selecting this option saves the currently loaded route to the selected group; _*) only shown when a route is currently planned and loaded/shown on the screen_
+* _**"Sort"**_ - with options to sort by name from A-Z or Z-A
+* _**"Import"**_ - initiates the import process to add new routes to the selected group; *.gpx, *.gpz, *.geojson, *.json, *.kurviger, *.kml, *.kmz and *.zip are supported formats
+* _**"Export"**_ - allows you to export your routes to your phone storage; *.gpx, *.json, *.kurviger and *.csv are supported formats; you are asked whether you want to export only the items of the selected group or of all groups
+* _**"Share"**_ - allows you to share your routes; you are asked whether you want to share only the items of the selected group or of all groups
+* _**"Delete"**_
 
 #### Route lists
 
 A similar "**three dots menu**" is available next to each single route item within a group. By clicking it or by **long-pressing the route's name**, the item-specific context menu is opened which allows you to manage the selected route [4]:
-* _**Edit**_
-* _**Color**_ - allows you to define a specific color for each route; by default, the color defined for the parent group is used
-* _**Route diagram**_ - opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route
-* _**Show on map**_ - when active, the selected route is shown on the map; the zoom level, from which it should be displayed, needs to be set
-* _**Load route**_ - loads the route and allows to edit it or start navigating right away
-* _**Overwrite with planned route <sup>*</sup>**_ - selecting this option overwrites the selected route with the currently loaded one; _*) only shown when a route is currently planned and loaded/shown on the screen_
-* _**Change group**_ - allows you to move the selected route item(s) to a different (existing!) routes group
-* _**Sort**_ - with options to either sort by name from A-Z or Z-A, by route length or by route duration
-* _**Select all / Deselect all**_ - allows you to (de)select all items within the group for multi-item-actions
-* _**Export**_ - allows you to export the selected route item(s) to your phone storage; *.gpx, *.json, *.kurviger and *.csv are supported formats
-* _**Share**_ - allows you to share the selected route item(s)
-* _**Delete**_
+* _**"Edit"**_
+* _**"Color"**_ - allows you to define a specific color for each route; by default, the color defined for the parent group is used
+* _**"Route diagram"**_ - opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route
+* _**"Show on map"**_ - when active, the selected route is shown on the map; the zoom level, from which it should be displayed, needs to be set
+* _**"Load route"**_ - loads the route and allows to edit it or start navigating right away
+* _**"Overwrite with planned route <sup>*</sup>"**_ - selecting this option overwrites the selected route with the currently loaded one; _*) only shown when a route is currently planned and loaded/shown on the screen_
+* _**"Change group"**_ - allows you to move the selected route item(s) to a different (existing!) routes group
+* _**"Sort"**_ - with options to either sort by name from A-Z or Z-A, by route length or by route duration
+* _**"Select all / Deselect all"**_ - allows you to (de)select all items within the group for multi-item-actions
+* _**"Export"**_ - allows you to export the selected route item(s) to your phone storage; *.gpx, *.json, *.kurviger and *.csv are supported formats
+* _**"Share"**_ - allows you to share the selected route item(s)
+* _**"Delete"**_
 
 > [!NOTE]
 > Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
@@ -147,31 +147,31 @@ Opening **"My Collection" >  "Tracks"** [1] brings you to all tracks of your col
 By **tapping the name** of a group or **swiping it to the right** it is opened and shows all items stored in it.
 
 By clicking the "**three dots menu**" next to a group [2] or by **long-pressing the group's name** you are offered a context menu with options to manage your tracks collection [3], most of which are self-explanatory:
-* _**New group**_
-* _**Edit**_
-* _**Color**_- allows you to define a color for all tracks in that group
-* _**Show on map**_ - when active, all tracks of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
-* _**Sort**_ - with options to sort by name from A-Z or Z-A
-* _**Import**_ - initiates the import process to add new tracks to the selected group; *.gpx, *.gpz, *.geojson, *.json, *.kurviger, *.kml, *.kmz and *.zip are supported formats
-* _**Export**_ - allows you to export your tracks to your phone storage in *.zip format; you are asked whether you want to export only the items of the selected group or of all groups
-* _**Share**_ - allows you to share your tracks; you are asked whether you want to share only the items of the selected group or of all groups
-* _**Delete**_
+* _**"New group"**_
+* _**"Edit"**_
+* _**"Color"**_- allows you to define a color for all tracks in that group
+* _**"Show on map"**_ - when active, all tracks of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
+* _**"Sort"**_ - with options to sort by name from A-Z or Z-A
+* _**"Import"**_ - initiates the import process to add new tracks to the selected group; *.gpx, *.gpz, *.geojson, *.json, *.kurviger, *.kml, *.kmz and *.zip are supported formats
+* _**"Export"**_ - allows you to export your tracks to your phone storage in *.zip format; you are asked whether you want to export only the items of the selected group or of all groups
+* _**"Share"**_ - allows you to share your tracks; you are asked whether you want to share only the items of the selected group or of all groups
+* _**"Delete"**_
 
 #### Track lists
 
 A similar "**three dots menu**" is available next to each single track item within a group. By clicking it or by **long-pressing the track's name** the item-specific context menu is opened which allows you to manage the selected track [4]:
-* _**Edit**_
-* _**Color**_- allows you to define a specific color for each track; by default, the color defined for the parent group is used
-* _**Track diagram**_ - opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track
-* _**Show on map**_ - when active, the selected track is shown on the map; the zoom level, from which it should be displayed, needs to be set
-* _**Center on map**_ - moves the map and places the track in the center of the screen of your device
-* _**Calculate route**_ - calculates a route from the selected track and allows for directly navigating it
-* _**Change group**_ - allows you to move the selected track item(s) to a different (existing!) tracks group
-* _**Sort**_ -with options to either sort by name from A-Z or Z-A, by track length or by track duration
-* _**Select all / Deselect all**_ - allows you to (de)select all items within the group for multi-item-actions
-* _**Export**_ - allows you to export the selected track item(s) to your phone storage in *.gpx format
-* _**Share**_ - allows you to share the selected track item(s)
-* _**Delete**_
+* _**"Edit"**_
+* _**"Color"**_- allows you to define a specific color for each track; by default, the color defined for the parent group is used
+* _**"Track diagram"**_ - opens a track diagram of the selected track showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the track
+* _**"Show on map"**_ - when active, the selected track is shown on the map; the zoom level, from which it should be displayed, needs to be set
+* _**"Center on map"**_ - moves the map and places the track in the center of the screen of your device
+* _**"Calculate route"**_ - calculates a route from the selected track and allows for directly navigating it
+* _**"Change group"**_ - allows you to move the selected track item(s) to a different (existing!) tracks group
+* _**"Sort"**_ -with options to either sort by name from A-Z or Z-A, by track length or by track duration
+* _**"Select all / Deselect all"**_ - allows you to (de)select all items within the group for multi-item-actions
+* _**"Export"**_ - allows you to export the selected track item(s) to your phone storage in *.gpx format
+* _**"Share"**_ - allows you to share the selected track item(s)
+* _**"Delete"**_
 
 > [!NOTE]
 > Be aware that - depending on the screen resolution of your device - the item-specific context menu might require scrolling to see the whole list of avilable options! The orange arrow in above screenshot [4] should indicate this...
