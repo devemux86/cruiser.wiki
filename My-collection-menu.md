@@ -58,8 +58,8 @@ By clicking the "**three dots menu**" next to a group [2] or by **long-pressing 
 * _**"Use in navigation"**_ - when active, the favorites of that group can be used during navigation and announced as "nearby favorites"
 * _**"Sort"**_ - with options to sort by name from A-Z or Z-A
 * _**"Import"**_ - initiates the import process to add new favorites to "My collection"; *.gpx, *.gpz, *.geojson, *.kml, *.kmz and *.zip are supported formats; you are asked whether you want to create a new group or update the selected group with the imported items
-* _**"Export"**_ - allows you to export your favorites to your phone storage in *.gpx format; you are asked whether you want to export only the items of the selected group or all of your groups
-* _**"Share"**_ - allows you to share your favorites; you are asked whether you want to share only the items of the selected group or all of your groups
+* _**"Export"**_ - allows you to export your favorites to your phone storage in *.gpx format; you are asked whether you want to export only the items of the selected group or of all groups
+* _**"Share"**_ - allows you to share your favorites; you are asked whether you want to share only the items of the selected group or of all groups
 * _**"Delete"**_
 
 > [!NOTE]
@@ -105,7 +105,7 @@ By clicking the "**three dots menu**" next to a group [2] or by **long-pressing 
 * _**"Edit"**_
 * _**"Color"**_ - allows you to define a color for all routes in that group
 * _**"Show on map"**_ - when active, all routes of that group are shown on the map; the zoom level, from which the group's items should be displayed, needs to be set
-* _**"Save planned route <sup>*</sup>"**_ - selecting this option saves the currently loaded route to the selected group; _*) only shown when a route is currently planned and loaded/shown on the screen_
+* _**"Save planned route"** <sup>*</sup>_ - selecting this option saves the currently loaded route to the selected group; _*) only shown when a route is currently planned and loaded/shown on the screen_
 * _**"Sort"**_ - with options to sort by name from A-Z or Z-A
 * _**"Import"**_ - initiates the import process to add new routes to the selected group; *.gpx, *.gpz, *.geojson, *.json, *.kurviger, *.kml, *.kmz and *.zip are supported formats
 * _**"Export"**_ - allows you to export your routes to your phone storage; *.gpx, *.json, *.kurviger and *.csv are supported formats; you are asked whether you want to export only the items of the selected group or of all groups
@@ -120,7 +120,7 @@ A similar "**three dots menu**" is available next to each single route item with
 * _**"Route diagram"**_ - opens a route diagram of the selected route showing the total distance, estimated travel time, ascends and descends as well as the elevation of each point of the route
 * _**"Show on map"**_ - when active, the selected route is shown on the map; the zoom level, from which it should be displayed, needs to be set
 * _**"Load route"**_ - loads the route and allows to edit it or start navigating right away
-* _**"Overwrite with planned route <sup>*</sup>"**_ - selecting this option overwrites the selected route with the currently loaded one; _*) only shown when a route is currently planned and loaded/shown on the screen_
+* _**"Overwrite with planned route"** <sup>*</sup>_ - selecting this option overwrites the selected route with the currently loaded one; _*) only shown when a route is currently planned and loaded/shown on the screen_
 * _**"Change group"**_ - allows you to move the selected route item(s) to a different (existing!) routes group
 * _**"Sort"**_ - with options to either sort by name from A-Z or Z-A, by route length or by route duration
 * _**"Select all / Deselect all"**_ - allows you to (de)select all items within the group for multi-item-actions
@@ -183,9 +183,9 @@ A similar "**three dots menu**" is available next to each single track item with
 Cruiser provides the following functions for all items in "My collection":
 * **Swipe** any group or item to the **left** - allows to delete the group/item _(needs confirmation)_
 * **Swipe** any group to the **right** or just **tap its name** - opens the group and shows all items in it
-* **Swipe** a single favorite entry to the **right** - selects and shows the favorite on the map and allows to set it as start point, destination, calculate a rount trip from/to the favorite's location or edit/move/delete or share it
+* **Swipe** a single favorite entry to the **right** - opens the item-specific context menu of the selected favorite item with all options
 * **Swipe** a single route entry to the **right** - allows to load the route and/or just show it on the map
-* **Swipe** a single track entry to the **right** - allows to import it, depending on its format; the number of waypoints to be added can be defined
+* **Swipe** a single track entry to the **right** - allows to import it to generate a route out of it; you can select whether you want Cruiser to recalculate the route with the set routing options or create a route from the track "as is"; the number of waypoints to be added can be defined
 * **Tap the name** of any single list item - marks the item; allows for multi-item-actions
 * **Tap & drag the icon** of any group or item vertically - allows to manually (re)order the list
 
