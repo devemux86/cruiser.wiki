@@ -92,7 +92,9 @@ The following settings can be applied for each profile:
 > [!NOTE]
 > Work in progress...
 
-#### Route diagram
+<br />
+
+### Route diagram
 
 When activated, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
