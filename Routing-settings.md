@@ -99,12 +99,11 @@ When activated, BRouter (offline) avoids unnecessary u-turns when calculating a 
 
 With this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route.
 
-When activated, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]. The route diagram shows just the direct route without the short detour [2].
-
-When deactivated, BRouter (offline) will apply all waypoints exactly as set [3]. In this case, the route diagram clearly shows the short detour, including the different ascents and descents [4].
-
 <a href="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f"><img src="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c"><img src="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c" width="23%"></a>
+
+* _"**Activated**"_ - inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]; the route diagram in the example below shows just the direct route without the short detour [2]; _possible range **0 m - 1 km**_
+* _"**Deactivated**"_ - BRouter (offline) will include all waypoints exactly as set [3]; in this case, the route diagram clearly shows the short detour, including the different ascents and descents [4]
 
 > [!NOTE]
 > Work in progress...
