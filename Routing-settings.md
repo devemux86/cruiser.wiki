@@ -89,6 +89,23 @@ The following settings can be applied for each profile:
 <a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="23%"></a>
 
+The advanced settings for BRouter (offline) allow to fine-tune the routing behaviour of the routing engine.
+
+#### Avoid u-turns
+
+When activated, BRouter (offline) avoids unnecessary u-turns when calculating a route. This can prevent unwanted detours if a more direct route can be followed.
+
+#### Correct misplaced waypoints
+
+With this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route.
+
+When activated, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]. The route diagram shows just the direct route without the short detour [2].
+
+When deactivated, BRouter (offline) will apply all waypoints exactly as set [3]. In this case, the route diagram clearly shows the short detour, including the different ascents and descents [4].
+
+<a href="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f"><img src="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f" width="23%"></a>
+<a href="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c"><img src="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c" width="23%"></a>
+
 > [!NOTE]
 > Work in progress...
 
