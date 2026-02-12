@@ -91,11 +91,11 @@ The following settings can be applied for each profile:
 
 The advanced settings for BRouter (offline) allow to fine-tune the routing behaviour of the routing engine.
 
-#### Avoid u-turns
+##### Avoid u-turns
 
 When activated, BRouter (offline) avoids unnecessary u-turns when calculating a route. This can prevent unwanted detours if a more direct route can be followed.
 
-#### Correct misplaced waypoints
+##### Correct misplaced waypoints
 
 With this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route.
 
