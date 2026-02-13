@@ -50,7 +50,7 @@ During navigation, you'll see the information panels depending on the used routi
 
 <br />
 
-### Routing > BRouter (offline) > Profiles (curvy route example profile)
+### Routing > BRouter (offline) > Profiles (e.g. "Curvy route")
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c"><img src="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c" width="23%"></a>
