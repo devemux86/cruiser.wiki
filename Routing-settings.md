@@ -127,7 +127,7 @@ Here you can define the BRouter (offline) profile which should be used by the ro
 
 You can either use the predefined _**internal driving profile**_ or open an _**external profile**_, which can be adopted to your personal routing preferences. See [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference.
 
-When an external profile is defined, it can be directly edited within the app via **Settings > Routing > BRouter (offline) > "name of your profile"**.
+When an external profile is defined, it can be directly edited within the app via **[ Main ] > "Settings" > "Routing" > "BRouter (offline)" > "_[Name of your profile]_"**.
 
 <br />
 
