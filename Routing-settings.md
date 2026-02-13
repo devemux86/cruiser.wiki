@@ -112,18 +112,22 @@ When _**deactivated**_, BRouter (offline) will include all waypoints exactly as 
 
 #### Use straight line at distant waypoints
 
-This setting allows to include waypoints in a route where routing via streets or paths would be not possible. When _**activated**_, the routing profile is automatically switched to "straigh line routing" from/to these distant waypoints.
+This setting allows to include waypoints in a route where routing via streets or paths would usually not be possible. When _**activated**_, the routing profile is automatically switched to "straigh line routing" from/to these distant waypoints.
 
 #### Alternative routes
 
-With this setting you can ask the BRouter (offline) routing engine to calculate different routes to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
+With this setting you can ask the BRouter (offline) routing engine to calculate _**different routes**_ to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
 
 > [!NOTE]
 > Please be aware that setting more than one alternative route might have a huge impact on route calculation duration!
 
 #### BRouter profile
 
-Here you can define the BRouter (offline) profile which should be used by the routing engine to calculate the routes. You can either use the predefined internal driving profile or open an external profile, which can be adopted to your personal routing preferences. See [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference.
+Here you can define the BRouter (offline) profile which should be used by the routing engine to calculate the routes.
+
+You can either use the predefined _**internal driving profile**_ or open an _**external profile**_, which can be adopted to your personal routing preferences. See [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference.
+
+When an external profile is defined, it can be directly edited within the app via **Settings > Routing > BRouter (offline) > "name of your profile"**.
 
 <br />
 
