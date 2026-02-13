@@ -32,11 +32,13 @@ Defines the track width of a displayed GPS track.
 
 #### Direction arrows
 
-When activated, small arrows indicating a track's direction are displayed on the map.
+* _**Activated**_ - Small arrows indicating a track's direction are displayed on the map.
+* _**Deactivated**_ - No direction indicators are shown.
 
 #### Dashed line
 
-When activated, tracks are displayed as dashed lines instead of solid ones
+* _**Activated**_ - Tracks are displayed as dashed lines on the map.
+* _**Deactivated**_ - Solid lines are used to show tracks.
 
 <br />
 
