@@ -37,7 +37,7 @@ You can switch between different location service providers and see which one wo
 
 <br />
 
-### Appearance
+### Location > Appearance
 
 <a href="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c"><img src="https://github.com/user-attachments/assets/70ed39ad-2f5e-461a-b7fd-a7a04535170c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973"><img src="https://github.com/user-attachments/assets/71760123-9f96-4818-bf38-fc456f282973" width="23%"></a>
@@ -60,7 +60,7 @@ Defines the look of the location indicator. Available options are:
 
 <br />
 
-### Advanced
+### Location > Advanced
 
 <a href="https://github.com/user-attachments/assets/1ddbf9bd-4249-4aa0-8f4b-277986f9c3d7"><img src="https://github.com/user-attachments/assets/1ddbf9bd-4249-4aa0-8f4b-277986f9c3d7" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/94898bc2-288c-4310-a488-ea99a395ac8a"><img src="https://github.com/user-attachments/assets/94898bc2-288c-4310-a488-ea99a395ac8a" width="23%"></a>
