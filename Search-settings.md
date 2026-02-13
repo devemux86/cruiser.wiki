@@ -7,10 +7,10 @@ Cruiser offers an integrated (offline) search which helps you finding locations,
 #### Search
 
 Allows you to define which types of content should be included when executing (offline) searches. Items with active checkmarks are included, following options can be set:
-  * _"**Favorites**"_ - expands the search to include favorites from "[My collection](https://github.com/devemux86/cruiser/wiki/My-collection-menu)"
-  * _"**Routes**"_ - includes routes from "My collection"
-  * _"**Tracks**"_ - includes tracks from "My collection"
-  * _"**Points of interest**"_ (POI) - adds all types of POI (e.g. ATMs, grocery stores, pharmacies) to the search
+  * _"**Favorites**"_ - Expands the search to include favorites from "[My collection](https://github.com/devemux86/cruiser/wiki/My-collection-menu)".
+  * _"**Routes**"_ - Includes routes from "My collection".
+  * _"**Tracks**"_ - Includes tracks from "My collection".
+  * _"**Points of interest**"_ (POI) - Adds all types of POI (e.g. ATMs, grocery stores, pharmacies) to the search.
   * _"**Online**"_
 
 <br />
