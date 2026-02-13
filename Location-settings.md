@@ -6,34 +6,39 @@ The location settings of Cruiser can be accessed via **[ Main ] > "Settings" > "
 
 #### Animated location 
 
-When activated, Cruiser tries to animate the map display between two GPS signals during navigation. Background: The GPS signal is updated only once a second. The result is that the map display looks smoother while driving.
+The GPS signal is updated only once a second. As a result, the map display may stutter while driving.
+
+* _**Activated**_ - Cruiser tries to animate the map display between two GPS signals during navigation. This could result in a smoother map display.
+* _**Deactivated**_ - The location is shown without intermediate (calculated) positions.
 
 #### Kalman filter
 
-Switch to (de-)/activate the Kalman filter.
-
 A Kalman filter is an algorithm to calculate a stable, continuous position and motion estimate from noisy sensor data (GPS, acceleration, gyroscope, compass, wheel speed, etc.).
+
+* _**Activated**_ - A Kalman filter is applied.
+* _**Deactivated**_ - The GPS position is displayed as received from the GPS sensor.
 
 > [!NOTE]
 > Unfortunately, a reliable position calculation in (long) tunnels or underground routes is not yet possible, even with the Kalman filter activated.
 
 #### Location at arrow tip 
 
-When activated, your current location is set to be at the arrow tip in the location indiator [1] during navigation. This allows to have a bit more visibility in front of the arrow, especially at very high zoom levels. If deactivated, your location is set to be in the center of the arrow in the location indicator [2].
+* _**Activated**_ - Your current location is set to be at the arrow tip in the location indiator [1] during navigation. This allows to have a bit more visibility in front of the arrow, especially at very high zoom levels.
+* _**Deactivated**_ - The current location is set to be in the center of the arrow in the location indicator [2].
 
 <a href="https://github.com/user-attachments/assets/5d72731b-efe3-46ce-b7ff-3558c3a30371"><img src="https://github.com/user-attachments/assets/5d72731b-efe3-46ce-b7ff-3558c3a30371" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/c8cdc828-39c7-45aa-ac1a-d791e35a147a"><img src="https://github.com/user-attachments/assets/c8cdc828-39c7-45aa-ac1a-d791e35a147a" width="23%"></a>
 
 #### Location orientation
 
-* _"**Movement direction**"_ - the location arrow gets its orientation by the movement direction or
-* _"**Compass direction**"_ - by compass direction
+* _"**Movement direction**"_ - The location arrow gets its orientation by the movement direction.
+* _"**Compass direction**"_ - The orientation is determined from the compass direction.
 
 #### Location service
 
 You can switch between different location service providers and see which one works better on your device.
-* _"**Android**"_ - directly uses the GPS sensor
-* _"**Google**"_ - is advertised to combine signals, maximize accuracy and reduce battery usage
+* _"**Android**"_ - Directly uses the GPS sensor.
+* _"**Google**"_ - Is advertised to combine signals, maximize accuracy and reduce battery usage.
 
 <br />
 
