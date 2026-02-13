@@ -7,8 +7,8 @@ The voice guidance settings of Cruiser can be accessed via **[ Main ] > "Setting
 #### Voice guidance
 
 Cruiser provides voice guidance to navigate your route without the need of looking at your display again and again during driving. The voice guidance can be individually parameterized to adapt the turn-by-turn instructions to personal needs.
-* _"**Activated**"_ - turn-by-turn instructions are available
-* _"**Deactivated**"_ - no acustic directions are given, navigation needs to be done 100% visually
+* _**Activated**_ - turn-by-turn instructions are available
+* _**Deactivated**_ - no acustic directions are given, navigation needs to be done 100% visually
 
 > [!TIP]
 > You can (de-)/activate voice guidance also during navigation by **long-pressing the direction panel > "Voice guidance"**!
