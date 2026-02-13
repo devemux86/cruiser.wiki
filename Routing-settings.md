@@ -116,7 +116,7 @@ This setting allows to include waypoints in a route where routing via streets or
 
 #### Alternative routes
 
-With this setting you can ask the BRouter (offline) routing engine to calculate _**different routes**_ to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
+With this setting you can ask the routing engine to calculate _**different routes**_ to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
 
 > [!NOTE]
 > Please be aware that setting more than one alternative route might have a huge impact on route calculation duration!
