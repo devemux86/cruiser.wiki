@@ -9,7 +9,7 @@ The location settings of Cruiser can be accessed via **[ Main ] > "Settings" > "
 The GPS signal is updated only once a second. As a result, the map display may stutter while driving.
 
 * _**Activated**_ - Cruiser tries to animate the map display between two GPS signals during navigation. This could result in a smoother map display.
-* _**Deactivated**_ - The location is shown without intermediate (calculated) positions.
+* _**Deactivated**_ - The location is shown without animated positions.
 
 #### Kalman filter
 
