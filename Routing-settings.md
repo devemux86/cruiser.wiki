@@ -134,7 +134,7 @@ You can either use the predefined _**internal driving profile**_ or open an _**e
 
 ### Route diagram
 
-When activated, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
+When _**activated**_, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
 <a href="https://github.com/user-attachments/assets/01602b8f-c098-4409-8125-fed8e386966e"><img src="https://github.com/user-attachments/assets/01602b8f-c098-4409-8125-fed8e386966e" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/3f358d46-6917-4da3-91f9-66a3a2106f95"><img src="https://github.com/user-attachments/assets/3f358d46-6917-4da3-91f9-66a3a2106f95" width="23%"></a>
