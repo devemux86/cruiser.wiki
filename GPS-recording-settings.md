@@ -40,7 +40,7 @@ When activated, tracks are displayed as dashed lines instead of solid ones
 
 <br />
 
-### Filters
+### GPS recording > Filters
 
 <a href="https://github.com/user-attachments/assets/09cfa31d-ea72-4bda-b384-3d37f78c3887"><img src="https://github.com/user-attachments/assets/09cfa31d-ea72-4bda-b384-3d37f78c3887" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/6fca0c87-0766-4f8c-a16e-bcb2ab9ad5f7"><img src="https://github.com/user-attachments/assets/6fca0c87-0766-4f8c-a16e-bcb2ab9ad5f7" width="23%"></a>
