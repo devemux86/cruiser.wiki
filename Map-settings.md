@@ -24,7 +24,7 @@ The "Map orientation" setting determines how the map is oriented during navigati
 
 <br />
 
-### Layers
+### Map > Layers
 
 <a href="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c"><img src="https://github.com/user-attachments/assets/8788d645-18e5-40ac-9840-1bdcd8c48d0c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2"><img src="https://github.com/user-attachments/assets/b883c2b4-ad4b-4feb-8128-03c962cb1ac2" width="23%"></a>
@@ -47,7 +47,7 @@ Defines if and how 3D buildings should be displayed. Available options are:
 
 <br />
 
-### Appearance
+### Map > Appearance
 
 <a href="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd"><img src="https://github.com/user-attachments/assets/480962a4-6ecd-41b5-b1e3-64c18cca34fd" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a"><img src="https://github.com/user-attachments/assets/245c5ac2-3e41-472a-9697-55e7c897b79a" width="23%"></a>
@@ -74,7 +74,7 @@ When activated, icons (POI, ...) which are located close together are displayed 
 
 <br />
 
-### Advanced
+### Map > Advanced
 
 <a href="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9"><img src="https://github.com/user-attachments/assets/f94af3f5-d0e7-4eb7-a1b8-9a9c77a9cbe9" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9"><img src="https://github.com/user-attachments/assets/175db43c-c98f-4e99-8137-73ee38453ef9" width="23%"></a>
@@ -89,4 +89,3 @@ Defines the priority of the map rendering. Options are:
 
 * _"**Mapsforge**"_ - 2D view only, compatible with OpenAndroMaps and Freizeitkarte
 * _"**VTM (OpenGL)**"_ - 3D view, stepless zoom levels
-
