@@ -101,7 +101,7 @@ The advanced settings for BRouter (offline) allow to fine-tune the routing behav
 <a href="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f"><img src="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c"><img src="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c" width="23%"></a>
 
-* _**Use straight line at distant waypoints**_ - This setting allows to include waypoints in a route where routing via streets or paths would usually not be possible. When _**activated**_, the routing profile is automatically switched to "straigh line routing" from/to these distant waypoints.
+* _**Use straight line at distant waypoints**_ - This setting allows to include waypoints in a route where routing via streets or paths would usually not be possible. When _**activated**_, the routing profile is automatically switched to "straight line routing" from/to these distant waypoints.
 * _**Alternative routes**_ - With this setting you can ask the routing engine to calculate _**different routes**_ to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
 
 > [!IMPORTANT]
