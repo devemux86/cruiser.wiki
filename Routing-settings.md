@@ -76,12 +76,12 @@ The following settings can be applied for each profile:
 * _**"Avoid residential roads"** - possible range: **Off; 1-100 %**_
 * _**"Avoid unpaved roads"** - possible range: **Off; On**_
 * _**"Off-road tracks"** - possible range: **Off; On**_
-* _**"Ignore closed roads"**_ - allows to route also via roads which are closed; this can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; _possible range: **Off; On**_
+* _**"Ignore closed roads"**_ - Allows to route also via roads which are closed. This can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; _possible range: **Off; On**_
 * _**"Avoid cities"** - possible range: **Off; On**_
 * _**"Prefer forests and green areas"** - possible range: **Off; On**_
 * _**"Avoid high speed roads"** - possible range: **10-250 km/h**_
-* _**"Edit"**_ - allows to rename the profile
-* _**"Reset"**_ - resets the profile to its defaults
+* _**"Edit"**_ - Allows to rename the profile.
+* _**"Reset"**_ - Resets the profile to its defaults.
 
 > [!WARNING]
 > Of course, no avoidances that interfere with each other should be activated at the same time, e.g. having “Avoid unpaved roads” and “Off-road tracks” activated together might be a bad idea ;-).
@@ -95,8 +95,8 @@ The following settings can be applied for each profile:
 
 The advanced settings for BRouter (offline) allow to fine-tune the routing behaviour of the routing engine.
 
-* _**Avoid u-turns**_ - when _**activated**_, BRouter (offline) avoids unnecessary u-turns when generating a route;his can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing
-* _**Correct misplaced waypoints**_ - with this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route; when _**activated**_, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]; the route diagram in the screenshot below shows just the direct route without the short detour [2]; when _**deactivated**_, BRouter (offline) includes all waypoints exactly as set [3]; in this case, the route diagram clearly shows the short detour, including the different ascents and descents [4]; _possible range: **0 m - 1 km**_
+* _**Avoid u-turns**_ - When _**activated**_, BRouter (offline) avoids unnecessary u-turns when generating a route. This can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing
+* _**Correct misplaced waypoints**_ - With this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route. When _**activated**_, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]. The route diagram in the screenshot below shows just the direct route without the short detour [2]. When _**deactivated**_, BRouter (offline) includes all waypoints exactly as set [3]. In this case, the route diagram clearly shows the short detour, including the different ascents and descents [4]; _possible range: **0 m - 1 km**_
 
 <a href="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f"><img src="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c"><img src="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c" width="23%"></a>
@@ -154,9 +154,9 @@ If you want to see the details of a certain point of the route with the route di
 With these settings you can fully customize the colors of your routes and/or route sections. In addition to predefined colors from a dropdown, you can freely define your own custom colors in RGB style.
 
 You can set separate colors for:
-* _**"Route color"**_ - This color is used to display the route _during navigation_
-* _**"Off road tracks"**_ - Used for paths, hiking trails or non-paved sections of a route
-* _**"Straight line"**_ - The color for straight line or beeline route sections
+* _**"Route color"**_ - This color is used to display the route _during navigation_.
+* _**"Off road tracks"**_ - Used for paths, hiking trails or non-paved sections of a route.
+* _**"Straight line"**_ - The color for straight line or beeline route sections.
 * _**"Fastest route"**_
 * _**"Fast and curvy route"**_
 * _**"Curvy route"**_
