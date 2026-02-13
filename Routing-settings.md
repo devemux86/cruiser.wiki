@@ -103,7 +103,7 @@ With this setting you can advise BRouter (offline) to correct (or "ignore") misp
 
 When _**activated**_, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]. The route diagram in the screenshot below shows just the direct route without the short detour [2].
 
-When _**deactivated**_, BRouter (offline) will include all waypoints exactly as set [3]. In this case, the route diagram clearly shows the short detour, including the different ascents and descents [4].
+When _**deactivated**_, BRouter (offline) includes all waypoints exactly as set [3]. In this case, the route diagram clearly shows the short detour, including the different ascents and descents [4].
 
 * _Possible range: **0 m - 1 km**_
 
