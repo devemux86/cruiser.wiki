@@ -19,7 +19,7 @@ A Kalman filter is an algorithm to calculate a stable, continuous position and m
 * _**Deactivated**_ - The GPS position is displayed as received from the GPS sensor.
 
 > [!NOTE]
-> Unfortunately, a reliable position calculation in (long) tunnels or underground routes is not yet possible, even with the Kalman filter activated.
+> Unfortunately, a reliable position calculation in (long) tunnels or underground sections is not yet possible, even with the Kalman filter activated.
 
 #### Location at arrow tip 
 
