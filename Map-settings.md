@@ -33,7 +33,11 @@ The "Map orientation" setting determines how the map is oriented during navigati
 
 #### Hillshading
 
-This switch (de-)activates the display of hillshading data.
+* _**Activated**_ - Hillshading data is displayed.
+* _**Activated**_ - No hillshading information is displayed.
+
+> [!NOTE]
+> To display hillshading, the data needs to be downloaded first in **[ Main ] > "Settings" > "Map" > "Offline maps" > three-dot-menu of the map you want to download hillshading data > "Download hillshading"
 
 #### Hillshading magnitude
 
