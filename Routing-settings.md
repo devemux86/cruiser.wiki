@@ -128,11 +128,11 @@ With this setting you can ask the routing engine to calculate _**different route
 
 Here you can define the BRouter (offline) profile which should be used by the routing engine to calculate the routes. You can either
 
-* _**use the predefined "internal driving profile"**_ or
+* use the predefined _**"internal driving profile"**_ or
 * _**open an external profile**_, which can be adopted to your personal routing preferences; _see [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference_
 
 > [!NOTE]
-> When an external profile is defined, it can be directly edited within the app via **[ Main ] > "Settings" > "Routing" > "BRouter (offline)" > "_[Name of your profile]_"**.
+> When an external profile is used, it can be directly edited within the app via **[ Main ] > "Settings" > "Routing" > "BRouter (offline)" > "_[Name of your profile]_"**.
 
 <br />
 
