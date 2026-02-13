@@ -67,7 +67,7 @@ Defines the look of the location indicator. Available options are:
 
 #### Auto center map view
 
-This setting defines after how many seconds the map is again centered at the current location after it has been moved manually.
+Defines after how many seconds the map is again centered at the current location after it has been moved manually.
 * _Possible range: **5-90 s**_
 
 #### Orientation threshold
