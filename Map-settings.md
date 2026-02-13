@@ -20,9 +20,9 @@ The map settings of Cruiser can be accessed via **[ Main ] > "Settings" > "Map"*
 #### Map orientation
 
 The "Map orientation" setting determines how the map is oriented during navigation or in follow mode. Cruiser offers a few different options to adapt to personal preferences, which are:
-* _"**Movement direction**"_ - the map is dynamically rotated in the direction of travel, so that the current direction of travel always points upwards; this can be displayed in either a flat 2D view or a perspective 3D view
-* _"**Compass direction**"_ - orients the map according to the viewing direction or compass direction determined by the device sensor, regardless of the actual direction of travel; also optionally in 2D or 3D
-* _"**North is up**"_ - fixes the map to (true) north, so the map area moves, but the orientation remains constant
+* _"**Movement direction**"_ - The map is dynamically rotated in the direction of travel, so that the current direction of travel always points upwards; this can be displayed in either a flat 2D view or a perspective 3D view.
+* _"**Compass direction**"_ - Orients the map according to the viewing direction or compass direction determined by the device sensor, regardless of the actual direction of travel; also optionally in 2D or 3D.
+* _"**North is up**"_ - Fixes the map to (true) north, so the map area moves, but the orientation remains constant.
 
 <br />
 
@@ -56,14 +56,14 @@ Defines if and how 3D buildings should be displayed. Available options are:
 
 #### Map
 
-* _"**Icon size**"_ - display size of the icons on the map; _possible range **80-200 %**_
-* _"**Font size**"_ - font size of map descriptions/names; _possible range **80-200 %**_
-* _"**Line width**"_ - width of lines on the map; _possible range **80-200 %**_
+* _"**Icon size**"_ - Display size of the icons on the map; _possible range **80-200 %**_
+* _"**Font size**"_ - Font size of map descriptions/names; _possible range **80-200 %**_
+* _"**Line width**"_ - Width of lines on the map; _possible range **80-200 %**_
 
 #### Markers
 
-* _"**Icon size**"_ - display size of the icons on markers; _possible range **80-200 %**_
-* _"**Font size**"_ - font size of marker descriptions/names; _possible range **80-200 %**_
+* _"**Icon size**"_ - Display size of the icons on markers; _possible range **80-200 %**_
+* _"**Font size**"_ - Font size of marker descriptions/names; _possible range **80-200 %**_
 
 #### High contrast
 
@@ -84,10 +84,10 @@ When activated, icons (POI, ...) which are located close together are displayed 
 #### Map rendering
 
 Defines the priority of the map rendering. Options are:
-* _"**Performance**"_ - lower quality, but smoother displaying/scrolling
-* _"**Quality**"_ - higher quality, potentially weaker performance
+* _"**Performance**"_ - Lower quality, but smoother displaying/scrolling.
+* _"**Quality**"_ - Higher quality, potentially weaker performance.
 
 #### Map rendering engine
 
-* _"**Mapsforge**"_ - 2D view only, compatible with OpenAndroMaps and Freizeitkarte
-* _"**VTM (OpenGL)**"_ - 3D view, stepless zoom levels
+* _"**Mapsforge**"_ - 2D view only, compatible with OpenAndroMaps and Freizeitkarte.
+* _"**VTM (OpenGL)**"_ - 3D view with stepless zoom levels.
