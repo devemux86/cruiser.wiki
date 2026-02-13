@@ -7,8 +7,8 @@ The voice guidance settings of Cruiser can be accessed via **[ Main ] > "Setting
 #### Voice guidance
 
 Cruiser provides voice guidance to navigate your route without the need of looking at your display again and again during driving. The voice guidance can be individually parameterized to adapt the turn-by-turn instructions to personal needs.
-* _**Activated**_ - turn-by-turn instructions are available
-* _**Deactivated**_ - no acustic directions are given, navigation needs to be done 100% visually
+* _**Activated**_ - Turn-by-turn instructions are available.
+* _**Deactivated**_ - No acustic directions are given, navigation needs to be done 100% visually.
 
 > [!TIP]
 > You can (de-)/activate voice guidance also during navigation by **long-pressing the direction panel > "Voice guidance"**!
@@ -20,21 +20,21 @@ This setting defines the language used for voice guidance. When set to "Applicat
 #### Voice volume
 
 Defines the volume at which the instructions are played back.
-* _"**System**"_ - the device volume is used
-* _"**0-100 %**"_ - specific volume level for Cruiser
+* _"**System**"_ - The device volume is used.
+* _"**0-100 %**"_ - A specific volume level for voice guidance is used.
 
 #### Voice guidance output
 
 With this setting you can configure the audio stream used for the voice guidance. Volume, routing, and priority are affected by that setting.
-* _"**Media/music audio**"_ - default for continuous audio; A2DP profile
-* _"**Notification audio**"_ - transient audio; interrupts other streams; possibly louder even with low media volume device setting; mostly A2DP profile
-* _"**Phone call audio**"_ - exclusive audio focus, highest priority; HFP/HSP profile
+* _"**Media/music audio**"_ - Default for continuous audio; A2DP profile
+* _"**Notification audio**"_ - Transient audio; interrupts other streams; possibly louder even with low media volume device setting; mostly A2DP profile
+* _"**Phone call audio**"_ - Exclusive audio focus, highest priority; HFP/HSP profile
 
 #### Prepare audio connection
 
 Here you can set the time period available to the system to establish the audio path before instructions are actually audibly output. Such a preparation phase can minimize typical problems such as cut-off first syllables, crackles at the beginning of instructions, or Bluetooth dropouts.
-* _"**Off**"_ - no audio connection preparation
-* _"**500-4000 ms**"_ - specific preparation period; 500 ms increments
+* _"**Off**"_ - No audio connection preparation is done.
+* _"**500-4000 ms**"_ - Specific preparation period; 500 ms increments
 
 <br />
 
