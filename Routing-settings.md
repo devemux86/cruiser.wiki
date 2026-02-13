@@ -48,7 +48,9 @@ It is furthermore possible to configure separate routing profiles for each type 
 
 During navigation, you'll see the information panels depending on the used routing profile. So if you prefer a different layout/scheme for each type of travel, you can configure a profile adapted precisely for each environment.
 
-#### BRouter (offline) > Profiles (curvy route)
+<br />
+
+### Routing > BRouter (offline) > Curvy route (example profile)
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c"><img src="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c" width="23%"></a>
@@ -86,7 +88,7 @@ The following settings can be applied for each profile:
 
 <br />
 
-#### BRouter (offline) > Advanced
+### Routing > BRouter (offline) > Advanced
 
 <a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="23%"></a>
@@ -99,29 +101,20 @@ The advanced settings for BRouter (offline) allow to fine-tune the routing behav
 <a href="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f"><img src="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c"><img src="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c" width="23%"></a>
 
-#### Use straight line at distant waypoints
-
-This setting allows to include waypoints in a route where routing via streets or paths would usually not be possible. When _**activated**_, the routing profile is automatically switched to "straigh line routing" from/to these distant waypoints.
-
-#### Alternative routes
-
-With this setting you can ask the routing engine to calculate _**different routes**_ to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
+* _**Use straight line at distant waypoints**_ - This setting allows to include waypoints in a route where routing via streets or paths would usually not be possible. When _**activated**_, the routing profile is automatically switched to "straigh line routing" from/to these distant waypoints.
+* _**Alternative routes**_ - With this setting you can ask the routing engine to calculate _**different routes**_ to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
 
 > [!IMPORTANT]
 > Please be aware that setting more than one alternative route might have a huge impact on route calculation duration!
 
-#### BRouter profile
-
-Here you can define the BRouter (offline) profile which should be used by the routing engine to calculate the routes.
-
-You can either use the predefined _**internal driving profile**_ or open an _**external profile**_, which can be adopted to your personal routing preferences. See [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference.
+* _**BRouter profile**_ - Here you can define the BRouter (offline) profile which should be used by the routing engine to calculate the routes. You can either use the predefined _**internal driving profile**_ or open an _**external profile**_, which can be adopted to your personal routing preferences. See [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference.
 
 > [!NOTE]
 > When an external profile is defined, it can be directly edited within the app via **[ Main ] > "Settings" > "Routing" > "BRouter (offline)" > "_[Name of your profile]_"**.
 
 <br />
 
-#### Route diagram
+### Routing > Route diagram
 
 When _**activated**_, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
@@ -142,7 +135,7 @@ If you want to see the details of a certain point of the route with the route di
 
 <br />
 
-### Appearance
+### Routing > Appearance
 
 <a href="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481"><img src="https://github.com/user-attachments/assets/3625934f-9a58-48b9-b9b3-9a061fa8c481" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/91d9539c-d869-4d77-85c5-b804da42e34d"><img src="https://github.com/user-attachments/assets/91d9539c-d869-4d77-85c5-b804da42e34d" width="23%"></a>
@@ -153,7 +146,7 @@ If you want to see the details of a certain point of the route with the route di
 
 <br />
 
-### Appearance - Colors
+### Routing > Appearance > Colors
 
 <a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="23%"></a>
@@ -171,7 +164,7 @@ You can set separate colors for:
 
 <br />
 
-### Advanced
+### Routing > Advanced
 
 <a href="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c"><img src="https://github.com/user-attachments/assets/f80dc1b5-1b55-4ed5-bcbe-b0a29b1a280c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c"><img src="https://github.com/user-attachments/assets/c4a60905-aa62-4f62-b04f-fc4ab0cfe13c" width="23%"></a>
