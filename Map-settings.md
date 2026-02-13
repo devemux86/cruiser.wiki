@@ -71,7 +71,8 @@ Defines if and how 3D buildings should be displayed. Available options are:
 
 #### High contrast
 
-When activated, the map is displayed with increased contrast colors.
+* _**Activated**_ - The map is displayed with increased contrast colors.
+* _**Deactivated**_ - The map is shown using the default colors of the used map theme.
 
 #### Group icons on the map (zoom)
 
