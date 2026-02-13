@@ -38,7 +38,7 @@ Here you can set the time period available to the system to establish the audio 
 
 <br />
 
-### Announcement
+### Voice guidance > Announcement
 
 <a href="https://github.com/user-attachments/assets/c1c32f9c-138e-405d-b36c-ba147843919c"><img src="https://github.com/user-attachments/assets/c1c32f9c-138e-405d-b36c-ba147843919c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/00293653-5f59-4dfb-86b1-e844805866ed"><img src="https://github.com/user-attachments/assets/00293653-5f59-4dfb-86b1-e844805866ed" width="23%"></a>
@@ -48,7 +48,7 @@ Here you can set the time period available to the system to establish the audio 
 
 <br />
 
-### Distances
+### Voice guidance > Distances
 
 <a href="https://github.com/user-attachments/assets/55033048-6548-4449-a5f5-0a6d6ea4fd83"><img src="https://github.com/user-attachments/assets/55033048-6548-4449-a5f5-0a6d6ea4fd83" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/6d95ad10-a6b3-450e-91b8-3a71aa1801d6"><img src="https://github.com/user-attachments/assets/6d95ad10-a6b3-450e-91b8-3a71aa1801d6" width="23%"></a>
@@ -58,7 +58,7 @@ Here you can set the time period available to the system to establish the audio 
 
 <br />
 
-### Advanced
+### Voice guidance > Advanced
 
 <a href="https://github.com/user-attachments/assets/99207735-eee4-4d37-a434-e4017a0bd63f"><img src="https://github.com/user-attachments/assets/99207735-eee4-4d37-a434-e4017a0bd63f" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/21cb1462-70c5-46c7-817a-289977af4470"><img src="https://github.com/user-attachments/assets/21cb1462-70c5-46c7-817a-289977af4470" width="23%"></a>
