@@ -15,7 +15,7 @@ Allows you to define which types of content should be included when executing (o
 
 <br />
 
-### Advanced
+### Search > Advanced
 
 <a href="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9"><img src="https://github.com/user-attachments/assets/4a7149e6-8175-4bcc-a431-13e1c7cd86a9" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040"><img src="https://github.com/user-attachments/assets/29aa285f-3651-46fa-a050-c0621b33d040" width="23%"></a>
