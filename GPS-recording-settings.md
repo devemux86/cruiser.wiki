@@ -6,13 +6,13 @@ The GPS recording settings of Cruiser can be accessed via **[ Main ] > "Settings
 
 #### Automatic recording of track
 
-When activated, a GPS track of your journey is recorded during navigation as well as in follow mode.
+* _**Activated**_ - A GPS track of your journey is recorded during navigation (and also in follow mode).
+* _**Deactivated**_ - No GPS recording is done.
 
 #### Show track on map
 
-When activated, a recorded GPS track will be displayed on the map. This allows you to see the route traveled right away during navigation/follow mode, but also to have a nice overview of where you've been after your ride is finished.
-
-When deactivated, any possibly recorded GPS tracks are not displayed visually.
+* _**Activated**_ - A recorded GPS track will be displayed on the map. This allows you to see the route traveled right away during navigation/follow mode, but also to have a nice overview of where you've been after your ride is finished.
+* _**Deactivated**_ - Any possibly recorded GPS tracks are not displayed visually.
 
 <br />
 
