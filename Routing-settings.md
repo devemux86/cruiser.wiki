@@ -95,26 +95,43 @@ The following settings can be applied for each profile:
 
 The advanced settings for BRouter (offline) allow to fine-tune the routing behaviour of the routing engine.
 
-* _**Avoid u-turns**_ - When _**activated**_, BRouter (offline) avoids unnecessary u-turns when generating a route. This can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing
-* _**Correct misplaced waypoints**_ - With this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route. When _**activated**_, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]. The route diagram in the screenshot below shows just the direct route without the short detour [2]. When _**deactivated**_, BRouter (offline) includes all waypoints exactly as set [3]. In this case, the route diagram clearly shows the short detour, including the different ascents and descents [4]; _possible range: **0 m - 1 km**_
+#### Avoid u-turns
+
+When _**activated**_, BRouter (offline) avoids unnecessary u-turns when generating a route. This can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing.
+
+#### Correct misplaced waypoints
+
+With this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route.
+
+When _**activated**_, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]. The route diagram in the screenshot below shows just the direct route without the short detour [2].
+When _**deactivated**_, BRouter (offline) includes all waypoints exactly as set [3]. In this case, the route diagram clearly shows the short detour, including the different ascents and descents [4].
+
+* _Possible range: **0 m - 1 km**_
 
 <a href="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f"><img src="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c"><img src="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c" width="23%"></a>
 
-* _**Use straight line at distant waypoints**_ - This setting allows to include waypoints in a route where routing via streets or paths would usually not be possible. When _**activated**_, the routing profile is automatically switched to "straight line routing" from/to these distant waypoints.
-* _**Alternative routes**_ - With this setting you can ask the routing engine to calculate _**different routes**_ to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
+#### Use straight line at distant waypoints
+
+This setting allows to include waypoints in a route where routing via streets or paths would usually not be possible. When _**activated**_, the routing profile is automatically switched to "straight line routing" from/to these distant waypoints.
+
+#### Alternative routes
+
+With this setting you can ask the routing engine to calculate _**different routes**_ to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
 
 > [!IMPORTANT]
 > Please be aware that setting more than one alternative route might have a huge impact on route calculation duration!
 
-* _**BRouter profile**_ - Here you can define the BRouter (offline) profile which should be used by the routing engine to calculate the routes. You can either use the predefined _**internal driving profile**_ or open an _**external profile**_, which can be adopted to your personal routing preferences. See [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference.
+#### BRouter profile
+
+Here you can define the BRouter (offline) profile which should be used by the routing engine to calculate the routes. You can either use the predefined _**internal driving profile**_ or open an _**external profile**_, which can be adopted to your personal routing preferences. See [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference.
 
 > [!NOTE]
 > When an external profile is defined, it can be directly edited within the app via **[ Main ] > "Settings" > "Routing" > "BRouter (offline)" > "_[Name of your profile]_"**.
 
 <br />
 
-### Routing > Route diagram
+#### Routing > Route diagram
 
 When _**activated**_, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
