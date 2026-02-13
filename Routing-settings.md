@@ -19,7 +19,7 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 <br />
 
-### Routing > BRouter (offline)
+#### Routing > BRouter (offline)
 
 <a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="23%"></a>
@@ -50,7 +50,7 @@ During navigation, you'll see the information panels depending on the used routi
 
 <br />
 
-### Routing > BRouter (offline) > Curvy route (example profile)
+#### Routing > BRouter (offline) > Profiles (curvy route example profile)
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c"><img src="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c" width="23%"></a>
