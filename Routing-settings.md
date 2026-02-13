@@ -19,7 +19,7 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 <br />
 
-### Routing > BRouter (offline) routing engine
+### Routing > BRouter (offline)
 
 <a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="23%"></a>
