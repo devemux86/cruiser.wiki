@@ -76,7 +76,7 @@ The following settings can be applied for each profile:
 * _**"Avoid residential roads"** - possible range: **Off; 1-100 %**_
 * _**"Avoid unpaved roads"** - possible range: **Off; On**_
 * _**"Off-road tracks"** - possible range: **Off; On**_
-* _**"Ignore closed roads"**_ - Allows to route also via roads which are closed. This can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride later in the warmer season; _possible range: **Off; On**_
+* _**"Ignore closed roads"**_ - Allows to route also via roads which are closed. This can be useful, for example, if you want to plan routes over closed mountain passes in winter that you would like to ride in the warmer season; _possible range: **Off; On**_
 * _**"Avoid cities"** - possible range: **Off; On**_
 * _**"Prefer forests and green areas"** - possible range: **Off; On**_
 * _**"Avoid high speed roads"** - possible range: **10-250 km/h**_
