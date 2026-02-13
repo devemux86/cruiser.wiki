@@ -97,8 +97,8 @@ The advanced settings for BRouter (offline) allow to fine-tune the routing behav
 
 #### Avoid u-turns
 
-* _**"Activated"**_ - BRouter (offline) avoids unnecessary u-turns when generating a route. This can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing.
-* _**"Deactivated"**_ - U-turns might occur during route planning.
+* _**Activated**_ - BRouter (offline) avoids unnecessary u-turns when generating a route. This can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing.
+* _**Deactivated**_ - U-turns might occur during route planning.
 
 #### Correct misplaced waypoints
 
@@ -139,6 +139,7 @@ Here you can define the BRouter (offline) profile which should be used by the ro
 #### Route diagram
 
 * _**Activated**_ - A diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
+* _**Deactivated**_ - There is no route diagram displayed, the map is shown over the whole screen of your device.
 
 <a href="https://github.com/user-attachments/assets/01602b8f-c098-4409-8125-fed8e386966e"><img src="https://github.com/user-attachments/assets/01602b8f-c098-4409-8125-fed8e386966e" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/3f358d46-6917-4da3-91f9-66a3a2106f95"><img src="https://github.com/user-attachments/assets/3f358d46-6917-4da3-91f9-66a3a2106f95" width="23%"></a>
