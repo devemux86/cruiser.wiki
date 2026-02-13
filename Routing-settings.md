@@ -131,7 +131,7 @@ Here you can define the BRouter (offline) profile which should be used by the ro
 
 <br />
 
-#### Routing > Route diagram
+#### Route diagram
 
 When _**activated**_, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
