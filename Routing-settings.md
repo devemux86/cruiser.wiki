@@ -169,8 +169,16 @@ If you want to see the details of a certain point of the route with the route di
 <a href="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b"><img src="https://github.com/user-attachments/assets/cc15e603-7a0c-4ead-a383-2d197616f24b" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f"><img src="https://github.com/user-attachments/assets/e7cb62bc-bbed-43f6-8c15-8b327fb1391f" width="23%"></a>
 
-> [!NOTE]
-> Work in progress...
+With these settings you can fully customize the colors of your routes and/or route sections. In addition to predefined colors from a dropdown, you can freely define your own custom colors in RGB style.
+
+You can set separate colors for:
+* _**"Route color"** - This color is used to display the route _during navigation_
+* _**"Off road tracks"** - Used for paths, hiking trails or non-paved sections of a route
+* _**"Straight line"** - The color for straight line or beeline route sections
+* _**"Fastest route"**
+* _**"Fast and curvy route"**
+* _**"Curvy route"**
+* _**"Extra curvy route"**
 
 <br />
 
