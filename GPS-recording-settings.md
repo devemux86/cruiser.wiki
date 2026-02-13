@@ -16,7 +16,7 @@ When deactivated, any possibly recorded GPS tracks are not displayed visually.
 
 <br />
 
-### Appearance
+### GPS recording > Appearance
 
 <a href="https://github.com/user-attachments/assets/5544c677-b22b-4275-a5c3-11ba8d6a054b"><img src="https://github.com/user-attachments/assets/5544c677-b22b-4275-a5c3-11ba8d6a054b" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/98a62b0f-b5ec-4bfb-852d-12f71e0468c1"><img src="https://github.com/user-attachments/assets/98a62b0f-b5ec-4bfb-852d-12f71e0468c1" width="23%"></a>
