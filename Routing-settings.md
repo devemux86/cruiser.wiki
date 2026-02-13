@@ -97,8 +97,8 @@ The advanced settings for BRouter (offline) allow to fine-tune the routing behav
 
 #### Avoid u-turns
 
-* _**Activated**_ - BRouter (offline) avoids unnecessary u-turns when generating a route. This can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing.
-* _**Activated**_ - U-turns might occur during route planning
+* _**"Activated"**_ - BRouter (offline) avoids unnecessary u-turns when generating a route. This can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing.
+* _**"Deactivated"**_ - U-turns might occur during route planning.
 
 #### Correct misplaced waypoints
 
