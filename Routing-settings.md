@@ -42,7 +42,7 @@ Here is an example of a route calculated with different profiles. The 1st, shown
 
 The default routing options for each profile may work for you right out of the box - but if not, you can easily change them. For example, if you want to avoid motorways, tolls, ferries or even cities, you can do so. The type of roads allowed (or avoided) will determine how Cruiser calculates your route, so a little experimentation with the values may be required.
 
-All routing profiles can be renamed, so if you wanted to change "Fastest" to "No motorways/tolls", you can do so (and set the avoidances accordingly).
+All routing profiles can be renamed, so if you wanted to change "fastest" to "no motorways/tolls", you can do so (and set the avoidances accordingly).
 
 It is furthermore possible to configure separate routing profiles for each type of riding, e.g. commuting, weekend twisty roads, toll-free touring etc. Each routing profile may also have its own route colour, e.g. blue for "fastest" (motorways), purple for curvy/twisty and perhaps brown (dirt) for a routing profile that favors off-road/tracks.
 
