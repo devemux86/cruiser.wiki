@@ -19,7 +19,7 @@ With the **BRouter (offline)** routing engine, a powerful set of options is avai
 
 <br />
 
-### BRouter (offline) - Routing engine
+### Routing > BRouter (offline) routing engine
 
 <a href="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a"><img src="https://github.com/user-attachments/assets/4a1de215-5800-4430-bf2b-98fb320b126a" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f"><img src="https://github.com/user-attachments/assets/befb8dca-e191-4ccd-af8e-7566caba019f" width="23%"></a>
@@ -48,7 +48,7 @@ It is furthermore possible to configure separate routing profiles for each type 
 
 During navigation, you'll see the information panels depending on the used routing profile. So if you prefer a different layout/scheme for each type of travel, you can configure a profile adapted precisely for each environment.
 
-#### BRouter (offline) profiles - Curvy route
+#### BRouter (offline) > Profiles (curvy route)
 
 <a href="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c"><img src="https://github.com/user-attachments/assets/bcaeb403-0bbf-4ae5-b0e1-9a322df15f5c" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c"><img src="https://github.com/user-attachments/assets/66bf7bdd-32a7-475a-bd88-6a8e17c4455c" width="23%"></a>
@@ -86,26 +86,15 @@ The following settings can be applied for each profile:
 
 <br />
 
-### BRouter (offline) - Advanced
+#### BRouter (offline) > Advanced
 
 <a href="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4"><img src="https://github.com/user-attachments/assets/02690652-d9e6-499a-8a21-783fa434d2a4" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92"><img src="https://github.com/user-attachments/assets/243bb3d5-f20d-4993-acff-682a5fab2e92" width="23%"></a>
 
 The advanced settings for BRouter (offline) allow to fine-tune the routing behaviour of the routing engine.
 
-#### Avoid u-turns
-
-When _**activated**_, BRouter (offline) avoids unnecessary u-turns when generating a route. This can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing.
-
-#### Correct misplaced waypoints
-
-With this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route.
-
-When _**activated**_, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]. The route diagram in the screenshot below shows just the direct route without the short detour [2].
-
-When _**deactivated**_, BRouter (offline) includes all waypoints exactly as set [3]. In this case, the route diagram clearly shows the short detour, including the different ascents and descents [4].
-
-* _Possible range: **0 m - 1 km**_
+* _**Avoid u-turns**_ - when _**activated**_, BRouter (offline) avoids unnecessary u-turns when generating a route;his can prevent having to drive a route section to a waypoint and then immediately back again, resulting in a more straightforward routing
+* _**Correct misplaced waypoints**_ - with this setting you can advise BRouter (offline) to correct (or "ignore") misplaced waypoints of a route; when _**activated**_, inaccurately placed waypoints are corrected by "ignoring" and routing around them [1]; the route diagram in the screenshot below shows just the direct route without the short detour [2]; when _**deactivated**_, BRouter (offline) includes all waypoints exactly as set [3]; in this case, the route diagram clearly shows the short detour, including the different ascents and descents [4]; _possible range: **0 m - 1 km**_
 
 <a href="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f"><img src="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c"><img src="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c" width="23%"></a>
@@ -132,7 +121,7 @@ You can either use the predefined _**internal driving profile**_ or open an _**e
 
 <br />
 
-### Route diagram
+#### Route diagram
 
 When _**activated**_, a diagram of the currently loaded route is displayed on the map. In addition to the route's elevation chart, the start and end points are displayed, as well as all potentially set via points. The route's details are displayed below the chart.
 
