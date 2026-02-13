@@ -110,8 +110,20 @@ When _**deactivated**_, BRouter (offline) will include all waypoints exactly as 
 <a href="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f"><img src="https://github.com/user-attachments/assets/a7285a70-610a-4ced-a922-f28ed93f198f" width="23%"></a>
 <a href="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c"><img src="https://github.com/user-attachments/assets/8cb4a63e-595e-4207-9402-eab75c62a19c" width="23%"></a>
 
+#### Use straight line at distant waypoints
+
+This setting allows to include waypoints in a route where routing via streets or paths would be not possible. When _**activated**_, the routing profile is automatically switched to "straigh line routing" from/to these distant waypoints.
+
+#### Alternative routes
+
+With this setting you can ask the BRouter (offline) routing engine to calculate different routes to your destination. This might come in handy when there are more than one nice route options and you can't decide which one you want to take.
+
 > [!NOTE]
-> Work in progress...
+> Please be aware that setting more than one alternative route might have a huge impact on route calculation duration!
+
+#### BRouter profile
+
+Here you can define the BRouter (offline) profile which should be used by the routing engine to calculate the routes. You can either use the predefined internal driving profile or open an external profile, which can be adopted to your personal routing preferences. See [How to use BRouter profiles and website](https://github.com/devemux86/cruiser/discussions/272) for reference.
 
 <br />
 
