@@ -115,8 +115,8 @@ _Long press on a shaping/via point | Move (but do NOT move the map) | confirm sa
 ***
 
 - How to add beeline straight sections in the Cruiser desktop version
-
-_Creating beelines is possible by OpenRouteService online. Right click a shaping or via point will offer the section profile menu._
+br
+_Creating beelines is possible by as well the online BRouter & OpenRouteService. Right click a shaping or via point will offer the section profile menu._
 
 ***
 
