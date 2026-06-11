@@ -48,6 +48,12 @@ _Long press on the route | Fill with shaping points_
 
 ***
 
+- How to set small shaping point dots.
+
+_Hamburger menu > Routing > Appearance > Small shaping points._ 
+
+***
+
 - How to import custom POI gpx (gpz) waypoints inside Cruiser Favorites
 
 _Hamburger menu | My collection | Favorites | folder's 3 dots | More | Import | Select file | New group or update group | Tap disk icon_
