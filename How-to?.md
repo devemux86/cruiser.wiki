@@ -114,9 +114,10 @@ _Long press on a shaping/via point | Move (but do NOT move the map) | confirm sa
 
 ***
 
-- How to add beeline straight sections in the Cruiser desktop version
-br
-_Creating beelines is possible by as well the online BRouter & OpenRouteService. Right click a shaping or via point will offer the section profile menu._
+- How to add beeline straight sections in the Cruiser desktop version.
+
+_Creating beelines is possible by as well the online BRouter & OpenRouteService._
+_Right click a shaping or via point will offer the section profile menu._
 
 ***
 
@@ -159,5 +160,11 @@ _Swipe with 2 fingers horizontally or vertically to zoom in/out on both axes._
 - How to set the 24h format
 
 _Go to | Settings | Navigation | Advanced | Use 24-hour format"_
+
+***
+
+- How to visually distinguish overlapping routes in the navigation view 
+
+_Hamburger menu > Settings > Navigation > Show only the active route section._
 
 ***
