@@ -174,3 +174,15 @@ _Go to | Settings | Navigation | Advanced | Use 24-hour format"_
 _Hamburger menu > Settings > Navigation > Show only the active route section._
 
 ***
+
+- How to enable poi alerts
+
+_Enable voice notifications for all POI in "Settings | Voice guidance | Announcement | Points of interest."_
+
+_The POI voice distance can be configured in "Settings | Voice guidance | Distances | Points of interest."_
+
+_Enable to turn the screen on in navigation notifications in "Settings | Screen | Options | Turn screen on in navigation."_
+
+_Although this depends on Android lock screen settings._
+
+***
