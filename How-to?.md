@@ -1,3 +1,29 @@
+- How to set the Extended menu.
+
+_Hamburger menu | Settings | Application | Extended settings | Set._ 
+_Note: Activate the extended settings for some of the next how to_
+
+***
+
+- How to set the prefered storage folder.
+
+_Hamburger menu | Settings | Application | Advanced | Storage folder | Select and set._
+_Note: Android/media is accessible for apps like for example the cx file explorer app_
+
+***
+
+- How to add a new app profile.
+
+_Select an existing best fit preinstalled profile | Tap + New profile | Add Name ...x... | (Activate later)._
+
+***
+
+- How to select a custom BRouter_profile.
+
+_Hamburger menu | Settings | Routing | BRouter (offline) | Advanced | BRouter profile | Select open external profile | Find profile.brf and select._
+
+***
+
 - General hint: multifunctional buttons in Cruiser
 
 _A short tap is generally reserved for immediate actions while a long press eventually offers an extra menu_ 
@@ -44,7 +70,7 @@ A reversed route is calculated with the selected routing service, such as BRoute
 
 - How to fill a route with shaping points with adjustable distance
 
-_Long press on the route | Fill with shaping points_
+_Long press on the route | Add shaping points | Set Distance glider | OK_
 
 ***
 
@@ -90,7 +116,7 @@ _Hamburger menu | Settings | Application | Screen | Keep screen on_
 
 _Tap the panel | Reset_
 
-You can also stop the odometer recording or set an arbritrary value inbthe same menu.
+You can also stop the odometer recording or set an arbritrary value in the same menu.
 
 ***
 
@@ -186,3 +212,10 @@ _Enable to turn the screen on in navigation notifications in "Settings | Screen 
 _Although this depends on Android lock screen settings._
 
 ***
+
+- How in the Cruiser desktop version make some usefull shortkey functions to become sticky ?
+
+_ Press the Key (S or W or V) then press ctrl. Release the key first, then ctrl. Pressing the key again result in the normal behaviour_
+ 
+
+
