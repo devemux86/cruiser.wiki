@@ -158,13 +158,14 @@ _Right click a shaping or via point will offer the section profile menu._
 _All action/menu screens can be closed with swipe up or down._
 _Swipe right/left can navigate between the menus that have previous/next screen._
 
-Outdated since Cruisers new non-tile based menus!
+Possibly outdated info given the recent changes in the tiles menu ? (Not tested yet)
 
 ***
 
-- How to add a short out and return track within the 100m Misplaced via points correction range
+- How to set up the "Correct misplaced waypoints" tool and correction range. (Cruiser_BRouter internal)
 
-_Create a short out and return track by a shaping point placed onto a side road 80m away. The active misplaced Via points tool prevents the creation of such a short track tail. Anyway it can be done by adding a second extra shaping point near to the shaping point position at 80m._
+_Hamburger menu | Settings | Routing | BRouter(offline) | Advanced | Correct misplayed waypoints | Select range_
+_Note: The Misplaced waypoints tool in Cruiser is only activated onto the "shaping point" variant._
 
 ***
 
