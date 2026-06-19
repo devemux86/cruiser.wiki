@@ -69,13 +69,20 @@ A reversed route is calculated with the selected routing service, such as BRoute
 
 ***
 
-- How to fill a route with shaping points with adjustable distance
+- How to fill a route with multiple shaping points with adjustable distance. (No recalculation)
 
-_Long press on the route | Add shaping points | Set Distance glider | OK_
+_Long press on the routeline | Add shaping points | Set Distance glider | OK_
 
 ***
 
-- How to set small shaping point dots.
+- How to remove ALL shaping points. (No recalculation)
+
+_Long press on the routeline | Delete shaping points | OK_
+
+
+***
+
+- How to set small shaping point black dots.
 
 _Hamburger menu > Routing > Appearance > Small shaping points._ 
 
