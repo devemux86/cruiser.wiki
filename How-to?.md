@@ -8,6 +8,7 @@ _Note: Activate the extended settings for some of the next how to_
 - How to set the prefered storage folder.
 
 _Hamburger menu | Settings | Application | Advanced | Storage folder | Select and set._
+
 _Note: Android/media is accessible for apps like for example the cx file explorer app_
 
 ***
@@ -165,6 +166,7 @@ Possibly outdated info given the recent changes in the tiles menu ? (Not tested 
 - How to set up the "Correct misplaced waypoints" tool and correction range. (Cruiser_BRouter internal)
 
 _Hamburger menu | Settings | Routing | BRouter(offline) | Advanced | Correct misplayed waypoints | Select range_
+
 _Note: The Misplaced waypoints tool in Cruiser is only activated onto the "shaping point" variant._
 
 ***
@@ -218,5 +220,5 @@ _Although this depends on Android lock screen settings._
 
 _ Press the Key (S or W or V) then press ctrl. Release the key first, then ctrl. Pressing the key again result in the normal behaviour_
  
-
+***
 
