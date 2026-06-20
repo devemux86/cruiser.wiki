@@ -225,7 +225,19 @@ _Although this depends on Android lock screen settings._
 
 - How in the Cruiser desktop version make some usefull shortkey functions to become sticky ?
 
-_ Press the Key (S or W or V) then press ctrl. Release the key first, then ctrl. Pressing the key again result in the normal behaviour_
+_Press the Key (S or W or V) then press ctrl. Release the key first, then ctrl. Pressing the key again result in the normal behaviour_
  
+***
+
+- How to set the navigation voice announcement & distances.
+
+_Settings | Voice guidance | Announcement | Navigation instructions | Set_
+
+_Settings | Voice guidance | Distances | Set_
+
+_Settings | Voice guidance | Advanced | Set_
+
+_Note: For example select "beep instead of speech"_
+
 ***
 
