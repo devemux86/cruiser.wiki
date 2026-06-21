@@ -240,4 +240,17 @@ _Settings | Voice guidance | Advanced | Set_
 _Note: For example select "beep instead of speech"_
 
 ***
+- How to set Recalculate route.
+
+_Settings | Navigation | Recalculate route | Set_
+
+***
+- How to set Distance to recalculate route.
+
+_Settings | Navigation | Advanced | Recalculate route | Recalculate route | Set by the distance glider_
+
+_Option: In case of reverse direction | Set
+
+***
+
 
