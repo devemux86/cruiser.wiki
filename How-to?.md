@@ -253,4 +253,17 @@ _Option: In case of reverse direction | Set
 
 ***
 
+- How to set Screen saver.
+
+_Settings | Navigation | Screen saver | Set by the timer glider_
+
+_Note: This saves only energy with Oled displays. None with LCD displays, the backplane is not deactivated!_
+
+***
+
+- How to set Turn on in navigation. (Screen saver activ)
+
+_Settings | Screen | Options | Turn on screen in navigation | Set_
+
+***
 
