@@ -271,7 +271,9 @@ _Settings | Screen | Options | Turn on screen in navigation | Set_
 - How to select external vector maps and map themes.
 
 _Hamburger menu > Settings > Application > Extended settings > Set._
+
 _Settings > Application > Advanced > Extended menu > Set._
+
 _Hamburger menu > Map > External maps & External map theme._
 
 ***
