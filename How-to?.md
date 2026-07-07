@@ -268,4 +268,10 @@ _Note: This saves only energy with Oled displays. None with LCD displays, the ba
 _Settings | Screen | Options | Turn on screen in navigation | Set_
 
 ***
+- How to select external vector maps and map themes.
 
+_Hamburger menu > Settings > Application > Extended settings > Set._
+_Settings > Application > Advanced > Extended menu > Set._
+_Hamburger menu > Map > External maps & External map theme._
+
+***
