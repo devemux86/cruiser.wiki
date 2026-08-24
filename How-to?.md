@@ -23,6 +23,16 @@ _Select an existing best fit preinstalled profile | Tap + New profile | Add Name
 
 _Hamburger menu | Settings | Routing | BRouter (offline) | Advanced | BRouter profile | Select open external profile | Find profile.brf and select._
 
+Note & example.
+_You can keep your BRouter profile files in any storage location_
+
+_First enable the "Settings | Application | Extended settings"_
+_Then open your BRouter external profile in Cruiser settings:_
+
+_Car / Motorcycle: "Settings | BRouter | [Profile] | BRouter profile | Open external profile"_
+
+_Cycling / Foot: "Settings | BRouter | Advanced | BRouter profile | Open external profile"_
+
 ***
 
 - General hint: multifunctional buttons in Cruiser
