@@ -184,7 +184,7 @@ Possibly outdated info given the recent changes in the tiles menu ? (Not tested 
 
 _Hamburger menu | Settings | Routing | BRouter(offline) | Advanced | Correct misplayed waypoints | Select range_
 
-_Note: The Misplaced waypoints tool in Cruiser means only activ onto the "shaping points". 
+_Note: The Misplaced waypoints tool in Cruiser means only activ onto the "shaping points"._ 
 
 _**A "Correct misplaced shaping points" tool**_
 
