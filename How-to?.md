@@ -49,7 +49,7 @@ _A short tap is generally reserved for immediate actions while a long press even
 
 ***
 
-- How to add a shaping/via point without causing a recalculation
+- How to add a shaping/via (track)point without causing a recalculation
 
 _Long press on the route | Set point (shaping or via) | Tap checkmark button without moving the map_
 
@@ -87,13 +87,13 @@ A reversed route is calculated with the selected routing service, such as BRoute
 
 ***
 
-- How to fill a route with multiple shaping points with adjustable distance. (No recalculation)
+- How to fill a route with multiple shaping (track)points with adjustable distance. (No recalculation)
 
 _Long press on the routeline | Add shaping points | Set Distance glider | OK_
 
 ***
 
-- How to remove ALL shaping points. (No recalculation)
+- How to remove ALL shaping (track)points. (No recalculation)
 
 _Long press on the routeline | Delete shaping points | OK_
 
