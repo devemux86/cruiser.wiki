@@ -1,3 +1,9 @@
+- How to read this wiki ?
+
+_Terminology Note._ 
+
+_Following the Cruiser app's interface, this wiki uses the everyday term Route to describe a full path. Technically, this corresponds to a gpx track (trk), not a gpx route (rte), which only stores individual gpx routepoints (rtept)for on-device routing—not to be confused with standalone gpx waypoints (wpt)._
+
 - How to set the Extended menu.
 
 _Hamburger menu | Settings | Application | Extended settings | Set._ 
